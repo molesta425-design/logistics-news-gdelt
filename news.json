@@ -1,131 +1,47 @@
 {
-  "updatedAt": "2026-12-19T10:50:58.576849+00:00",
+  "updatedAt": "2026-12-20T10:54:27.552585+00:00",
   "periodHours": 24,
   "language": "ru",
   "analysisMethod": "rule-based",
   "sourceMix": {
     "target": "50/50 when available",
-    "russian": 3,
-    "foreign": 2
+    "russian": 2,
+    "foreign": 3
   },
   "notice": "Целевой баланс ленты — 50/50 русскоязычных и иностранных источников. Если в одной группе недостаточно значимых свежих публикаций, свободные места заполняются лучшими новостями из другой группы. Новости получены из общего RSS-поиска Google News и дополнительных поисков по официальным и отраслевым логистическим сайтам. Перевод выполнен локальной открытой моделью. География события, суть и конкретная причина извлекаются из публикации; материалы без установленной причины исключаются. Последствие и важность — алгоритмическая оценка; ключевые решения проверяйте по ссылке на источник.",
   "news": [
     {
-      "date": "18.12.2026",
+      "date": "19.12.2026",
       "importance": "Высокая",
       "importanceScore": 100,
       "sourceLanguage": "Русскоязычный",
       "transports": [
         "Ж/д",
-        "Море"
-      ],
-      "directions": [
-        "РБ–РФ",
-        "РФ–РБ"
-      ],
-      "title": "Беларусь переориентировала экспортные грузы на балтийские порты России – Таможня и ВЭД – АТИ, Центр",
-      "country": "Беларусь / Россия",
-      "eventCountry": "Беларусь / Россия",
-      "route": "Беларусь — Россия",
-      "summary": "«Экспортные грузы переориентированы на балтийские порты России», — заявил глава правительства. Объем перевалки белорусских грузов через российские порты растет.",
-      "fact": "«Экспортные грузы переориентированы на балтийские порты России», — заявил глава правительства. Объем перевалки белорусских грузов через российские порты растет.",
-      "cause": "Изменение режима таможенного или пограничного контроля повлияло на оформление на направлении «Беларусь — Россия».",
-      "consequence": "Для грузовых перевозок (ж/д, море) по направлению «Беларусь — Россия» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
-      "effect": "Для грузовых перевозок (ж/д, море) по направлению «Беларусь — Россия» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
-      "sources": [
-        {
-          "name": "news.ati.su",
-          "url": "https://news.ati.su/news/2026/12/18/belarus-pereorientirovala-eksportnye-gruzy-na-baltijskie-porty-rossii-593816/"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
-    },
-    {
-      "date": "18.12.2026",
-      "importance": "Высокая",
-      "importanceScore": 100,
-      "sourceLanguage": "Русскоязычный",
-      "transports": [
-        "Авто"
-      ],
-      "directions": [
-        "Китай"
-      ],
-      "title": "На границе с Китаем, КНДР и Монголией протестируют ускоренный досмотр фур за 10 минут",
-      "country": "Китай",
-      "eventCountry": "Китай",
-      "route": "Китай — международные грузовые направления",
-      "summary": "Цель проекта – сократить время досмотра грузового транспорта в пунктах пропуска до 10 минут. Пилотными площадками стали пункты пропуска на границе с Китаем, КНДР и Монголией.",
-      "fact": "Цель проекта – сократить время досмотра грузового транспорта в пунктах пропуска до 10 минут. Пилотными площадками стали пункты пропуска на границе с Китаем, КНДР и Монголией.",
-      "cause": "Изменение режима таможенного или пограничного контроля повлияло на оформление на направлении «Китай — международные грузовые направления».",
-      "consequence": "Для автоперевозок по направлению «Китай — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
-      "effect": "Для автоперевозок по направлению «Китай — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
-      "sources": [
-        {
-          "name": "news.ati.su",
-          "url": "https://news.ati.su/news/2026/12/18/na-granitse-s-kitaem-kndr-i-mongoliej-protestirujut-uskorennyj-dosmotr-fur-za-10-minut-523456/"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
-    },
-    {
-      "date": "19.12.2026",
-      "importance": "Высокая",
-      "importanceScore": 100,
-      "sourceLanguage": "Иностранный",
-      "transports": [
-        "Море"
+        "Море",
+        "Авиа"
       ],
       "directions": [
         "Другие"
       ],
-      "title": "Oil Tanker Catches Fire After Striking Mine East of Strait of Hormuz, Iran’s Navy Says: how 11 outlets framed it",
-      "country": "Иран",
-      "eventCountry": "Иран",
-      "route": "Ормузский пролив",
-      "summary": "Oil Tanker Catches Fire After Striking Mine East of Strait of Hormuz, Iran’s Navy Says Iran's navy blames a mine, and the US rejects that account, while outlets differ in how they describe the Iran-US war. Iran’s navy said an oil tanker caught fire after striking a naval mine east of the Strait of Hormuz.",
-      "fact": "Oil Tanker Catches Fire After Striking Mine East of Strait of Hormuz, Iran’s Navy Says Iran's navy blames a mine, and the US rejects that account, while outlets differ in how they describe the Iran-US war. Iran’s navy said an oil tanker caught fire after striking a naval mine east of the Strait of Hormuz.",
-      "cause": "Военные действия и связанные с ними ограничения нарушили коммерческое судоходство на направлении «Ормузский пролив».",
-      "consequence": "Для морских перевозок по направлению «Ормузский пролив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
-      "effect": "Для морских перевозок по направлению «Ормузский пролив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
+      "title": "На Камчатке участок дороги РКЗ-66 — аэропорт \"Крутоберегово\" закрыт из-за циклона",
+      "country": "Международная",
+      "eventCountry": "Международная",
+      "route": "Международные грузовые маршруты",
+      "summary": "Вечером 19 декабря для всех видов транспорта закрыт участок трассы \"Рыбоконсервный завод-66\" — аэропорт \"Крутоберегово\" в Усть-Камчатском округе, передает пресс-служба МЧС Камчатского края в своем канале в МАХ (18+). ГУ МЧС по Камчатскому краю рекомендует автовладельцам воздержаться от поездок по этому маршруту.",
+      "fact": "Вечером 19 декабря для всех видов транспорта закрыт участок трассы \"Рыбоконсервный завод-66\" — аэропорт \"Крутоберегово\" в Усть-Камчатском округе, передает пресс-служба МЧС Камчатского края в своем канале в МАХ (18+). ГУ МЧС по Камчатскому краю рекомендует автовладельцам воздержаться от поездок по этому маршруту.",
+      "cause": "Из-за циклона.",
+      "consequence": "Для грузовых перевозок (ж/д, море, авиа) по направлению «Международные грузовые маршруты» возможны перенаправление груза, очередь и увеличение срока и стоимости доставки.",
+      "effect": "Для грузовых перевозок (ж/д, море, авиа) по направлению «Международные грузовые маршруты» возможны перенаправление груза, очередь и увеличение срока и стоимости доставки.",
       "sources": [
         {
-          "name": "newscord.org",
-          "url": "https://newscord.org/article/oil-tanker-catches-fire-after-striking-mine-east-of-strait-of-hormuz-irans-navy--Story_20261219_Yetanotherviolatingob3a0e14d"
+          "name": "news.ati.su",
+          "url": "https://news.ati.su/news/2026/12/19/na-kamchatke-uchastok-dorogi-rkz-66-aeroport-krutoberegovo-zakryt-iz-za-tsiklona-474655/"
         }
       ],
       "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
     },
     {
-      "date": "18.12.2026",
-      "importance": "Высокая",
-      "importanceScore": 100,
-      "sourceLanguage": "Иностранный",
-      "transports": [
-        "Море"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "EU Naval Forces Board Second Sanctioned Tanker in Gulf of Aden",
-      "country": "Россия / Испания",
-      "eventCountry": "Россия / Испания",
-      "route": "Европа",
-      "summary": "European Union naval forces boarded the sanctioned tanker MD Miranda in the Gulf of Aden on December 16 and confirmed it was operating without nationality, marking Operation Atalanta’s second flag-verification boarding this month, the mission said Friday. The tanker, which Atalanta described as suspected of links to Russia’s shadow fleet and included on both the EU and UK vessel sanctions lists, was allowed to continue its voyage toward Shinas, Oman, after the inspection.",
-      "fact": "European Union naval forces boarded the sanctioned tanker MD Miranda in the Gulf of Aden on December 16 and confirmed it was operating without nationality, marking Operation Atalanta’s second flag-verification boarding this month, the mission said Friday. The tanker, which Atalanta described as suspected of links to Russia’s shadow fleet and included on both the EU and UK vessel sanctions lists, was allowed to continue its voyage toward Shinas, Oman, after the inspection.",
-      "cause": "Following further consultations, Atalanta determined that the vessel was flagless and said the findings were being reported to authorities at its next port of call for assessment and possible follow-up action.",
-      "consequence": "Для морских перевозок по направлению «Европа» нужно повторно проверить груз, перевозчика, получателя и расчёты; возможны отказ в перевозке или смена маршрута.",
-      "effect": "Для морских перевозок по направлению «Европа» нужно повторно проверить груз, перевозчика, получателя и расчёты; возможны отказ в перевозке или смена маршрута.",
-      "sources": [
-        {
-          "name": "gcaptain.com",
-          "url": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden/"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
-    },
-    {
-      "date": "19.12.2026",
+      "date": "20.12.2026",
       "importance": "Высокая",
       "importanceScore": 100,
       "sourceLanguage": "Русскоязычный",
@@ -135,62 +51,145 @@
       "directions": [
         "Другие"
       ],
-      "title": "Очереди грузовиков на границе с Латвией продолжают расти после введения тотального контроля",
+      "title": "Псковская область организовала помощь для водителей фур на границе с Латвией",
       "country": "Россия",
       "eventCountry": "Россия",
       "route": "Россия — международные грузовые направления",
-      "summary": "По состоянию на 18 декабря 2026 года на российско-латвийской границе скопилось около 1130 грузовых автомобилей, ожидающих выезда из России. - Бурачки – Терехово: в очереди находится около 530 грузовиков, за сутки латвийская сторона приняла 50 машин.",
-      "fact": "По состоянию на 18 декабря 2026 года на российско-латвийской границе скопилось около 1130 грузовых автомобилей, ожидающих выезда из России. - Бурачки – Терехово: в очереди находится около 530 грузовиков, за сутки латвийская сторона приняла 50 машин.",
-      "cause": "После введения тотального контроля.",
+      "summary": "Для водителей более тысячи грузовиков, стоящих в многокилометровых очередях перед пунктами пропуска «Бурачки» и «Убылинка» на границе с Латвией, организована помощь, сообщил губернатор Псковской области Михаил Ведерников. Ведерников рассказал, что региональные власти совместно с муниципалитетами, службами и предпринимателями поддерживают порядок на приграничной территории и помогают участникам движения: местные магазины перешли на работу без выходных, на АЗС водителям предоставили возможность не только заправиться.",
+      "fact": "Для водителей более тысячи грузовиков, стоящих в многокилометровых очередях перед пунктами пропуска «Бурачки» и «Убылинка» на границе с Латвией, организована помощь, сообщил губернатор Псковской области Михаил Ведерников. Ведерников рассказал, что региональные власти совместно с муниципалитетами, службами и предпринимателями поддерживают порядок на приграничной территории и помогают участникам движения: местные магазины перешли на работу без выходных, на АЗС водителям предоставили возможность не только заправиться.",
+      "cause": "Скопление грузов или транспорта снизило пропускную способность на направлении «Россия — международные грузовые направления».",
       "consequence": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны перенаправление груза, очередь и увеличение срока и стоимости доставки.",
       "effect": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны перенаправление груза, очередь и увеличение срока и стоимости доставки.",
       "sources": [
         {
-          "name": "tks.ru",
-          "url": "https://www.tks.ru/logistics/2026/12/19/0002/ocheredi-gruzovikov-na-granitse-s-latviej-prodolzhayut-rasti-posle-vvedeniya-totalnogo-kontrolya/"
+          "name": "news.ati.su",
+          "url": "https://news.ati.su/news/2026/12/20/pskovskaja-oblast-organizovala-pomosch-dlja-voditelej-fur-na-granitse-s-latviej-833046/"
         }
       ],
       "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
+    },
+    {
+      "date": "19.12.2026",
+      "importance": "Высокая",
+      "importanceScore": 100,
+      "sourceLanguage": "Иностранный",
+      "transports": [
+        "Море"
+      ],
+      "directions": [
+        "Другие"
+      ],
+      "title": "SL coordinates rescue of 23 sailors from fire-hit tanker",
+      "country": "Индия / Южная Корея",
+      "eventCountry": "Индия / Южная Корея",
+      "route": "Шри-Ланка — Индийский океан",
+      "summary": "The distress alert from the tanker had initially been received by Australia’s rescue coordination centre, which subsequently alerted the MRCC in Colombo at around 6 a.m. He said that the Colombo MRCC, which is operated by the Sri Lanka Navy, had immediately issued a fleet broadcast seeking assistance from vessels navigating in the vicinity of the distressed tanker.",
+      "fact": "The distress alert from the tanker had initially been received by Australia’s rescue coordination centre, which subsequently alerted the MRCC in Colombo at around 6 a.m. He said that the Colombo MRCC, which is operated by the Sri Lanka Navy, had immediately issued a fleet broadcast seeking assistance from vessels navigating in the vicinity of the distressed tanker.",
+      "cause": "Авария или повреждение транспортной инфраструктуры нарушили движение на направлении «Шри-Ланка — Индийский океан».",
+      "consequence": "Для морских перевозок по направлению «Шри-Ланка — Индийский океан» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
+      "effect": "Для морских перевозок по направлению «Шри-Ланка — Индийский океан» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
+      "sources": [
+        {
+          "name": "themorning.lk",
+          "url": "https://www.themorning.lk/articles/Qq4CL5rq3XghSN1l3FMF"
+        }
+      ],
+      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
+    },
+    {
+      "date": "20.12.2026",
+      "importance": "Средняя",
+      "importanceScore": 90,
+      "sourceLanguage": "Иностранный",
+      "transports": [
+        "Море",
+        "Авиа"
+      ],
+      "directions": [
+        "Другие"
+      ],
+      "title": "Shipping & Freight Routes to France",
+      "country": "Франция",
+      "eventCountry": "Франция",
+      "route": "Франция — международные грузовые направления",
+      "summary": "Compare your freight routes across major port pairs and gateways, with clear visibility of schedules and rates. We help businesses access competitive freight rates for France-bound cargo, supported by smart routing and strong carrier partnerships across all major inbound trade lanes.",
+      "fact": "Compare your freight routes across major port pairs and gateways, with clear visibility of schedules and rates. We help businesses access competitive freight rates for France-bound cargo, supported by smart routing and strong carrier partnerships across all major inbound trade lanes.",
+      "cause": "Изменение режима таможенного или пограничного контроля повлияло на оформление на направлении «Франция — международные грузовые направления».",
+      "consequence": "Для грузовых перевозок (море, авиа) по направлению «Франция — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
+      "effect": "Для грузовых перевозок (море, авиа) по направлению «Франция — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
+      "sources": [
+        {
+          "name": "dpworld.com",
+          "url": "https://www.dpworld.com/en/freight-routes/ship-to/france"
+        }
+      ],
+      "assessment": "Алгоритмическая значимость для грузовой логистики: 90/100"
+    },
+    {
+      "date": "20.12.2026",
+      "importance": "Средняя",
+      "importanceScore": 74,
+      "sourceLanguage": "Иностранный",
+      "transports": [
+        "Море"
+      ],
+      "directions": [
+        "Другие"
+      ],
+      "title": "Chennai port bets on new cargo and transhipment business as it tides over geopolitical stress",
+      "country": "Международная",
+      "eventCountry": "Международная",
+      "route": "Международные грузовые маршруты",
+      "summary": "The port handled 41.36 MT between April and.",
+      "fact": "The port handled 41.36 MT between April and.",
+      "cause": "Amid all the geopolitical disruptions taking support from a combination of measures including new shipping services, cargo incentives and diversification.",
+      "consequence": "Для морских перевозок по направлению «Международные грузовые маршруты» нужно проверить новое расписание и доступную ёмкость; возможны перенос отправки и изменение срока доставки.",
+      "effect": "Для морских перевозок по направлению «Международные грузовые маршруты» нужно проверить новое расписание и доступную ёмкость; возможны перенос отправки и изменение срока доставки.",
+      "sources": [
+        {
+          "name": "tradingview.com",
+          "url": "https://www.tradingview.com/news/moodys:96d2387c3e9d1:0-chennai-port-bets-on-new-cargo-and-transhipment-business-as-it-tides-over-geopolitical-stress/"
+        }
+      ],
+      "assessment": "Алгоритмическая значимость для грузовой логистики: 74/100"
     }
   ],
   "collectorVersion": "2026-09-16-direct-impact-v2",
   "costSignals": {
-    "updatedAt": "2026-12-19T10:51:52.845288+00:00",
+    "updatedAt": "2026-12-20T10:54:55.631137+00:00",
     "fuel": [
       {
-        "date": "18.12.2026",
+        "date": "20.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
-        "fuelType": "crude",
-        "fuelTypeTitle": "Нефть Brent / Urals",
+        "fuelType": "road",
+        "fuelTypeTitle": "Автотопливо / дизель",
         "importance": "Средняя",
         "importanceScore": 85,
         "sourceLanguage": "Иностранный",
         "transports": [
-          "Авто",
-          "Море",
-          "Авиа"
+          "Авто"
         ],
         "directions": [
-          "РФ"
+          "Китай"
         ],
-        "title": "Brent rises 6.2% in week to Dec 18 after tanker attacks",
-        "country": "Россия / Иран",
-        "eventCountry": "Россия / Иран",
-        "route": "Ближний Восток",
-        "summary": "Brent crude gained 6.2% in the week to Friday, December 18, 2026, as attacks on tankers in the Middle East raised fears of delays to Gulf oil shipments. Brent had touched a four-month low of US$82.61 a barrel on December 15 as traders anticipated a global oil surplus in 2027.",
-        "fact": "Brent crude gained 6.2% in the week to Friday, December 18, 2026, as attacks on tankers in the Middle East raised fears of delays to Gulf oil shipments. Brent had touched a four-month low of US$82.61 a barrel on December 15 as traders anticipated a global oil surplus in 2027.",
+        "title": "New methodology to boost shift from diesel to electric trucks in Chinese mines",
+        "country": "Китай",
+        "eventCountry": "Китай",
+        "route": "Китай — международные грузовые направления",
+        "summary": "The Ministry of Ecology and Environment and the Ministry of Transport have jointly released a new methodology designed to accelerate the transition from diesel to electric trucks at mines across China. This methodology outlines how to measure and verify emissions reductions achieved by switching to electric trucks, paving the way for eligible projects to earn carbon credits under the China Certified Emission Reduction program, a voluntary mechanism allowing participants to trade carbon credits.",
+        "fact": "The Ministry of Ecology and Environment and the Ministry of Transport have jointly released a new methodology designed to accelerate the transition from diesel to electric trucks at mines across China. This methodology outlines how to measure and verify emissions reductions achieved by switching to electric trucks, paving the way for eligible projects to earn carbon credits under the China Certified Emission Reduction program, a voluntary mechanism allowing participants to trade carbon credits.",
         "cause": "Опубликовано повышение рыночной цены или ценового индикатора топлива.",
-        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Море, Авиа. Новые расчёты перевозки нужно перепроверить.",
-        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Море, Авиа. Новые расчёты перевозки нужно перепроверить.",
+        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
+        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
         "movement": "↑",
         "ratePressure": "Рост затрат",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "nationthailand.com",
-            "url": "https://www.nationthailand.com/news/world/40074805"
+            "name": "global.chinadaily.com.cn",
+            "url": "http://global.chinadaily.com.cn/a/202612/20/WS6b276dcfe4b03ebf851a35dd.html"
           }
         ],
         "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 85/100"
@@ -199,75 +198,73 @@
         "date": "19.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
-        "fuelType": "road",
-        "fuelTypeTitle": "Автотопливо / дизель",
+        "fuelType": "air",
+        "fuelTypeTitle": "Авиационное топливо",
         "importance": "Средняя",
-        "importanceScore": 85,
-        "sourceLanguage": "Русскоязычный",
+        "importanceScore": 80,
+        "sourceLanguage": "Иностранный",
         "transports": [
-          "Авто"
+          "Авиа"
         ],
         "directions": [
-          "РФ"
+          "Мировые"
         ],
-        "title": "Цены на топливо 19 декабря 2026 года: сколько стоят бензин, дизель и газ на АЗС",
-        "country": "Россия",
-        "eventCountry": "Россия",
-        "route": "Россия — международные грузовые направления",
-        "summary": "За неделю средняя стоимость бензина А-95 в Украине снизилась на 2,36 грн/л, а дизельного топлива – на 2,95 грн/л По состоянию на утро субботы, 19 декабря 2026 года, средние цены на бензин, дизельное топливо и автогаз в Украине остаются на уровне предыдущего дня. Бензин А-95 стоит 76,90 грн/л, премиальный А-95+ – 78,90 грн/л, обычное дизельное топливо – 89,90 грн/л, а автогаз – 56,90 грн/л.",
-        "fact": "За неделю средняя стоимость бензина А-95 в Украине снизилась на 2,36 грн/л, а дизельного топлива – на 2,95 грн/л По состоянию на утро субботы, 19 декабря 2026 года, средние цены на бензин, дизельное топливо и автогаз в Украине остаются на уровне предыдущего дня. Бензин А-95 стоит 76,90 грн/л, премиальный А-95+ – 78,90 грн/л, обычное дизельное топливо – 89,90 грн/л, а автогаз – 56,90 грн/л.",
-        "cause": "Поскольку часть морских поставок приходится заменять сухопутными маршрутами.",
-        "consequence": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авто. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
-        "effect": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авто. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
+        "title": "Made-in-India Green Jet Fuel: Ram Mohan Naidu On 80% Emission Cut & 1M Green Jobs",
+        "country": "Индия",
+        "eventCountry": "Индия",
+        "route": "Индия — международные грузовые направления",
+        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для авиаперевозок по направлению «Индия — международные грузовые направления».",
+        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для авиаперевозок по направлению «Индия — международные грузовые направления».",
+        "cause": "Опубликовано снижение рыночной цены или ценового индикатора топлива.",
+        "consequence": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авиа. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
+        "effect": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авиа. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
         "movement": "↓",
         "ratePressure": "Снижение затрат",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "glavcom.ua",
-            "url": "https://glavcom.ua/ru/news/tseny-na-toplivo-19-dekabrja-skolko-stojat-benzin-dizel-i-haz-na-azs-1163322.html"
+            "name": "businesstoday.in",
+            "url": "https://www.businesstoday.in/bt-tv/whats-hot/short-video/made-in-india-green-jet-fuel-ram-mohan-naidu-on-80-emission-cut-1m-green-jobs-574308-2026-12-18"
           }
         ],
-        "assessment": "Сигнал влияния на логистические ставки: ↓ снижение затрат; значимость 85/100"
+        "assessment": "Сигнал влияния на логистические ставки: ↓ снижение затрат; значимость 80/100"
       }
     ],
     "tolls": [],
     "all": [
       {
-        "date": "18.12.2026",
+        "date": "20.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
-        "fuelType": "crude",
-        "fuelTypeTitle": "Нефть Brent / Urals",
+        "fuelType": "road",
+        "fuelTypeTitle": "Автотопливо / дизель",
         "importance": "Средняя",
         "importanceScore": 85,
         "sourceLanguage": "Иностранный",
         "transports": [
-          "Авто",
-          "Море",
-          "Авиа"
+          "Авто"
         ],
         "directions": [
-          "РФ"
+          "Китай"
         ],
-        "title": "Brent rises 6.2% in week to Dec 18 after tanker attacks",
-        "country": "Россия / Иран",
-        "eventCountry": "Россия / Иран",
-        "route": "Ближний Восток",
-        "summary": "Brent crude gained 6.2% in the week to Friday, December 18, 2026, as attacks on tankers in the Middle East raised fears of delays to Gulf oil shipments. Brent had touched a four-month low of US$82.61 a barrel on December 15 as traders anticipated a global oil surplus in 2027.",
-        "fact": "Brent crude gained 6.2% in the week to Friday, December 18, 2026, as attacks on tankers in the Middle East raised fears of delays to Gulf oil shipments. Brent had touched a four-month low of US$82.61 a barrel on December 15 as traders anticipated a global oil surplus in 2027.",
+        "title": "New methodology to boost shift from diesel to electric trucks in Chinese mines",
+        "country": "Китай",
+        "eventCountry": "Китай",
+        "route": "Китай — международные грузовые направления",
+        "summary": "The Ministry of Ecology and Environment and the Ministry of Transport have jointly released a new methodology designed to accelerate the transition from diesel to electric trucks at mines across China. This methodology outlines how to measure and verify emissions reductions achieved by switching to electric trucks, paving the way for eligible projects to earn carbon credits under the China Certified Emission Reduction program, a voluntary mechanism allowing participants to trade carbon credits.",
+        "fact": "The Ministry of Ecology and Environment and the Ministry of Transport have jointly released a new methodology designed to accelerate the transition from diesel to electric trucks at mines across China. This methodology outlines how to measure and verify emissions reductions achieved by switching to electric trucks, paving the way for eligible projects to earn carbon credits under the China Certified Emission Reduction program, a voluntary mechanism allowing participants to trade carbon credits.",
         "cause": "Опубликовано повышение рыночной цены или ценового индикатора топлива.",
-        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Море, Авиа. Новые расчёты перевозки нужно перепроверить.",
-        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Море, Авиа. Новые расчёты перевозки нужно перепроверить.",
+        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
+        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
         "movement": "↑",
         "ratePressure": "Рост затрат",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "nationthailand.com",
-            "url": "https://www.nationthailand.com/news/world/40074805"
+            "name": "global.chinadaily.com.cn",
+            "url": "http://global.chinadaily.com.cn/a/202612/20/WS6b276dcfe4b03ebf851a35dd.html"
           }
         ],
         "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 85/100"
@@ -276,111 +273,47 @@
         "date": "19.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
-        "fuelType": "road",
-        "fuelTypeTitle": "Автотопливо / дизель",
+        "fuelType": "air",
+        "fuelTypeTitle": "Авиационное топливо",
         "importance": "Средняя",
-        "importanceScore": 85,
-        "sourceLanguage": "Русскоязычный",
+        "importanceScore": 80,
+        "sourceLanguage": "Иностранный",
         "transports": [
-          "Авто"
+          "Авиа"
         ],
         "directions": [
-          "РФ"
+          "Мировые"
         ],
-        "title": "Цены на топливо 19 декабря 2026 года: сколько стоят бензин, дизель и газ на АЗС",
-        "country": "Россия",
-        "eventCountry": "Россия",
-        "route": "Россия — международные грузовые направления",
-        "summary": "За неделю средняя стоимость бензина А-95 в Украине снизилась на 2,36 грн/л, а дизельного топлива – на 2,95 грн/л По состоянию на утро субботы, 19 декабря 2026 года, средние цены на бензин, дизельное топливо и автогаз в Украине остаются на уровне предыдущего дня. Бензин А-95 стоит 76,90 грн/л, премиальный А-95+ – 78,90 грн/л, обычное дизельное топливо – 89,90 грн/л, а автогаз – 56,90 грн/л.",
-        "fact": "За неделю средняя стоимость бензина А-95 в Украине снизилась на 2,36 грн/л, а дизельного топлива – на 2,95 грн/л По состоянию на утро субботы, 19 декабря 2026 года, средние цены на бензин, дизельное топливо и автогаз в Украине остаются на уровне предыдущего дня. Бензин А-95 стоит 76,90 грн/л, премиальный А-95+ – 78,90 грн/л, обычное дизельное топливо – 89,90 грн/л, а автогаз – 56,90 грн/л.",
-        "cause": "Поскольку часть морских поставок приходится заменять сухопутными маршрутами.",
-        "consequence": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авто. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
-        "effect": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авто. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
+        "title": "Made-in-India Green Jet Fuel: Ram Mohan Naidu On 80% Emission Cut & 1M Green Jobs",
+        "country": "Индия",
+        "eventCountry": "Индия",
+        "route": "Индия — международные грузовые направления",
+        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для авиаперевозок по направлению «Индия — международные грузовые направления».",
+        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для авиаперевозок по направлению «Индия — международные грузовые направления».",
+        "cause": "Опубликовано снижение рыночной цены или ценового индикатора топлива.",
+        "consequence": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авиа. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
+        "effect": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авиа. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
         "movement": "↓",
         "ratePressure": "Снижение затрат",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "glavcom.ua",
-            "url": "https://glavcom.ua/ru/news/tseny-na-toplivo-19-dekabrja-skolko-stojat-benzin-dizel-i-haz-na-azs-1163322.html"
+            "name": "businesstoday.in",
+            "url": "https://www.businesstoday.in/bt-tv/whats-hot/short-video/made-in-india-green-jet-fuel-ram-mohan-naidu-on-80-emission-cut-1m-green-jobs-574308-2026-12-18"
           }
         ],
-        "assessment": "Сигнал влияния на логистические ставки: ↓ снижение затрат; значимость 85/100"
+        "assessment": "Сигнал влияния на логистические ставки: ↓ снижение затрат; значимость 80/100"
       }
     ]
   },
   "regulationSignals": {
-    "updatedAt": "2026-12-19T10:51:52.845304+00:00",
+    "updatedAt": "2026-12-20T10:54:55.631154+00:00",
     "documents": [],
     "restrictions": [],
-    "borders": [
-      {
-        "date": "19.12.2026",
-        "importance": "Высокая",
-        "importanceScore": 100,
-        "sourceLanguage": "Русскоязычный",
-        "transports": [
-          "Авто"
-        ],
-        "directions": [
-          "Другие"
-        ],
-        "title": "Очереди грузовиков на границе с Латвией продолжают расти после введения тотального контроля",
-        "country": "Россия",
-        "eventCountry": "Россия",
-        "route": "Россия — международные грузовые направления",
-        "summary": "По состоянию на 18 декабря 2026 года на российско-латвийской границе скопилось около 1130 грузовых автомобилей, ожидающих выезда из России. - Бурачки – Терехово: в очереди находится около 530 грузовиков, за сутки латвийская сторона приняла 50 машин.",
-        "fact": "По состоянию на 18 декабря 2026 года на российско-латвийской границе скопилось около 1130 грузовых автомобилей, ожидающих выезда из России. - Бурачки – Терехово: в очереди находится около 530 грузовиков, за сутки латвийская сторона приняла 50 машин.",
-        "cause": "После введения тотального контроля.",
-        "consequence": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны перенаправление груза, очередь и увеличение срока и стоимости доставки.",
-        "effect": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны перенаправление груза, очередь и увеличение срока и стоимости доставки.",
-        "sources": [
-          {
-            "name": "tks.ru",
-            "url": "https://www.tks.ru/logistics/2026/12/19/0002/ocheredi-gruzovikov-na-granitse-s-latviej-prodolzhayut-rasti-posle-vvedeniya-totalnogo-kontrolya/"
-          }
-        ],
-        "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100",
-        "regulationType": "borders",
-        "regulationTypeTitle": "Граница / таможня",
-        "verification": "Проверенный отраслевой источник"
-      }
-    ],
+    "borders": [],
     "tariffs": [],
     "tolls": [],
-    "all": [
-      {
-        "date": "19.12.2026",
-        "importance": "Высокая",
-        "importanceScore": 100,
-        "sourceLanguage": "Русскоязычный",
-        "transports": [
-          "Авто"
-        ],
-        "directions": [
-          "Другие"
-        ],
-        "title": "Очереди грузовиков на границе с Латвией продолжают расти после введения тотального контроля",
-        "country": "Россия",
-        "eventCountry": "Россия",
-        "route": "Россия — международные грузовые направления",
-        "summary": "По состоянию на 18 декабря 2026 года на российско-латвийской границе скопилось около 1130 грузовых автомобилей, ожидающих выезда из России. - Бурачки – Терехово: в очереди находится около 530 грузовиков, за сутки латвийская сторона приняла 50 машин.",
-        "fact": "По состоянию на 18 декабря 2026 года на российско-латвийской границе скопилось около 1130 грузовых автомобилей, ожидающих выезда из России. - Бурачки – Терехово: в очереди находится около 530 грузовиков, за сутки латвийская сторона приняла 50 машин.",
-        "cause": "После введения тотального контроля.",
-        "consequence": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны перенаправление груза, очередь и увеличение срока и стоимости доставки.",
-        "effect": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны перенаправление груза, очередь и увеличение срока и стоимости доставки.",
-        "sources": [
-          {
-            "name": "tks.ru",
-            "url": "https://www.tks.ru/logistics/2026/12/19/0002/ocheredi-gruzovikov-na-granitse-s-latviej-prodolzhayut-rasti-posle-vvedeniya-totalnogo-kontrolya/"
-          }
-        ],
-        "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100",
-        "regulationType": "borders",
-        "regulationTypeTitle": "Граница / таможня",
-        "verification": "Проверенный отраслевой источник"
-      }
-    ]
+    "all": []
   }
 }
