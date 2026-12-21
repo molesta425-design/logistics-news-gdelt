@@ -1,45 +1,15 @@
 {
-  "updatedAt": "2026-12-20T10:54:27.552585+00:00",
+  "updatedAt": "2026-12-21T13:04:50.693071+00:00",
   "periodHours": 24,
   "language": "ru",
   "analysisMethod": "rule-based",
   "sourceMix": {
     "target": "50/50 when available",
     "russian": 2,
-    "foreign": 3
+    "foreign": 1
   },
   "notice": "Целевой баланс ленты — 50/50 русскоязычных и иностранных источников. Если в одной группе недостаточно значимых свежих публикаций, свободные места заполняются лучшими новостями из другой группы. Новости получены из общего RSS-поиска Google News и дополнительных поисков по официальным и отраслевым логистическим сайтам. Перевод выполнен локальной открытой моделью. География события, суть и конкретная причина извлекаются из публикации; материалы без установленной причины исключаются. Последствие и важность — алгоритмическая оценка; ключевые решения проверяйте по ссылке на источник.",
   "news": [
-    {
-      "date": "19.12.2026",
-      "importance": "Высокая",
-      "importanceScore": 100,
-      "sourceLanguage": "Русскоязычный",
-      "transports": [
-        "Ж/д",
-        "Море",
-        "Авиа"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "На Камчатке участок дороги РКЗ-66 — аэропорт \"Крутоберегово\" закрыт из-за циклона",
-      "country": "Международная",
-      "eventCountry": "Международная",
-      "route": "Международные грузовые маршруты",
-      "summary": "Вечером 19 декабря для всех видов транспорта закрыт участок трассы \"Рыбоконсервный завод-66\" — аэропорт \"Крутоберегово\" в Усть-Камчатском округе, передает пресс-служба МЧС Камчатского края в своем канале в МАХ (18+). ГУ МЧС по Камчатскому краю рекомендует автовладельцам воздержаться от поездок по этому маршруту.",
-      "fact": "Вечером 19 декабря для всех видов транспорта закрыт участок трассы \"Рыбоконсервный завод-66\" — аэропорт \"Крутоберегово\" в Усть-Камчатском округе, передает пресс-служба МЧС Камчатского края в своем канале в МАХ (18+). ГУ МЧС по Камчатскому краю рекомендует автовладельцам воздержаться от поездок по этому маршруту.",
-      "cause": "Из-за циклона.",
-      "consequence": "Для грузовых перевозок (ж/д, море, авиа) по направлению «Международные грузовые маршруты» возможны перенаправление груза, очередь и увеличение срока и стоимости доставки.",
-      "effect": "Для грузовых перевозок (ж/д, море, авиа) по направлению «Международные грузовые маршруты» возможны перенаправление груза, очередь и увеличение срока и стоимости доставки.",
-      "sources": [
-        {
-          "name": "news.ati.su",
-          "url": "https://news.ati.su/news/2026/12/19/na-kamchatke-uchastok-dorogi-rkz-66-aeroport-krutoberegovo-zakryt-iz-za-tsiklona-474655/"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
-    },
     {
       "date": "20.12.2026",
       "importance": "Высокая",
@@ -51,25 +21,25 @@
       "directions": [
         "Другие"
       ],
-      "title": "Псковская область организовала помощь для водителей фур на границе с Латвией",
-      "country": "Россия",
-      "eventCountry": "Россия",
-      "route": "Россия — международные грузовые направления",
-      "summary": "Для водителей более тысячи грузовиков, стоящих в многокилометровых очередях перед пунктами пропуска «Бурачки» и «Убылинка» на границе с Латвией, организована помощь, сообщил губернатор Псковской области Михаил Ведерников. Ведерников рассказал, что региональные власти совместно с муниципалитетами, службами и предпринимателями поддерживают порядок на приграничной территории и помогают участникам движения: местные магазины перешли на работу без выходных, на АЗС водителям предоставили возможность не только заправиться.",
-      "fact": "Для водителей более тысячи грузовиков, стоящих в многокилометровых очередях перед пунктами пропуска «Бурачки» и «Убылинка» на границе с Латвией, организована помощь, сообщил губернатор Псковской области Михаил Ведерников. Ведерников рассказал, что региональные власти совместно с муниципалитетами, службами и предпринимателями поддерживают порядок на приграничной территории и помогают участникам движения: местные магазины перешли на работу без выходных, на АЗС водителям предоставили возможность не только заправиться.",
-      "cause": "Скопление грузов или транспорта снизило пропускную способность на направлении «Россия — международные грузовые направления».",
-      "consequence": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны перенаправление груза, очередь и увеличение срока и стоимости доставки.",
-      "effect": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны перенаправление груза, очередь и увеличение срока и стоимости доставки.",
+      "title": "Проезд автобусов и фур ограничен на трассах в Курганской области из-за непогоды",
+      "country": "Международная",
+      "eventCountry": "Международная",
+      "route": "Международные грузовые маршруты",
+      "summary": "Движение автобусов и грузовиков ограничили на федеральных трассах \"Иртыш\" и Екатеринбург-Курган в Курганской области на период снегопада и гололеда, сообщает пресс-служба челябинского филиала Уралправтодор в воскресенье. В управлении уточняют, что ограничения будут действовать до улучшения погодных условий.",
+      "fact": "Движение автобусов и грузовиков ограничили на федеральных трассах \"Иртыш\" и Екатеринбург-Курган в Курганской области на период снегопада и гололеда, сообщает пресс-служба челябинского филиала Уралправтодор в воскресенье. В управлении уточняют, что ограничения будут действовать до улучшения погодных условий.",
+      "cause": "Из-за непогоды.",
+      "consequence": "Для автоперевозок по направлению «Международные грузовые маршруты» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
+      "effect": "Для автоперевозок по направлению «Международные грузовые маршруты» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
       "sources": [
         {
           "name": "news.ati.su",
-          "url": "https://news.ati.su/news/2026/12/20/pskovskaja-oblast-organizovala-pomosch-dlja-voditelej-fur-na-granitse-s-latviej-833046/"
+          "url": "https://news.ati.su/news/2026/12/20/proezd-avtobusov-i-fur-ogranichen-na-trassah-v-kurganskoj-oblasti-iz-za-nepogody-948079/"
         }
       ],
       "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
     },
     {
-      "date": "19.12.2026",
+      "date": "21.12.2026",
       "importance": "Высокая",
       "importanceScore": 100,
       "sourceLanguage": "Иностранный",
@@ -79,236 +49,355 @@
       "directions": [
         "Другие"
       ],
-      "title": "SL coordinates rescue of 23 sailors from fire-hit tanker",
-      "country": "Индия / Южная Корея",
-      "eventCountry": "Индия / Южная Корея",
-      "route": "Шри-Ланка — Индийский океан",
-      "summary": "The distress alert from the tanker had initially been received by Australia’s rescue coordination centre, which subsequently alerted the MRCC in Colombo at around 6 a.m. He said that the Colombo MRCC, which is operated by the Sri Lanka Navy, had immediately issued a fleet broadcast seeking assistance from vessels navigating in the vicinity of the distressed tanker.",
-      "fact": "The distress alert from the tanker had initially been received by Australia’s rescue coordination centre, which subsequently alerted the MRCC in Colombo at around 6 a.m. He said that the Colombo MRCC, which is operated by the Sri Lanka Navy, had immediately issued a fleet broadcast seeking assistance from vessels navigating in the vicinity of the distressed tanker.",
-      "cause": "Авария или повреждение транспортной инфраструктуры нарушили движение на направлении «Шри-Ланка — Индийский океан».",
-      "consequence": "Для морских перевозок по направлению «Шри-Ланка — Индийский океан» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
-      "effect": "Для морских перевозок по направлению «Шри-Ланка — Индийский океан» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
+      "title": "Fresh wave of attacks threatens Gulf shipping and seafarer safety",
+      "country": "Великобритания / Иран",
+      "eventCountry": "Великобритания / Иран",
+      "route": "Ормузский пролив",
+      "summary": "N December 20, 2026, the United Kingdom Maritime Trade Operations (UKMTO) reported two separate attacks involving a bulk carrier and a tanker in the Strait of Hormuz and the Northern Arabian Gulf, resulting in fires onboard both vessels. Meanwhile, Iraqi authorities confirmed an attack affecting two oil tankers near the port of Basra on December 20, with one vessel directly struck and debris falling onto another tanker nearby, according to Reuters.",
+      "fact": "N December 20, 2026, the United Kingdom Maritime Trade Operations (UKMTO) reported two separate attacks involving a bulk carrier and a tanker in the Strait of Hormuz and the Northern Arabian Gulf, resulting in fires onboard both vessels. Meanwhile, Iraqi authorities confirmed an attack affecting two oil tankers near the port of Basra on December 20, with one vessel directly struck and debris falling onto another tanker nearby, according to Reuters.",
+      "cause": "Атака затронула коммерческий транспортный объект на направлении «Ормузский пролив».",
+      "consequence": "Для морских перевозок по направлению «Ормузский пролив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
+      "effect": "Для морских перевозок по направлению «Ормузский пролив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
       "sources": [
         {
-          "name": "themorning.lk",
-          "url": "https://www.themorning.lk/articles/Qq4CL5rq3XghSN1l3FMF"
+          "name": "safety4sea.com",
+          "url": "https://safety4sea.com/fresh-wave-of-attacks-threatens-gulf-shipping-and-seafarer-safety/"
         }
       ],
       "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
     },
     {
-      "date": "20.12.2026",
-      "importance": "Средняя",
-      "importanceScore": 90,
-      "sourceLanguage": "Иностранный",
+      "date": "21.12.2026",
+      "importance": "Высокая",
+      "importanceScore": 100,
+      "sourceLanguage": "Русскоязычный",
       "transports": [
-        "Море",
-        "Авиа"
+        "Ж/д"
       ],
       "directions": [
         "Другие"
       ],
-      "title": "Shipping & Freight Routes to France",
-      "country": "Франция",
-      "eventCountry": "Франция",
-      "route": "Франция — международные грузовые направления",
-      "summary": "Compare your freight routes across major port pairs and gateways, with clear visibility of schedules and rates. We help businesses access competitive freight rates for France-bound cargo, supported by smart routing and strong carrier partnerships across all major inbound trade lanes.",
-      "fact": "Compare your freight routes across major port pairs and gateways, with clear visibility of schedules and rates. We help businesses access competitive freight rates for France-bound cargo, supported by smart routing and strong carrier partnerships across all major inbound trade lanes.",
-      "cause": "Изменение режима таможенного или пограничного контроля повлияло на оформление на направлении «Франция — международные грузовые направления».",
-      "consequence": "Для грузовых перевозок (море, авиа) по направлению «Франция — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
-      "effect": "Для грузовых перевозок (море, авиа) по направлению «Франция — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
+      "title": "Российский аналог Starlink обеспечит интернетом сотни поездов уже в 2027 году",
+      "country": "Россия",
+      "eventCountry": "Россия",
+      "route": "Россия — международные грузовые направления",
+      "summary": "Россия рассчитывает в ближайшей перспективе создать собственную спутниковую группировку, которая по своим возможностям будет аналогична системе Starlink компании SpaceX. В следующем году темпы формирования низкоорбитальной группировки планируется увеличить.",
+      "fact": "Россия рассчитывает в ближайшей перспективе создать собственную спутниковую группировку, которая по своим возможностям будет аналогична системе Starlink компании SpaceX. В следующем году темпы формирования низкоорбитальной группировки планируется увеличить.",
+      "cause": "Операционное ограничение нарушило грузовое сообщение на направлении «Россия — международные грузовые направления».",
+      "consequence": "Для железнодорожных перевозок по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
+      "effect": "Для железнодорожных перевозок по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
       "sources": [
         {
-          "name": "dpworld.com",
-          "url": "https://www.dpworld.com/en/freight-routes/ship-to/france"
+          "name": "tks.ru",
+          "url": "https://www.tks.ru/technology/2026/12/21/0002/rossijskij-analog-starlink-obespechit-internetom-sotni-poezdov-uzhe-v-2027-godu/"
         }
       ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 90/100"
-    },
-    {
-      "date": "20.12.2026",
-      "importance": "Средняя",
-      "importanceScore": 74,
-      "sourceLanguage": "Иностранный",
-      "transports": [
-        "Море"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "Chennai port bets on new cargo and transhipment business as it tides over geopolitical stress",
-      "country": "Международная",
-      "eventCountry": "Международная",
-      "route": "Международные грузовые маршруты",
-      "summary": "The port handled 41.36 MT between April and.",
-      "fact": "The port handled 41.36 MT between April and.",
-      "cause": "Amid all the geopolitical disruptions taking support from a combination of measures including new shipping services, cargo incentives and diversification.",
-      "consequence": "Для морских перевозок по направлению «Международные грузовые маршруты» нужно проверить новое расписание и доступную ёмкость; возможны перенос отправки и изменение срока доставки.",
-      "effect": "Для морских перевозок по направлению «Международные грузовые маршруты» нужно проверить новое расписание и доступную ёмкость; возможны перенос отправки и изменение срока доставки.",
-      "sources": [
-        {
-          "name": "tradingview.com",
-          "url": "https://www.tradingview.com/news/moodys:96d2387c3e9d1:0-chennai-port-bets-on-new-cargo-and-transhipment-business-as-it-tides-over-geopolitical-stress/"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 74/100"
+      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
     }
   ],
   "collectorVersion": "2026-09-16-direct-impact-v2",
   "costSignals": {
-    "updatedAt": "2026-12-20T10:54:55.631137+00:00",
+    "updatedAt": "2026-12-21T13:05:50.056368+00:00",
     "fuel": [
       {
-        "date": "20.12.2026",
+        "date": "21.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
-        "fuelType": "road",
-        "fuelTypeTitle": "Автотопливо / дизель",
+        "fuelType": "crude",
+        "fuelTypeTitle": "Нефть Brent / Urals",
         "importance": "Средняя",
-        "importanceScore": 85,
-        "sourceLanguage": "Иностранный",
+        "importanceScore": 80,
+        "sourceLanguage": "Русскоязычный",
         "transports": [
-          "Авто"
+          "Авто",
+          "Море",
+          "Авиа"
         ],
         "directions": [
-          "Китай"
+          "Мировые"
         ],
-        "title": "New methodology to boost shift from diesel to electric trucks in Chinese mines",
-        "country": "Китай",
-        "eventCountry": "Китай",
-        "route": "Китай — международные грузовые направления",
-        "summary": "The Ministry of Ecology and Environment and the Ministry of Transport have jointly released a new methodology designed to accelerate the transition from diesel to electric trucks at mines across China. This methodology outlines how to measure and verify emissions reductions achieved by switching to electric trucks, paving the way for eligible projects to earn carbon credits under the China Certified Emission Reduction program, a voluntary mechanism allowing participants to trade carbon credits.",
-        "fact": "The Ministry of Ecology and Environment and the Ministry of Transport have jointly released a new methodology designed to accelerate the transition from diesel to electric trucks at mines across China. This methodology outlines how to measure and verify emissions reductions achieved by switching to electric trucks, paving the way for eligible projects to earn carbon credits under the China Certified Emission Reduction program, a voluntary mechanism allowing participants to trade carbon credits.",
-        "cause": "Опубликовано повышение рыночной цены или ценового индикатора топлива.",
-        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
-        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
+        "title": "Цены на Brent и WTI демонстрируют рост из-за напряженности на Ближнем Востоке",
+        "country": "Великобритания",
+        "eventCountry": "Великобритания",
+        "route": "Ормузский пролив",
+        "summary": "Согласно данным торгов на 09:20 по бакинскому времени, февральские фьючерсные контракты на нефть марки Brent на лондонской бирже ICE Futures увеличились в цене на $0,56 (0,62%), достигнув отметки $90,58 за баррель. За минувшую неделю нефть марки Brent прибавила в цене 6%, тогда как WTI подорожала более чем на 5%.",
+        "fact": "Согласно данным торгов на 09:20 по бакинскому времени, февральские фьючерсные контракты на нефть марки Brent на лондонской бирже ICE Futures увеличились в цене на $0,56 (0,62%), достигнув отметки $90,58 за баррель. За минувшую неделю нефть марки Brent прибавила в цене 6%, тогда как WTI подорожала более чем на 5%.",
+        "cause": "На фоне очередных ударов военизированной группировки \"Ансар Аллах\" по нефтегазовой инфраструктуре Саудовской Аравии, а также продолжающихся инцидентов с танкерами в акватории Ормузского пролива.",
+        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Море, Авиа. Новые расчёты перевозки нужно перепроверить.",
+        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Море, Авиа. Новые расчёты перевозки нужно перепроверить.",
         "movement": "↑",
         "ratePressure": "Рост затрат",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "global.chinadaily.com.cn",
-            "url": "http://global.chinadaily.com.cn/a/202612/20/WS6b276dcfe4b03ebf851a35dd.html"
+            "name": "sia.az",
+            "url": "https://sia.az/ru/news/economy/1381773.html"
           }
         ],
-        "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 85/100"
+        "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 80/100"
       },
       {
-        "date": "19.12.2026",
+        "date": "21.12.2026",
+        "category": "fuel",
+        "categoryTitle": "Топливо и ставки",
+        "fuelType": "road",
+        "fuelTypeTitle": "Автотопливо / дизель",
+        "importance": "Средняя",
+        "importanceScore": 80,
+        "sourceLanguage": "Иностранный",
+        "transports": [
+          "Авто"
+        ],
+        "directions": [
+          "Мировые"
+        ],
+        "title": "Europe's Diesel Market Hits Records in 2026 and Stays Tight Into 2027",
+        "country": "Международная",
+        "eventCountry": "Международная",
+        "route": "Европа",
+        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для автоперевозок по направлению «Европа».",
+        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для автоперевозок по направлению «Европа».",
+        "cause": "Опубликовано изменение ценового ориентира топлива.",
+        "consequence": "Сигнал по стоимости топлива для видов транспорта: Авто. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "effect": "Сигнал по стоимости топлива для видов транспорта: Авто. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "movement": "→",
+        "ratePressure": "Нейтрально / требуется проверка",
+        "officialConfirmed": null,
+        "verification": "",
+        "sources": [
+          {
+            "name": "energynews.pro",
+            "url": "https://energynews.pro/en/europes-diesel-market-hits-records-in-2026-and-stays-tight-into-2027"
+          }
+        ],
+        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 80/100"
+      },
+      {
+        "date": "21.12.2026",
+        "category": "fuel",
+        "categoryTitle": "Топливо и ставки",
+        "fuelType": "marine",
+        "fuelTypeTitle": "Судовое топливо",
+        "importance": "Средняя",
+        "importanceScore": 80,
+        "sourceLanguage": "Иностранный",
+        "transports": [
+          "Море"
+        ],
+        "directions": [
+          "Мировые"
+        ],
+        "title": "Bunker Fuel Market Growth Forecast 2036: Shipping Demand and Fuel Price Volatility Drive Market Trends",
+        "country": "Международная",
+        "eventCountry": "Международная",
+        "route": "Международные грузовые маршруты",
+        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для морских перевозок по направлению «Международные грузовые маршруты».",
+        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для морских перевозок по направлению «Международные грузовые маршруты».",
+        "cause": "Опубликовано изменение ценового ориентира топлива.",
+        "consequence": "Сигнал по стоимости топлива для видов транспорта: Море. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "effect": "Сигнал по стоимости топлива для видов транспорта: Море. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "movement": "→",
+        "ratePressure": "Нейтрально / требуется проверка",
+        "officialConfirmed": null,
+        "verification": "",
+        "sources": [
+          {
+            "name": "openpr.com",
+            "url": "https://www.openpr.com/news/4720965/bunker-fuel-market-growth-forecast-2036-shipping-demand"
+          }
+        ],
+        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 80/100"
+      },
+      {
+        "date": "21.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "air",
         "fuelTypeTitle": "Авиационное топливо",
         "importance": "Средняя",
-        "importanceScore": 80,
+        "importanceScore": 85,
         "sourceLanguage": "Иностранный",
         "transports": [
           "Авиа"
         ],
         "directions": [
-          "Мировые"
+          "Китай"
         ],
-        "title": "Made-in-India Green Jet Fuel: Ram Mohan Naidu On 80% Emission Cut & 1M Green Jobs",
-        "country": "Индия",
-        "eventCountry": "Индия",
-        "route": "Индия — международные грузовые направления",
-        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для авиаперевозок по направлению «Индия — международные грузовые направления».",
-        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для авиаперевозок по направлению «Индия — международные грузовые направления».",
-        "cause": "Опубликовано снижение рыночной цены или ценового индикатора топлива.",
-        "consequence": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авиа. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
-        "effect": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авиа. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
-        "movement": "↓",
-        "ratePressure": "Снижение затрат",
+        "title": "Antidumping: Brussels targets Chinese welding wire and sustainable aviation fuel",
+        "country": "Китай",
+        "eventCountry": "Китай",
+        "route": "Китай — международные грузовые направления",
+        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для авиаперевозок по направлению «Китай — международные грузовые направления».",
+        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для авиаперевозок по направлению «Китай — международные грузовые направления».",
+        "cause": "Опубликовано изменение ценового ориентира топлива.",
+        "consequence": "Сигнал по стоимости топлива для видов транспорта: Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "effect": "Сигнал по стоимости топлива для видов транспорта: Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "movement": "→",
+        "ratePressure": "Нейтрально / требуется проверка",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "businesstoday.in",
-            "url": "https://www.businesstoday.in/bt-tv/whats-hot/short-video/made-in-india-green-jet-fuel-ram-mohan-naidu-on-80-emission-cut-1m-green-jobs-574308-2026-12-18"
+            "name": "table.media",
+            "url": "https://table.media/en/china/news/antidumping-brussels-targets-chinese-welding-wire-and-sustainable-aviation-fuel"
           }
         ],
-        "assessment": "Сигнал влияния на логистические ставки: ↓ снижение затрат; значимость 80/100"
+        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 85/100"
       }
     ],
     "tolls": [],
     "all": [
       {
-        "date": "20.12.2026",
+        "date": "21.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
-        "fuelType": "road",
-        "fuelTypeTitle": "Автотопливо / дизель",
+        "fuelType": "crude",
+        "fuelTypeTitle": "Нефть Brent / Urals",
         "importance": "Средняя",
-        "importanceScore": 85,
-        "sourceLanguage": "Иностранный",
+        "importanceScore": 80,
+        "sourceLanguage": "Русскоязычный",
         "transports": [
-          "Авто"
+          "Авто",
+          "Море",
+          "Авиа"
         ],
         "directions": [
-          "Китай"
+          "Мировые"
         ],
-        "title": "New methodology to boost shift from diesel to electric trucks in Chinese mines",
-        "country": "Китай",
-        "eventCountry": "Китай",
-        "route": "Китай — международные грузовые направления",
-        "summary": "The Ministry of Ecology and Environment and the Ministry of Transport have jointly released a new methodology designed to accelerate the transition from diesel to electric trucks at mines across China. This methodology outlines how to measure and verify emissions reductions achieved by switching to electric trucks, paving the way for eligible projects to earn carbon credits under the China Certified Emission Reduction program, a voluntary mechanism allowing participants to trade carbon credits.",
-        "fact": "The Ministry of Ecology and Environment and the Ministry of Transport have jointly released a new methodology designed to accelerate the transition from diesel to electric trucks at mines across China. This methodology outlines how to measure and verify emissions reductions achieved by switching to electric trucks, paving the way for eligible projects to earn carbon credits under the China Certified Emission Reduction program, a voluntary mechanism allowing participants to trade carbon credits.",
-        "cause": "Опубликовано повышение рыночной цены или ценового индикатора топлива.",
-        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
-        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
+        "title": "Цены на Brent и WTI демонстрируют рост из-за напряженности на Ближнем Востоке",
+        "country": "Великобритания",
+        "eventCountry": "Великобритания",
+        "route": "Ормузский пролив",
+        "summary": "Согласно данным торгов на 09:20 по бакинскому времени, февральские фьючерсные контракты на нефть марки Brent на лондонской бирже ICE Futures увеличились в цене на $0,56 (0,62%), достигнув отметки $90,58 за баррель. За минувшую неделю нефть марки Brent прибавила в цене 6%, тогда как WTI подорожала более чем на 5%.",
+        "fact": "Согласно данным торгов на 09:20 по бакинскому времени, февральские фьючерсные контракты на нефть марки Brent на лондонской бирже ICE Futures увеличились в цене на $0,56 (0,62%), достигнув отметки $90,58 за баррель. За минувшую неделю нефть марки Brent прибавила в цене 6%, тогда как WTI подорожала более чем на 5%.",
+        "cause": "На фоне очередных ударов военизированной группировки \"Ансар Аллах\" по нефтегазовой инфраструктуре Саудовской Аравии, а также продолжающихся инцидентов с танкерами в акватории Ормузского пролива.",
+        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Море, Авиа. Новые расчёты перевозки нужно перепроверить.",
+        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Море, Авиа. Новые расчёты перевозки нужно перепроверить.",
         "movement": "↑",
         "ratePressure": "Рост затрат",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "global.chinadaily.com.cn",
-            "url": "http://global.chinadaily.com.cn/a/202612/20/WS6b276dcfe4b03ebf851a35dd.html"
+            "name": "sia.az",
+            "url": "https://sia.az/ru/news/economy/1381773.html"
           }
         ],
-        "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 85/100"
+        "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 80/100"
       },
       {
-        "date": "19.12.2026",
+        "date": "21.12.2026",
+        "category": "fuel",
+        "categoryTitle": "Топливо и ставки",
+        "fuelType": "road",
+        "fuelTypeTitle": "Автотопливо / дизель",
+        "importance": "Средняя",
+        "importanceScore": 80,
+        "sourceLanguage": "Иностранный",
+        "transports": [
+          "Авто"
+        ],
+        "directions": [
+          "Мировые"
+        ],
+        "title": "Europe's Diesel Market Hits Records in 2026 and Stays Tight Into 2027",
+        "country": "Международная",
+        "eventCountry": "Международная",
+        "route": "Европа",
+        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для автоперевозок по направлению «Европа».",
+        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для автоперевозок по направлению «Европа».",
+        "cause": "Опубликовано изменение ценового ориентира топлива.",
+        "consequence": "Сигнал по стоимости топлива для видов транспорта: Авто. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "effect": "Сигнал по стоимости топлива для видов транспорта: Авто. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "movement": "→",
+        "ratePressure": "Нейтрально / требуется проверка",
+        "officialConfirmed": null,
+        "verification": "",
+        "sources": [
+          {
+            "name": "energynews.pro",
+            "url": "https://energynews.pro/en/europes-diesel-market-hits-records-in-2026-and-stays-tight-into-2027"
+          }
+        ],
+        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 80/100"
+      },
+      {
+        "date": "21.12.2026",
+        "category": "fuel",
+        "categoryTitle": "Топливо и ставки",
+        "fuelType": "marine",
+        "fuelTypeTitle": "Судовое топливо",
+        "importance": "Средняя",
+        "importanceScore": 80,
+        "sourceLanguage": "Иностранный",
+        "transports": [
+          "Море"
+        ],
+        "directions": [
+          "Мировые"
+        ],
+        "title": "Bunker Fuel Market Growth Forecast 2036: Shipping Demand and Fuel Price Volatility Drive Market Trends",
+        "country": "Международная",
+        "eventCountry": "Международная",
+        "route": "Международные грузовые маршруты",
+        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для морских перевозок по направлению «Международные грузовые маршруты».",
+        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для морских перевозок по направлению «Международные грузовые маршруты».",
+        "cause": "Опубликовано изменение ценового ориентира топлива.",
+        "consequence": "Сигнал по стоимости топлива для видов транспорта: Море. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "effect": "Сигнал по стоимости топлива для видов транспорта: Море. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "movement": "→",
+        "ratePressure": "Нейтрально / требуется проверка",
+        "officialConfirmed": null,
+        "verification": "",
+        "sources": [
+          {
+            "name": "openpr.com",
+            "url": "https://www.openpr.com/news/4720965/bunker-fuel-market-growth-forecast-2036-shipping-demand"
+          }
+        ],
+        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 80/100"
+      },
+      {
+        "date": "21.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "air",
         "fuelTypeTitle": "Авиационное топливо",
         "importance": "Средняя",
-        "importanceScore": 80,
+        "importanceScore": 85,
         "sourceLanguage": "Иностранный",
         "transports": [
           "Авиа"
         ],
         "directions": [
-          "Мировые"
+          "Китай"
         ],
-        "title": "Made-in-India Green Jet Fuel: Ram Mohan Naidu On 80% Emission Cut & 1M Green Jobs",
-        "country": "Индия",
-        "eventCountry": "Индия",
-        "route": "Индия — международные грузовые направления",
-        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для авиаперевозок по направлению «Индия — международные грузовые направления».",
-        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для авиаперевозок по направлению «Индия — международные грузовые направления».",
-        "cause": "Опубликовано снижение рыночной цены или ценового индикатора топлива.",
-        "consequence": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авиа. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
-        "effect": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авиа. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
-        "movement": "↓",
-        "ratePressure": "Снижение затрат",
+        "title": "Antidumping: Brussels targets Chinese welding wire and sustainable aviation fuel",
+        "country": "Китай",
+        "eventCountry": "Китай",
+        "route": "Китай — международные грузовые направления",
+        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для авиаперевозок по направлению «Китай — международные грузовые направления».",
+        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для авиаперевозок по направлению «Китай — международные грузовые направления».",
+        "cause": "Опубликовано изменение ценового ориентира топлива.",
+        "consequence": "Сигнал по стоимости топлива для видов транспорта: Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "effect": "Сигнал по стоимости топлива для видов транспорта: Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "movement": "→",
+        "ratePressure": "Нейтрально / требуется проверка",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "businesstoday.in",
-            "url": "https://www.businesstoday.in/bt-tv/whats-hot/short-video/made-in-india-green-jet-fuel-ram-mohan-naidu-on-80-emission-cut-1m-green-jobs-574308-2026-12-18"
+            "name": "table.media",
+            "url": "https://table.media/en/china/news/antidumping-brussels-targets-chinese-welding-wire-and-sustainable-aviation-fuel"
           }
         ],
-        "assessment": "Сигнал влияния на логистические ставки: ↓ снижение затрат; значимость 80/100"
+        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 85/100"
       }
     ]
   },
   "regulationSignals": {
-    "updatedAt": "2026-12-20T10:54:55.631154+00:00",
+    "updatedAt": "2026-12-21T13:05:50.056379+00:00",
     "documents": [],
     "restrictions": [],
     "borders": [],
