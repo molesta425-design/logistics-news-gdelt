@@ -1,247 +1,47 @@
 {
-  "updatedAt": "2026-12-23T12:23:45.731291+00:00",
+  "updatedAt": "2026-12-24T12:32:54.810696+00:00",
   "periodHours": 24,
   "language": "ru",
   "analysisMethod": "rule-based",
   "sourceMix": {
     "target": "50/50 when available",
-    "russian": 5,
-    "foreign": 5
+    "russian": 4,
+    "foreign": 4
   },
   "notice": "Целевой баланс ленты — 50/50 русскоязычных и иностранных источников. Если в одной группе недостаточно значимых свежих публикаций, свободные места заполняются лучшими новостями из другой группы. Новости получены из общего RSS-поиска Google News и дополнительных поисков по официальным и отраслевым логистическим сайтам. Перевод выполнен локальной открытой моделью. География события, суть и конкретная причина извлекаются из публикации; материалы без установленной причины исключаются. Последствие и важность — алгоритмическая оценка; ключевые решения проверяйте по ссылке на источник.",
   "news": [
     {
-      "date": "22.12.2026",
+      "date": "24.12.2026",
       "importance": "Высокая",
       "importanceScore": 100,
       "sourceLanguage": "Русскоязычный",
       "transports": [
-        "Море"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "Иран сообщил о пожаре на нефтяном танкере у Ормузского пролива",
-      "country": "Иран",
-      "eventCountry": "Иран",
-      "route": "Ормузский пролив",
-      "summary": "Нефтяной танкер подорвался на морской мине к востоку от Ормузского пролива, заявили военно-морские силы Ирана. Иран настаивает на согласовании прохода через пролив Днём ранее, 21 декабря, британское Управление морских торговых операций сообщило о попадании снаряда в танкер примерно в 15 км к северу от города Сухар на побережье Омана.",
-      "fact": "Нефтяной танкер подорвался на морской мине к востоку от Ормузского пролива, заявили военно-морские силы Ирана. Иран настаивает на согласовании прохода через пролив Днём ранее, 21 декабря, британское Управление морских торговых операций сообщило о попадании снаряда в танкер примерно в 15 км к северу от города Сухар на побережье Омана.",
-      "cause": "Атака затронула коммерческий транспортный объект на направлении «Ормузский пролив».",
-      "consequence": "Для морских перевозок по направлению «Ормузский пролив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
-      "effect": "Для морских перевозок по направлению «Ормузский пролив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
-      "sources": [
-        {
-          "name": "tks.ru",
-          "url": "https://www.tks.ru/logistics/2026/12/22/0002/iran-soobschil-o-pozhare-na-neftyanom-tankere-u-ormuzskogo-proliva/"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
-    },
-    {
-      "date": "23.12.2026",
-      "importance": "Высокая",
-      "importanceScore": 100,
-      "sourceLanguage": "Русскоязычный",
-      "transports": [
-        "Авто",
-        "Ж/д",
-        "Море",
-        "Авиа"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "Импортерам сербских товаров упростят подтверждение права на тарифные преференции",
-      "country": "Россия",
-      "eventCountry": "Россия",
-      "route": "Россия — международные грузовые направления",
-      "summary": "Импортерам больше не придется получать заверение перевозочных документов в таможенных органах транзитных государств для подтверждения прямой поставки товаров. Поправки направлены на решение проблемы, с которой импортеры сталкиваются при подтверждении соблюдения условий предоставления тарифных преференций.",
-      "fact": "Импортерам больше не придется получать заверение перевозочных документов в таможенных органах транзитных государств для подтверждения прямой поставки товаров. Поправки направлены на решение проблемы, с которой импортеры сталкиваются при подтверждении соблюдения условий предоставления тарифных преференций.",
-      "cause": "Изменение режима таможенного или пограничного контроля повлияло на оформление на направлении «Россия — международные грузовые направления».",
-      "consequence": "Для грузовых перевозок (авто, ж/д, море, авиа) по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
-      "effect": "Для грузовых перевозок (авто, ж/д, море, авиа) по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
-      "sources": [
-        {
-          "name": "tks.ru",
-          "url": "https://www.tks.ru/news/nearby/2026/12/23/0004/importeram-serbskih-tovarov-uprostyat-podtverzhdenie-prava-na-tarifnyie-preferentsii/"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
-    },
-    {
-      "date": "23.12.2026",
-      "importance": "Высокая",
-      "importanceScore": 100,
-      "sourceLanguage": "Русскоязычный",
-      "transports": [
-        "Авто"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "В Тулу 31 декабря могут ограничить въезд большегрузов из-за непогоды – Дороги, инфраструктура – АТИ, Центр",
-      "country": "Международная",
-      "eventCountry": "Международная",
-      "route": "Международные грузовые маршруты",
-      "summary": "Власти Тулы подготовили распоряжение о временном запрете на въезд большегрузного и крупногабаритного транспорта в город со стороны Калужского шоссе. Ограничения могут начать действовать с 16:00 31 декабря и продлятся до нормализации обстановки на дорогах.",
-      "fact": "Власти Тулы подготовили распоряжение о временном запрете на въезд большегрузного и крупногабаритного транспорта в город со стороны Калужского шоссе. Ограничения могут начать действовать с 16:00 31 декабря и продлятся до нормализации обстановки на дорогах.",
-      "cause": "Из-за непогоды – Дороги, инфраструктура – АТИ, Центр.",
-      "consequence": "Для автоперевозок по направлению «Международные грузовые маршруты» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
-      "effect": "Для автоперевозок по направлению «Международные грузовые маршруты» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
-      "sources": [
-        {
-          "name": "news.ati.su",
-          "url": "https://news.ati.su/news/2026/12/23/v-tulu-31-dekabrja-mogut-ogranichit-vezd-bolshegruzov-iz-za-nepogody-630157/"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
-    },
-    {
-      "date": "23.12.2026",
-      "importance": "Высокая",
-      "importanceScore": 100,
-      "sourceLanguage": "Иностранный",
-      "transports": [
-        "Море"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "Key points from Beirut port explosion indictment",
-      "country": "Россия",
-      "eventCountry": "Россия",
-      "route": "Россия — международные грузовые направления",
-      "summary": "Key points from Beirut port explosion indictment More than six years after the vast explosion in Beirut's port that ripped through the Lebanese capital, the country's judicial system finally released the results of its investigation. The blast was in Beirut's port in a building where, according to the indictment, 2,750 tons of ammonium nitrate, a potentially explosive material, were stored alongside flammable materials including fireworks, despite repeated warnings to senior officials.",
-      "fact": "Key points from Beirut port explosion indictment More than six years after the vast explosion in Beirut's port that ripped through the Lebanese capital, the country's judicial system finally released the results of its investigation. The blast was in Beirut's port in a building where, according to the indictment, 2,750 tons of ammonium nitrate, a potentially explosive material, were stored alongside flammable materials including fireworks, despite repeated warnings to senior officials.",
-      "cause": "Атака затронула коммерческий транспортный объект на направлении «Россия — международные грузовые направления».",
-      "consequence": "Для морских перевозок по направлению «Россия — международные грузовые направления» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
-      "effect": "Для морских перевозок по направлению «Россия — международные грузовые направления» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
-      "sources": [
-        {
-          "name": "naharnet.com",
-          "url": "https://www.naharnet.com/stories/en/324624-key-points-from-beirut-port-explosion-indictment"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
-    },
-    {
-      "date": "22.12.2026",
-      "importance": "Высокая",
-      "importanceScore": 100,
-      "sourceLanguage": "Иностранный",
-      "transports": [
-        "Авто"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "The Year In Freight, Told Through The Stories You Couldn’t Stop Reading",
-      "country": "Международная",
-      "eventCountry": "Международная",
-      "route": "Международные грузовые маршруты",
-      "summary": "They line up into a single argument about an industry entering the fourth year of a freight recession that stopped being only an economic story and became a story about survival, desperation and the people willing to exploit both. Readers followed Taylor Express closing its doors in January and leaving drivers sleeping in their trucks, 16 trucking companies hitting bankruptcy court in less than a month, a Freight Distress Report counting more than 7,000 jobs cut in a single wave, and a pre-holiday stretch that put.",
-      "fact": "They line up into a single argument about an industry entering the fourth year of a freight recession that stopped being only an economic story and became a story about survival, desperation and the people willing to exploit both. Readers followed Taylor Express closing its doors in January and leaving drivers sleeping in their trucks, 16 trucking companies hitting bankruptcy court in less than a month, a Freight Distress Report counting more than 7,000 jobs cut in a single wave, and a pre-holiday stretch that put.",
-      "cause": "Because the numbers that moved markets were not the ones that moved readers, and across twelve months the stories our audience spent the most time with were not about contract pricing or capacity cycles but about stolen trucks, federal handcuffs, carriers that existed only on pap.",
-      "consequence": "Для автоперевозок по направлению «Международные грузовые маршруты» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
-      "effect": "Для автоперевозок по направлению «Международные грузовые маршруты» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
-      "sources": [
-        {
-          "name": "freightwaves.com",
-          "url": "https://www.freightwaves.com/news/the-year-in-freight-told-through-the-stories-you-couldnt-stop-reading"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
-    },
-    {
-      "date": "22.12.2026",
-      "importance": "Высокая",
-      "importanceScore": 100,
-      "sourceLanguage": "Иностранный",
-      "transports": [
-        "Море"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "LNG tanker and cargo ship struck near Khor Fakkan",
-      "country": "Великобритания / ОАЭ",
-      "eventCountry": "Великобритания / ОАЭ",
-      "route": "Ормузский пролив",
-      "summary": "An LNG tanker and a cargo ship have been struck by unidentified projectiles off the United Arab Emirates, UKMTO reports. n December 22, the United Kingdom Maritime Trade Operations (UKMTO) issued two separate security warnings concerning attacks on commercial vessels near Khor Fakkan, UAE.",
-      "fact": "An LNG tanker and a cargo ship have been struck by unidentified projectiles off the United Arab Emirates, UKMTO reports. n December 22, the United Kingdom Maritime Trade Operations (UKMTO) issued two separate security warnings concerning attacks on commercial vessels near Khor Fakkan, UAE.",
-      "cause": "Атака затронула коммерческий транспортный объект на направлении «Ормузский пролив».",
-      "consequence": "Для морских перевозок по направлению «Ормузский пролив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
-      "effect": "Для морских перевозок по направлению «Ормузский пролив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
-      "sources": [
-        {
-          "name": "safety4sea.com",
-          "url": "https://safety4sea.com/lng-tanker-and-cargo-ship-struck-near-khor-fakkan/"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
-    },
-    {
-      "date": "22.12.2026",
-      "importance": "Высокая",
-      "importanceScore": 86,
-      "sourceLanguage": "Иностранный",
-      "transports": [
-        "Море"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "Browse Recent Opinion Articles - Bio-LNG: Accelerating the transition towards sustainable shipping",
-      "country": "Международная",
-      "eventCountry": "Международная",
-      "route": "Ормузский пролив",
-      "summary": "The decarbonisation opportunity for Bio-LNG extends beyond individual vessels to some of the world’s most strategically important shipping routes. The Rotterdam-Singapore Green and Digital Shipping Corridor (GDSC) has conducted a successful pilot for the bunkering of mass-balanced[9] Bio-LNG at the Port of Rotterdam.",
-      "fact": "The decarbonisation opportunity for Bio-LNG extends beyond individual vessels to some of the world’s most strategically important shipping routes. The Rotterdam-Singapore Green and Digital Shipping Corridor (GDSC) has conducted a successful pilot for the bunkering of mass-balanced[9] Bio-LNG at the Port of Rotterdam.",
-      "cause": "Following the IMO’s adoption of its 2023 GHG Strategy and Life Cycle Assessment (LCA) Guidelines.",
-      "consequence": "Для морских перевозок по направлению «Ормузский пролив» возможны задержка, изменение маршрута и дополнительные расходы.",
-      "effect": "Для морских перевозок по направлению «Ормузский пролив» возможны задержка, изменение маршрута и дополнительные расходы.",
-      "sources": [
-        {
-          "name": "drewry.co.uk",
-          "url": "https://www.drewry.co.uk/maritime-research-opinion-browser/bio-lng-accelerating-the-transition-towards-sustainable-shipping"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 86/100"
-    },
-    {
-      "date": "23.12.2026",
-      "importance": "Средняя",
-      "importanceScore": 86,
-      "sourceLanguage": "Русскоязычный",
-      "transports": [
-        "Авто",
         "Ж/д"
       ],
       "directions": [
-        "Другие"
+        "Китай"
       ],
-      "title": "Какие новации ожидаются в сфере перевозки опасных грузов - опубликован Закон от 11 декабря 2026 г. № 183-З",
-      "country": "Беларусь / Россия",
-      "eventCountry": "Беларусь / Россия",
-      "route": "Беларусь / Россия — международные грузовые направления",
-      "summary": "На Pravo.by опубликован Закон Республики Беларусь от 11 декабря 2026 г. № 32-З «О перевозке опасных грузов».",
-      "fact": "На Pravo.by опубликован Закон Республики Беларусь от 11 декабря 2026 г. № 32-З «О перевозке опасных грузов».",
-      "cause": "Операционное ограничение нарушило грузовое сообщение на направлении «Беларусь / Россия — международные грузовые направления».",
-      "consequence": "Для грузовых перевозок (авто, ж/д) по направлению «Беларусь / Россия — международные грузовые направления» нужно проверить новое расписание и доступную ёмкость; возможны перенос отправки и изменение срока доставки.",
-      "effect": "Для грузовых перевозок (авто, ж/д) по направлению «Беларусь / Россия — международные грузовые направления» нужно проверить новое расписание и доступную ёмкость; возможны перенос отправки и изменение срока доставки.",
+      "title": "Казахстан и Китай намерены ускорить прохождение грузов через границу – Логистика, грузы – АТИ, Казахстан",
+      "country": "Китай / Казахстан",
+      "eventCountry": "Китай / Казахстан",
+      "route": "Китай — международные грузовые направления",
+      "summary": "Казахстан и Китай планируют увеличить пропускную способность пограничных переходов, синхронизировать работу таможенных органов и упростить процедуры оформления грузов. Эти вопросы обсудили в Пекине заместитель премьер-министра – министр транспорта Казахстана Асел Жанасова и председатель Главного таможенного управления КНР Сунь Мэйцзюнь, передает ТАСС.",
+      "fact": "Казахстан и Китай планируют увеличить пропускную способность пограничных переходов, синхронизировать работу таможенных органов и упростить процедуры оформления грузов. Эти вопросы обсудили в Пекине заместитель премьер-министра – министр транспорта Казахстана Асел Жанасова и председатель Главного таможенного управления КНР Сунь Мэйцзюнь, передает ТАСС.",
+      "cause": "Изменение режима таможенного или пограничного контроля повлияло на оформление на направлении «Китай — международные грузовые направления».",
+      "consequence": "Для железнодорожных перевозок по направлению «Китай — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
+      "effect": "Для железнодорожных перевозок по направлению «Китай — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
       "sources": [
         {
-          "name": "bamap.org",
-          "url": "https://bamap.org/information/news/2026_12_23_224752/"
+          "name": "news.ati.su",
+          "url": "https://news.ati.su/news/2026/12/24/kazahstan-i-kitaj-namereny-uskorit-prohozhdenie-gruzov-cherez-granitsu-280622/"
         }
       ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 86/100"
+      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
     },
     {
-      "date": "22.12.2026",
-      "importance": "Средняя",
-      "importanceScore": 80,
+      "date": "24.12.2026",
+      "importance": "Высокая",
+      "importanceScore": 100,
       "sourceLanguage": "Русскоязычный",
       "transports": [
         "Авто"
@@ -249,22 +49,164 @@
       "directions": [
         "Другие"
       ],
-      "title": "В Минске перед введением ограничений на МКАД в 2027 году расширят сеть стоянок для большегрузов",
+      "title": "Въезда в ЕС из Беларуси ожидают более 4,4 тыс. грузовиков – Автомобильные грузоперевозки – АТИ, Центр",
       "country": "Беларусь",
       "eventCountry": "Беларусь",
-      "route": "Беларусь — международные грузовые направления",
-      "summary": "В Минске с 1 января 2027 года начнёт действовать запрет на движение большегрузов по МКАД с 06:00 до 21:00. Чтобы избежать хаотичной парковки фур в жилых зонах, городские власти усилят контроль за нарушителями и расширят сеть специализированных стоянок, передаёт агентство «Минск-Новости».",
-      "fact": "В Минске с 1 января 2027 года начнёт действовать запрет на движение большегрузов по МКАД с 06:00 до 21:00. Чтобы избежать хаотичной парковки фур в жилых зонах, городские власти усилят контроль за нарушителями и расширят сеть специализированных стоянок, передаёт агентство «Минск-Новости».",
-      "cause": "Операционное ограничение нарушило грузовое сообщение на направлении «Беларусь — международные грузовые направления».",
-      "consequence": "Для автоперевозок по направлению «Беларусь — международные грузовые направления» нужно проверить новое расписание и доступную ёмкость; возможны перенос отправки и изменение срока доставки.",
-      "effect": "Для автоперевозок по направлению «Беларусь — международные грузовые направления» нужно проверить новое расписание и доступную ёмкость; возможны перенос отправки и изменение срока доставки.",
+      "route": "Европа",
+      "summary": "На границе Беларуси въезда в Евросоюз ждут свыше 4,4 тыс. За последние сутки польские службы приняли 36% грузовиков от нормы.",
+      "fact": "На границе Беларуси въезда в Евросоюз ждут свыше 4,4 тыс. За последние сутки польские службы приняли 36% грузовиков от нормы.",
+      "cause": "Изменение режима таможенного или пограничного контроля повлияло на оформление на направлении «Европа».",
+      "consequence": "Для автоперевозок по направлению «Европа» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
+      "effect": "Для автоперевозок по направлению «Европа» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
       "sources": [
         {
           "name": "news.ati.su",
-          "url": "https://news.ati.su/news/2026/12/22/v-minske-pered-vvedeniem-ogranichenij-na-mkad-v-2027-godu-rasshirjat-set-stojanok-dlja-bolshegruzov-194474/"
+          "url": "https://news.ati.su/news/2026/12/24/vezda-v-es-iz-belarusi-ozhidajut-bolee-44-tys-gruzovikov-226472/"
         }
       ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 80/100"
+      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
+    },
+    {
+      "date": "24.12.2026",
+      "importance": "Высокая",
+      "importanceScore": 100,
+      "sourceLanguage": "Русскоязычный",
+      "transports": [
+        "Авто"
+      ],
+      "directions": [
+        "Другие"
+      ],
+      "title": "Грузоперевозки по новым правилам: что изменилось для перевозчиков, экспедиторов и грузоотправителей",
+      "country": "Россия",
+      "eventCountry": "Россия",
+      "route": "Россия — международные грузовые направления",
+      "summary": "С 18 декабря 2026 года в России действуют новые Правила перевозок грузов автомобильным транспортом, утвержденные приказом Минтранса России от 15.10.2026 года N 433. Правила регулируют организацию автомобильных грузоперевозок, оформление перевозочных документов, прием и выдачу грузов, обеспечение их сохранности, а также взаимодействие участников транспортного процесса.",
+      "fact": "С 18 декабря 2026 года в России действуют новые Правила перевозок грузов автомобильным транспортом, утвержденные приказом Минтранса России от 15.10.2026 года N 433. Правила регулируют организацию автомобильных грузоперевозок, оформление перевозочных документов, прием и выдачу грузов, обеспечение их сохранности, а также взаимодействие участников транспортного процесса.",
+      "cause": "Введение новых обязательных правил изменило порядок перевозки или оформления грузов на направлении «Россия — международные грузовые направления».",
+      "consequence": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны задержка, изменение маршрута и дополнительные расходы.",
+      "effect": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны задержка, изменение маршрута и дополнительные расходы.",
+      "sources": [
+        {
+          "name": "tks.ru",
+          "url": "https://www.tks.ru/logistics/2026/12/24/0004/gruzoperevozki-po-novyim-pravilam-chto-izmenilos-dlya-perevozchikov-ekspeditorov-i-gruzootpravitelej/"
+        }
+      ],
+      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
+    },
+    {
+      "date": "23.12.2026",
+      "importance": "Высокая",
+      "importanceScore": 100,
+      "sourceLanguage": "Русскоязычный",
+      "transports": [
+        "Ж/д",
+        "Море"
+      ],
+      "directions": [
+        "Другие"
+      ],
+      "title": "Крымский мост восстанавливают круглосуточно после повреждения железнодорожной части",
+      "country": "Международная",
+      "eventCountry": "Международная",
+      "route": "Международные грузовые маршруты",
+      "summary": "Конкретную дату возвращения поездов дальнего следования на мост к утру 23 декабря в кабмине не назвали. После первой остановили проезд автомобилей, после второй ограничения затронули и железную дорогу.",
+      "fact": "Конкретную дату возвращения поездов дальнего следования на мост к утру 23 декабря в кабмине не назвали. После первой остановили проезд автомобилей, после второй ограничения затронули и железную дорогу.",
+      "cause": "После повреждения железнодорожной части.",
+      "consequence": "Для грузовых перевозок (ж/д, море) по направлению «Международные грузовые маршруты» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
+      "effect": "Для грузовых перевозок (ж/д, море) по направлению «Международные грузовые маршруты» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
+      "sources": [
+        {
+          "name": "tks.ru",
+          "url": "https://www.tks.ru/logistics/2026/12/23/0002/kryimskij-most-vosstanavlivayut-kruglosutochno-posle-povrezhdeniya-zheleznodorozhnoj-chasti/"
+        }
+      ],
+      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
+    },
+    {
+      "date": "24.12.2026",
+      "importance": "Высокая",
+      "importanceScore": 100,
+      "sourceLanguage": "Иностранный",
+      "transports": [
+        "Ж/д",
+        "Море"
+      ],
+      "directions": [
+        "Другие"
+      ],
+      "title": "Manager - EXIM Sales - Rail & Inland Terminals - Ahmedabad Job Vacancy in Ahmedabad, India",
+      "country": "Индия",
+      "eventCountry": "Индия",
+      "route": "Индия — международные грузовые направления",
+      "summary": "Deliver EXIM volume (TEU) and revenue targets for Rail, ICD/Terminal, CFS and end-to-end solutions across assigned accounts and territory. Drive sales to end customers (BCOs), with a focus on converting road and alternate-route volumes to rail and integrated port-to-door solutions.",
+      "fact": "Deliver EXIM volume (TEU) and revenue targets for Rail, ICD/Terminal, CFS and end-to-end solutions across assigned accounts and territory. Drive sales to end customers (BCOs), with a focus on converting road and alternate-route volumes to rail and integrated port-to-door solutions.",
+      "cause": "Приостановка сервиса или доступа к инфраструктуре ограничила перевозки на направлении «Индия — международные грузовые направления».",
+      "consequence": "Для грузовых перевозок (ж/д, море) по направлению «Индия — международные грузовые направления» возможны перенаправление груза, очередь и увеличение срока и стоимости доставки.",
+      "effect": "Для грузовых перевозок (ж/д, море) по направлению «Индия — международные грузовые направления» возможны перенаправление груза, очередь и увеличение срока и стоимости доставки.",
+      "sources": [
+        {
+          "name": "dpworld.com",
+          "url": "https://www.dpworld.com/en/careers/vacancies/manager-exim-sales-rail-and-inland-terminals-ahmedabad-orc-req-29065"
+        }
+      ],
+      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
+    },
+    {
+      "date": "23.12.2026",
+      "importance": "Средняя",
+      "importanceScore": 100,
+      "sourceLanguage": "Иностранный",
+      "transports": [
+        "Море"
+      ],
+      "directions": [
+        "Китай"
+      ],
+      "title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
+      "country": "Китай / США",
+      "eventCountry": "Китай / США",
+      "route": "Китай — международные грузовые направления",
+      "summary": "Container shipping rates rose again on all four major trans-Pacific export lanes, SONAR data contributor Freightos said, as pre-Lunar New Year demand, tariff worries and port congestion lifted prices. West Coast prices rose 3% to $6,811 per forty-foot container while Asia-U.S.East Coast rates also increased by 3%, to $8,616 per FEU.",
+      "fact": "Container shipping rates rose again on all four major trans-Pacific export lanes, SONAR data contributor Freightos said, as pre-Lunar New Year demand, tariff worries and port congestion lifted prices. West Coast prices rose 3% to $6,811 per forty-foot container while Asia-U.S.East Coast rates also increased by 3%, to $8,616 per FEU.",
+      "cause": "Скопление грузов или транспорта снизило пропускную способность на направлении «Китай — международные грузовые направления».",
+      "consequence": "Для морских перевозок по направлению «Китай — международные грузовые направления» вероятны ожидание свободного слота, простой и дополнительные расходы на хранение.",
+      "effect": "Для морских перевозок по направлению «Китай — международные грузовые направления» вероятны ожидание свободного слота, простой и дополнительные расходы на хранение.",
+      "sources": [
+        {
+          "name": "freightwaves.com",
+          "url": "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811"
+        }
+      ],
+      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
+    },
+    {
+      "date": "23.12.2026",
+      "importance": "Средняя",
+      "importanceScore": 100,
+      "sourceLanguage": "Иностранный",
+      "transports": [
+        "Море"
+      ],
+      "directions": [
+        "Китай"
+      ],
+      "title": "News Asian port congestion restricts capacity released by Suez transit returns",
+      "country": "Китай / Индия",
+      "eventCountry": "Китай / Индия",
+      "route": "Китай — международные грузовые направления",
+      "summary": "Port congestion and strong seasonal cargo demand are playing their part in masking what appears to be a growing imbalance between containership supply and demand as major operators prepare to return services to the Suez Canal. Having started 2026 with uncertainty as to when we would see a full return to Suez transits, it is now claimed just north of 1% of the global box fleet is routing around the Cape of Good Hope, with the shorter Suez route decreasing vessel demand pressures and adding capacity and thereby reduc.",
+      "fact": "Port congestion and strong seasonal cargo demand are playing their part in masking what appears to be a growing imbalance between containership supply and demand as major operators prepare to return services to the Suez Canal. Having started 2026 with uncertainty as to when we would see a full return to Suez transits, it is now claimed just north of 1% of the global box fleet is routing around the Cape of Good Hope, with the shorter Suez route decreasing vessel demand pressures and adding capacity and thereby reduc.",
+      "cause": "Скопление грузов или транспорта снизило пропускную способность на направлении «Китай — международные грузовые направления».",
+      "consequence": "Для морских перевозок по направлению «Китай — международные грузовые направления» вероятны ожидание свободного слота, простой и дополнительные расходы на хранение.",
+      "effect": "Для морских перевозок по направлению «Китай — международные грузовые направления» вероятны ожидание свободного слота, простой и дополнительные расходы на хранение.",
+      "sources": [
+        {
+          "name": "theloadstar.com",
+          "url": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns/"
+        }
+      ],
+      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
     },
     {
       "date": "23.12.2026",
@@ -277,19 +219,19 @@
       "directions": [
         "Другие"
       ],
-      "title": "Oil Prices Jump as Middle East Shipping and Energy Infrastructure Risks Intensify",
-      "country": "Международная",
-      "eventCountry": "Международная",
-      "route": "Ближний Восток",
-      "summary": "- Crude rose after reported attacks on energy infrastructure and shipping in the region The route is central to global energy flows, so threats to shipping can raise freight, insurance and precautionary inventory costs even before a sustained supply loss is confirmed. The immediate significance for energy and Crude Oil is the way the latest development changes expectations rather than simply the level of prices.",
-      "fact": "- Crude rose after reported attacks on energy infrastructure and shipping in the region The route is central to global energy flows, so threats to shipping can raise freight, insurance and precautionary inventory costs even before a sustained supply loss is confirmed. The immediate significance for energy and Crude Oil is the way the latest development changes expectations rather than simply the level of prices.",
-      "cause": "Операционное ограничение нарушило грузовое сообщение на направлении «Ближний Восток».",
-      "consequence": "Для морских перевозок по направлению «Ближний Восток» нужно проверить новое расписание и доступную ёмкость; возможны перенос отправки и изменение срока доставки.",
-      "effect": "Для морских перевозок по направлению «Ближний Восток» нужно проверить новое расписание и доступную ёмкость; возможны перенос отправки и изменение срока доставки.",
+      "title": "A 43,000-ton British navy fuel tanker is back at sea for the first time in two and a half years, after being parked because there weren't enough sailors to run her, and waking her up took about 18 months of yard work, longer than she sat idle before it began",
+      "country": "Великобритания",
+      "eventCountry": "Великобритания",
+      "route": "Великобритания — международные грузовые направления",
+      "summary": "Britain’s been short of people to run its navy’s support ships for a few years now, and in 2024 that shortage caught up with RFA Tiderace, a 662-foot fuel tanker that wasn’t even six years into the job. There weren’t enough sailors to go around, so she got tied up while the service put the people it did have on other ships.",
+      "fact": "Britain’s been short of people to run its navy’s support ships for a few years now, and in 2024 that shortage caught up with RFA Tiderace, a 662-foot fuel tanker that wasn’t even six years into the job. There weren’t enough sailors to go around, so she got tied up while the service put the people it did have on other ships.",
+      "cause": "Because there weren't enough sailors to run her, and waking her up took about 18 months of yard work, longer than she sat idle before it began.",
+      "consequence": "Для морских перевозок по направлению «Великобритания — международные грузовые направления» нужно проверить новое расписание и доступную ёмкость; возможны перенос отправки и изменение срока доставки.",
+      "effect": "Для морских перевозок по направлению «Великобритания — международные грузовые направления» нужно проверить новое расписание и доступную ёмкость; возможны перенос отправки и изменение срока доставки.",
       "sources": [
         {
-          "name": "kalkine.co.uk",
-          "url": "https://kalkine.co.uk/news/general-news/oil-prices-jump-as-middle-east-shipping-and-energy-infrastructure-risks-intensify"
+          "name": "autonocion.com",
+          "url": "https://www.autonocion.com/us/43000-ton-british-tanker-back-at-sea-18-months/"
         }
       ],
       "assessment": "Алгоритмическая значимость для грузовой логистики: 74/100"
@@ -297,16 +239,16 @@
   ],
   "collectorVersion": "2026-09-16-direct-impact-v2",
   "costSignals": {
-    "updatedAt": "2026-12-23T12:28:46.903982+00:00",
+    "updatedAt": "2026-12-24T12:33:53.154045+00:00",
     "fuel": [
       {
-        "date": "22.12.2026",
+        "date": "23.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "crude",
         "fuelTypeTitle": "Нефть Brent / Urals",
         "importance": "Средняя",
-        "importanceScore": 80,
+        "importanceScore": 85,
         "sourceLanguage": "Русскоязычный",
         "transports": [
           "Авто",
@@ -314,15 +256,15 @@
           "Авиа"
         ],
         "directions": [
-          "Мировые"
+          "РФ"
         ],
-        "title": "Цена Urals в балтийских портах к 18 декабря снизилась до $56,19",
-        "country": "Международная",
-        "eventCountry": "Международная",
-        "route": "Международные грузовые маршруты",
-        "summary": "Цена Urals в балтийских портах к 18 декабря снизилась до $56,19 Цена Urals в балтийских портах за неделю к 18 декабря снизилась на $2,52 за баррель — до $56,19 за баррель.",
-        "fact": "Цена Urals в балтийских портах к 18 декабря снизилась до $56,19 Цена Urals в балтийских портах за неделю к 18 декабря снизилась на $2,52 за баррель — до $56,19 за баррель.",
-        "cause": "Опубликовано изменение ценового ориентира топлива.",
+        "title": "Цена на российский Urals упала до $49 за баррель, в октябре было $100",
+        "country": "Россия / Индия",
+        "eventCountry": "Россия / Индия",
+        "route": "Балтийский регион",
+        "summary": "Цена на российский Urals упала до $49 за баррель, в октябре было $100 Дисконт на нефть Urals к Brent достиг почти $40 за баррель, максимума с начала 2023 года. Российская нефть Urals продается со скидкой, какой не было с начала 2023 года, когда ЕС ввел эмбарго на российскую нефть.",
+        "fact": "Цена на российский Urals упала до $49 за баррель, в октябре было $100 Дисконт на нефть Urals к Brent достиг почти $40 за баррель, максимума с начала 2023 года. Российская нефть Urals продается со скидкой, какой не было с начала 2023 года, когда ЕС ввел эмбарго на российскую нефть.",
+        "cause": "После того как на рынок вернулась нефть с Ближнего Востока, индийские НПЗ стали покупать ее охотнее, чем российскую, а у России выбивают все большие скидки.",
         "consequence": "Сигнал по стоимости топлива для видов транспорта: Авто, Море, Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
         "effect": "Сигнал по стоимости топлива для видов транспорта: Авто, Море, Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
         "movement": "→",
@@ -331,33 +273,33 @@
         "verification": "",
         "sources": [
           {
-            "name": "investfuture.ru",
-            "url": "https://investfuture.ru/articles/cena-urals-v-baltiiskih-portah-k-18-dekabrya-snizilas-do-56-19-59e15fc7ac1aca1d"
+            "name": "dialog.ua",
+            "url": "https://www.dialog.ua/business/tsena-na-rossiyskiy-urals-upala-do-za-barrel-v-oktyabre.html"
           }
         ],
-        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 80/100"
+        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 85/100"
       },
       {
-        "date": "22.12.2026",
+        "date": "23.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "road",
         "fuelTypeTitle": "Автотопливо / дизель",
-        "importance": "Средняя",
-        "importanceScore": 85,
+        "importance": "Высокая",
+        "importanceScore": 90,
         "sourceLanguage": "Иностранный",
         "transports": [
           "Авто"
         ],
         "directions": [
-          "Мировые"
+          "РФ"
         ],
-        "title": "Transnet’s First-Half Loss Widens on Power, Diesel Costs",
-        "country": "Международная",
-        "eventCountry": "Международная",
-        "route": "Международные грузовые маршруты",
-        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для автоперевозок по направлению «Международные грузовые маршруты».",
-        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для автоперевозок по направлению «Международные грузовые маршруты».",
+        "title": "IAEA head satisfied with diesel supplies at Ukraine's Russian-held Zaporizhzhia nuclear plant",
+        "country": "Россия",
+        "eventCountry": "Россия",
+        "route": "Россия — международные грузовые направления",
+        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для автоперевозок по направлению «Россия — международные грузовые направления».",
+        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для автоперевозок по направлению «Россия — международные грузовые направления».",
         "cause": "Опубликовано изменение ценового ориентира топлива.",
         "consequence": "Сигнал по стоимости топлива для видов транспорта: Авто. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
         "effect": "Сигнал по стоимости топлива для видов транспорта: Авто. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
@@ -367,14 +309,50 @@
         "verification": "",
         "sources": [
           {
-            "name": "bloomberg.com",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-22/transnet-s-first-half-loss-widens-on-electricity-diesel-costs"
+            "name": "reuters.com",
+            "url": "https://www.reuters.com/business/energy/iaea-head-satisfied-with-diesel-supplies-ukraines-russian-held-zaporizhzhia-2026-12-23/"
+          }
+        ],
+        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 90/100"
+      },
+      {
+        "date": "24.12.2026",
+        "category": "fuel",
+        "categoryTitle": "Топливо и ставки",
+        "fuelType": "marine",
+        "fuelTypeTitle": "Судовое топливо",
+        "importance": "Средняя",
+        "importanceScore": 85,
+        "sourceLanguage": "Иностранный",
+        "transports": [
+          "Море"
+        ],
+        "directions": [
+          "Китай"
+        ],
+        "title": "ANDATEE CHINA MARINE FUEL SVCS CORP Market Cap – OTC:AMCF",
+        "country": "Китай",
+        "eventCountry": "Китай",
+        "route": "Китай — международные грузовые направления",
+        "summary": "As of Dec 24, 2026, ANDATEE CHINA MARINE FUEL SVCS CORP market cap is 10.00 USD. It moves with the AMCF stock price and the number of shares outstanding — track both below alongside yearly changes to see what drives ANDATEE CHINA MARINE FUEL SVCS CORP valuation.",
+        "fact": "As of Dec 24, 2026, ANDATEE CHINA MARINE FUEL SVCS CORP market cap is 10.00 USD. It moves with the AMCF stock price and the number of shares outstanding — track both below alongside yearly changes to see what drives ANDATEE CHINA MARINE FUEL SVCS CORP valuation.",
+        "cause": "Опубликовано изменение ценового ориентира топлива.",
+        "consequence": "Сигнал по стоимости топлива для видов транспорта: Море. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "effect": "Сигнал по стоимости топлива для видов транспорта: Море. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "movement": "→",
+        "ratePressure": "Нейтрально / требуется проверка",
+        "officialConfirmed": null,
+        "verification": "",
+        "sources": [
+          {
+            "name": "tradingview.com",
+            "url": "https://www.tradingview.com/symbols/OTC-AMCF/financials-market-cap/"
           }
         ],
         "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 85/100"
       },
       {
-        "date": "23.12.2026",
+        "date": "24.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "air",
@@ -388,12 +366,12 @@
         "directions": [
           "Китай"
         ],
-        "title": "Cathay Pacific cuts fuel surcharges for second time in Dec as jet fuel prices ease",
+        "title": "Cathay Pacific cuts fuel surcharges for second time this month as jet fuel prices ease, Money News",
         "country": "Китай",
         "eventCountry": "Китай",
         "route": "Китай — международные грузовые направления",
-        "summary": "Cathay Pacific cuts fuel surcharges for second time in December as jet fuel prices ease HONG KONG – Hong Kong’s flagship carrier Cathay Pacific Airways said on Dec 23 it would cut passenger fuel surcharges from Jan 1, the second reduction announced in December, as jet fuel prices retreat from their September peak. The carrier said the surcharge on long-haul flights between Hong Kong and destinations including the South West Pacific, North America, Europe, the Middle East and Africa will fall to HK$975 (S$162) per s.",
-        "fact": "Cathay Pacific cuts fuel surcharges for second time in December as jet fuel prices ease HONG KONG – Hong Kong’s flagship carrier Cathay Pacific Airways said on Dec 23 it would cut passenger fuel surcharges from Jan 1, the second reduction announced in December, as jet fuel prices retreat from their September peak. The carrier said the surcharge on long-haul flights between Hong Kong and destinations including the South West Pacific, North America, Europe, the Middle East and Africa will fall to HK$975 (S$162) per s.",
+        "summary": "HONG KONG — Hong Kong's flagship carrier Cathay Pacific Airways said on Wednesday (Dec 23) it would cut passenger fuel surcharges from Jan 1, the second reduction announced this month, as jet fuel prices retreat from their September peak. The carrier said the surcharge on long-haul flights between Hong Kong and destinations including the South West Pacific, North America, Europe, the Middle East and Africa will fall to HK$975 (S$162) per sector from HK$1,191, a cut of about 18 per cent.",
+        "fact": "HONG KONG — Hong Kong's flagship carrier Cathay Pacific Airways said on Wednesday (Dec 23) it would cut passenger fuel surcharges from Jan 1, the second reduction announced this month, as jet fuel prices retreat from their September peak. The carrier said the surcharge on long-haul flights between Hong Kong and destinations including the South West Pacific, North America, Europe, the Middle East and Africa will fall to HK$975 (S$162) per sector from HK$1,191, a cut of about 18 per cent.",
         "cause": "Опубликовано изменение ценового ориентира топлива.",
         "consequence": "Сигнал по стоимости топлива для видов транспорта: Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
         "effect": "Сигнал по стоимости топлива для видов транспорта: Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
@@ -403,8 +381,8 @@
         "verification": "",
         "sources": [
           {
-            "name": "straitstimes.com",
-            "url": "https://www.straitstimes.com/asia/east-asia/cathay-pacific-cuts-fuel-surcharges-for-second-time-in-dec-as-jet-fuel-prices-ease"
+            "name": "asiaone.com",
+            "url": "https://www.asiaone.com/money/cathay-pacific-cuts-fuel-surcharges-second-time-month-jet-fuel-prices-ease"
           }
         ],
         "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 85/100"
@@ -413,13 +391,13 @@
     "tolls": [],
     "all": [
       {
-        "date": "22.12.2026",
+        "date": "23.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "crude",
         "fuelTypeTitle": "Нефть Brent / Urals",
         "importance": "Средняя",
-        "importanceScore": 80,
+        "importanceScore": 85,
         "sourceLanguage": "Русскоязычный",
         "transports": [
           "Авто",
@@ -427,15 +405,15 @@
           "Авиа"
         ],
         "directions": [
-          "Мировые"
+          "РФ"
         ],
-        "title": "Цена Urals в балтийских портах к 18 декабря снизилась до $56,19",
-        "country": "Международная",
-        "eventCountry": "Международная",
-        "route": "Международные грузовые маршруты",
-        "summary": "Цена Urals в балтийских портах к 18 декабря снизилась до $56,19 Цена Urals в балтийских портах за неделю к 18 декабря снизилась на $2,52 за баррель — до $56,19 за баррель.",
-        "fact": "Цена Urals в балтийских портах к 18 декабря снизилась до $56,19 Цена Urals в балтийских портах за неделю к 18 декабря снизилась на $2,52 за баррель — до $56,19 за баррель.",
-        "cause": "Опубликовано изменение ценового ориентира топлива.",
+        "title": "Цена на российский Urals упала до $49 за баррель, в октябре было $100",
+        "country": "Россия / Индия",
+        "eventCountry": "Россия / Индия",
+        "route": "Балтийский регион",
+        "summary": "Цена на российский Urals упала до $49 за баррель, в октябре было $100 Дисконт на нефть Urals к Brent достиг почти $40 за баррель, максимума с начала 2023 года. Российская нефть Urals продается со скидкой, какой не было с начала 2023 года, когда ЕС ввел эмбарго на российскую нефть.",
+        "fact": "Цена на российский Urals упала до $49 за баррель, в октябре было $100 Дисконт на нефть Urals к Brent достиг почти $40 за баррель, максимума с начала 2023 года. Российская нефть Urals продается со скидкой, какой не было с начала 2023 года, когда ЕС ввел эмбарго на российскую нефть.",
+        "cause": "После того как на рынок вернулась нефть с Ближнего Востока, индийские НПЗ стали покупать ее охотнее, чем российскую, а у России выбивают все большие скидки.",
         "consequence": "Сигнал по стоимости топлива для видов транспорта: Авто, Море, Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
         "effect": "Сигнал по стоимости топлива для видов транспорта: Авто, Море, Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
         "movement": "→",
@@ -444,33 +422,33 @@
         "verification": "",
         "sources": [
           {
-            "name": "investfuture.ru",
-            "url": "https://investfuture.ru/articles/cena-urals-v-baltiiskih-portah-k-18-dekabrya-snizilas-do-56-19-59e15fc7ac1aca1d"
+            "name": "dialog.ua",
+            "url": "https://www.dialog.ua/business/tsena-na-rossiyskiy-urals-upala-do-za-barrel-v-oktyabre.html"
           }
         ],
-        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 80/100"
+        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 85/100"
       },
       {
-        "date": "22.12.2026",
+        "date": "23.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "road",
         "fuelTypeTitle": "Автотопливо / дизель",
-        "importance": "Средняя",
-        "importanceScore": 85,
+        "importance": "Высокая",
+        "importanceScore": 90,
         "sourceLanguage": "Иностранный",
         "transports": [
           "Авто"
         ],
         "directions": [
-          "Мировые"
+          "РФ"
         ],
-        "title": "Transnet’s First-Half Loss Widens on Power, Diesel Costs",
-        "country": "Международная",
-        "eventCountry": "Международная",
-        "route": "Международные грузовые маршруты",
-        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для автоперевозок по направлению «Международные грузовые маршруты».",
-        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для автоперевозок по направлению «Международные грузовые маршруты».",
+        "title": "IAEA head satisfied with diesel supplies at Ukraine's Russian-held Zaporizhzhia nuclear plant",
+        "country": "Россия",
+        "eventCountry": "Россия",
+        "route": "Россия — международные грузовые направления",
+        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для автоперевозок по направлению «Россия — международные грузовые направления».",
+        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для автоперевозок по направлению «Россия — международные грузовые направления».",
         "cause": "Опубликовано изменение ценового ориентира топлива.",
         "consequence": "Сигнал по стоимости топлива для видов транспорта: Авто. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
         "effect": "Сигнал по стоимости топлива для видов транспорта: Авто. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
@@ -480,14 +458,50 @@
         "verification": "",
         "sources": [
           {
-            "name": "bloomberg.com",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-22/transnet-s-first-half-loss-widens-on-electricity-diesel-costs"
+            "name": "reuters.com",
+            "url": "https://www.reuters.com/business/energy/iaea-head-satisfied-with-diesel-supplies-ukraines-russian-held-zaporizhzhia-2026-12-23/"
+          }
+        ],
+        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 90/100"
+      },
+      {
+        "date": "24.12.2026",
+        "category": "fuel",
+        "categoryTitle": "Топливо и ставки",
+        "fuelType": "marine",
+        "fuelTypeTitle": "Судовое топливо",
+        "importance": "Средняя",
+        "importanceScore": 85,
+        "sourceLanguage": "Иностранный",
+        "transports": [
+          "Море"
+        ],
+        "directions": [
+          "Китай"
+        ],
+        "title": "ANDATEE CHINA MARINE FUEL SVCS CORP Market Cap – OTC:AMCF",
+        "country": "Китай",
+        "eventCountry": "Китай",
+        "route": "Китай — международные грузовые направления",
+        "summary": "As of Dec 24, 2026, ANDATEE CHINA MARINE FUEL SVCS CORP market cap is 10.00 USD. It moves with the AMCF stock price and the number of shares outstanding — track both below alongside yearly changes to see what drives ANDATEE CHINA MARINE FUEL SVCS CORP valuation.",
+        "fact": "As of Dec 24, 2026, ANDATEE CHINA MARINE FUEL SVCS CORP market cap is 10.00 USD. It moves with the AMCF stock price and the number of shares outstanding — track both below alongside yearly changes to see what drives ANDATEE CHINA MARINE FUEL SVCS CORP valuation.",
+        "cause": "Опубликовано изменение ценового ориентира топлива.",
+        "consequence": "Сигнал по стоимости топлива для видов транспорта: Море. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "effect": "Сигнал по стоимости топлива для видов транспорта: Море. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "movement": "→",
+        "ratePressure": "Нейтрально / требуется проверка",
+        "officialConfirmed": null,
+        "verification": "",
+        "sources": [
+          {
+            "name": "tradingview.com",
+            "url": "https://www.tradingview.com/symbols/OTC-AMCF/financials-market-cap/"
           }
         ],
         "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 85/100"
       },
       {
-        "date": "23.12.2026",
+        "date": "24.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "air",
@@ -501,12 +515,12 @@
         "directions": [
           "Китай"
         ],
-        "title": "Cathay Pacific cuts fuel surcharges for second time in Dec as jet fuel prices ease",
+        "title": "Cathay Pacific cuts fuel surcharges for second time this month as jet fuel prices ease, Money News",
         "country": "Китай",
         "eventCountry": "Китай",
         "route": "Китай — международные грузовые направления",
-        "summary": "Cathay Pacific cuts fuel surcharges for second time in December as jet fuel prices ease HONG KONG – Hong Kong’s flagship carrier Cathay Pacific Airways said on Dec 23 it would cut passenger fuel surcharges from Jan 1, the second reduction announced in December, as jet fuel prices retreat from their September peak. The carrier said the surcharge on long-haul flights between Hong Kong and destinations including the South West Pacific, North America, Europe, the Middle East and Africa will fall to HK$975 (S$162) per s.",
-        "fact": "Cathay Pacific cuts fuel surcharges for second time in December as jet fuel prices ease HONG KONG – Hong Kong’s flagship carrier Cathay Pacific Airways said on Dec 23 it would cut passenger fuel surcharges from Jan 1, the second reduction announced in December, as jet fuel prices retreat from their September peak. The carrier said the surcharge on long-haul flights between Hong Kong and destinations including the South West Pacific, North America, Europe, the Middle East and Africa will fall to HK$975 (S$162) per s.",
+        "summary": "HONG KONG — Hong Kong's flagship carrier Cathay Pacific Airways said on Wednesday (Dec 23) it would cut passenger fuel surcharges from Jan 1, the second reduction announced this month, as jet fuel prices retreat from their September peak. The carrier said the surcharge on long-haul flights between Hong Kong and destinations including the South West Pacific, North America, Europe, the Middle East and Africa will fall to HK$975 (S$162) per sector from HK$1,191, a cut of about 18 per cent.",
+        "fact": "HONG KONG — Hong Kong's flagship carrier Cathay Pacific Airways said on Wednesday (Dec 23) it would cut passenger fuel surcharges from Jan 1, the second reduction announced this month, as jet fuel prices retreat from their September peak. The carrier said the surcharge on long-haul flights between Hong Kong and destinations including the South West Pacific, North America, Europe, the Middle East and Africa will fall to HK$975 (S$162) per sector from HK$1,191, a cut of about 18 per cent.",
         "cause": "Опубликовано изменение ценового ориентира топлива.",
         "consequence": "Сигнал по стоимости топлива для видов транспорта: Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
         "effect": "Сигнал по стоимости топлива для видов транспорта: Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
@@ -516,8 +530,8 @@
         "verification": "",
         "sources": [
           {
-            "name": "straitstimes.com",
-            "url": "https://www.straitstimes.com/asia/east-asia/cathay-pacific-cuts-fuel-surcharges-for-second-time-in-dec-as-jet-fuel-prices-ease"
+            "name": "asiaone.com",
+            "url": "https://www.asiaone.com/money/cathay-pacific-cuts-fuel-surcharges-second-time-month-jet-fuel-prices-ease"
           }
         ],
         "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 85/100"
@@ -525,82 +539,12 @@
     ]
   },
   "regulationSignals": {
-    "updatedAt": "2026-12-23T12:28:46.903997+00:00",
+    "updatedAt": "2026-12-24T12:33:53.154058+00:00",
     "documents": [],
     "restrictions": [],
     "borders": [],
-    "tariffs": [
-      {
-        "date": "23.12.2026",
-        "importance": "Высокая",
-        "importanceScore": 100,
-        "sourceLanguage": "Русскоязычный",
-        "transports": [
-          "Авто",
-          "Ж/д",
-          "Море",
-          "Авиа"
-        ],
-        "directions": [
-          "Другие"
-        ],
-        "title": "Импортерам сербских товаров упростят подтверждение права на тарифные преференции",
-        "country": "Россия",
-        "eventCountry": "Россия",
-        "route": "Россия — международные грузовые направления",
-        "summary": "Импортерам больше не придется получать заверение перевозочных документов в таможенных органах транзитных государств для подтверждения прямой поставки товаров. Поправки направлены на решение проблемы, с которой импортеры сталкиваются при подтверждении соблюдения условий предоставления тарифных преференций.",
-        "fact": "Импортерам больше не придется получать заверение перевозочных документов в таможенных органах транзитных государств для подтверждения прямой поставки товаров. Поправки направлены на решение проблемы, с которой импортеры сталкиваются при подтверждении соблюдения условий предоставления тарифных преференций.",
-        "cause": "Изменение режима таможенного или пограничного контроля повлияло на оформление на направлении «Россия — международные грузовые направления».",
-        "consequence": "Для грузовых перевозок (авто, ж/д, море, авиа) по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
-        "effect": "Для грузовых перевозок (авто, ж/д, море, авиа) по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
-        "sources": [
-          {
-            "name": "tks.ru",
-            "url": "https://www.tks.ru/news/nearby/2026/12/23/0004/importeram-serbskih-tovarov-uprostyat-podtverzhdenie-prava-na-tarifnyie-preferentsii/"
-          }
-        ],
-        "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100",
-        "regulationType": "tariffs",
-        "regulationTypeTitle": "Тарифы и сборы",
-        "verification": "Проверенный отраслевой источник"
-      }
-    ],
+    "tariffs": [],
     "tolls": [],
-    "all": [
-      {
-        "date": "23.12.2026",
-        "importance": "Высокая",
-        "importanceScore": 100,
-        "sourceLanguage": "Русскоязычный",
-        "transports": [
-          "Авто",
-          "Ж/д",
-          "Море",
-          "Авиа"
-        ],
-        "directions": [
-          "Другие"
-        ],
-        "title": "Импортерам сербских товаров упростят подтверждение права на тарифные преференции",
-        "country": "Россия",
-        "eventCountry": "Россия",
-        "route": "Россия — международные грузовые направления",
-        "summary": "Импортерам больше не придется получать заверение перевозочных документов в таможенных органах транзитных государств для подтверждения прямой поставки товаров. Поправки направлены на решение проблемы, с которой импортеры сталкиваются при подтверждении соблюдения условий предоставления тарифных преференций.",
-        "fact": "Импортерам больше не придется получать заверение перевозочных документов в таможенных органах транзитных государств для подтверждения прямой поставки товаров. Поправки направлены на решение проблемы, с которой импортеры сталкиваются при подтверждении соблюдения условий предоставления тарифных преференций.",
-        "cause": "Изменение режима таможенного или пограничного контроля повлияло на оформление на направлении «Россия — международные грузовые направления».",
-        "consequence": "Для грузовых перевозок (авто, ж/д, море, авиа) по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
-        "effect": "Для грузовых перевозок (авто, ж/д, море, авиа) по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
-        "sources": [
-          {
-            "name": "tks.ru",
-            "url": "https://www.tks.ru/news/nearby/2026/12/23/0004/importeram-serbskih-tovarov-uprostyat-podtverzhdenie-prava-na-tarifnyie-preferentsii/"
-          }
-        ],
-        "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100",
-        "regulationType": "tariffs",
-        "regulationTypeTitle": "Тарифы и сборы",
-        "verification": "Проверенный отраслевой источник"
-      }
-    ]
+    "all": []
   }
 }
