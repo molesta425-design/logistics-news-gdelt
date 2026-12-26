@@ -1,45 +1,45 @@
 {
-  "updatedAt": "2026-12-25T12:18:55.316203+00:00",
+  "updatedAt": "2026-12-26T11:45:51.855677+00:00",
   "periodHours": 24,
   "language": "ru",
   "analysisMethod": "rule-based",
   "sourceMix": {
     "target": "50/50 when available",
-    "russian": 3,
+    "russian": 2,
     "foreign": 4
   },
   "notice": "Целевой баланс ленты — 50/50 русскоязычных и иностранных источников. Если в одной группе недостаточно значимых свежих публикаций, свободные места заполняются лучшими новостями из другой группы. Новости получены из общего RSS-поиска Google News и дополнительных поисков по официальным и отраслевым логистическим сайтам. Перевод выполнен локальной открытой моделью. География события, суть и конкретная причина извлекаются из публикации; материалы без установленной причины исключаются. Последствие и важность — алгоритмическая оценка; ключевые решения проверяйте по ссылке на источник.",
   "news": [
     {
-      "date": "24.12.2026",
+      "date": "25.12.2026",
       "importance": "Высокая",
       "importanceScore": 100,
       "sourceLanguage": "Русскоязычный",
       "transports": [
-        "Море"
+        "Авто"
       ],
       "directions": [
         "Другие"
       ],
-      "title": "Российский морской регистр подключил более 100 танкеров к системе экстренной помощи при авариях",
+      "title": "В Подмосковье ограничат проезд фур через жилые зоны – Дороги, инфраструктура – АТИ, Центр",
       "country": "Россия",
       "eventCountry": "Россия",
-      "route": "Северный морской путь",
-      "summary": "Береговой центр экстренного реагирования Российского морского регистра судоходства (РМРС), открытый в Санкт-Петербурге летом 2026 года, обслуживает уже более 100 нефтеналивных судов. Повреждение крупного танкера может привести не только к потере груза и судна, но и к масштабному загрязнению акватории, значительным расходам на ликвидацию последствий аварии и нарушению работы портовой инфраструктуры.",
-      "fact": "Береговой центр экстренного реагирования Российского морского регистра судоходства (РМРС), открытый в Санкт-Петербурге летом 2026 года, обслуживает уже более 100 нефтеналивных судов. Повреждение крупного танкера может привести не только к потере груза и судна, но и к масштабному загрязнению акватории, значительным расходам на ликвидацию последствий аварии и нарушению работы портовой инфраструктуры.",
-      "cause": "Авария или повреждение транспортной инфраструктуры нарушили движение на направлении «Северный морской путь».",
-      "consequence": "Для морских перевозок по направлению «Северный морской путь» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
-      "effect": "Для морских перевозок по направлению «Северный морской путь» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
+      "route": "Россия — международные грузовые направления",
+      "summary": "В Московской области продолжается введение ограничений на транзит грузового транспорта через жилые зоны. Ограничение движения большегрузов в часы наибольшей загруженности на Володарском шоссе принесло заметный эффект: количество фур в пиковые периоды уменьшилось на 60%.",
+      "fact": "В Московской области продолжается введение ограничений на транзит грузового транспорта через жилые зоны. Ограничение движения большегрузов в часы наибольшей загруженности на Володарском шоссе принесло заметный эффект: количество фур в пиковые периоды уменьшилось на 60%.",
+      "cause": "Операционное ограничение нарушило грузовое сообщение на направлении «Россия — международные грузовые направления».",
+      "consequence": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
+      "effect": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
       "sources": [
         {
-          "name": "tks.ru",
-          "url": "https://www.tks.ru/logistics/2026/12/24/0007/rossijskij-morskoj-registr-podklyuchil-bolee-100-tankerov-k-sisteme-ekstrennoj-pomoschi-pri-avariyah/"
+          "name": "news.ati.su",
+          "url": "https://news.ati.su/news/2026/12/25/v-podmoskove-ogranichat-proezd-fur-cherez-zhilye-zony-779601/"
         }
       ],
       "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
     },
     {
-      "date": "24.12.2026",
+      "date": "26.12.2026",
       "importance": "Высокая",
       "importanceScore": 100,
       "sourceLanguage": "Иностранный",
@@ -49,25 +49,25 @@
       "directions": [
         "Другие"
       ],
-      "title": "Iran says tanker catches fire after striking mine in Strait of Hormuz",
+      "title": "Iran says another oil tanker catches fire after striking mine near Strait of Hormuz",
       "country": "Иран",
       "eventCountry": "Иран",
       "route": "Ормузский пролив",
-      "summary": "Iran says tanker catches fire after striking mine in Strait of Hormuz Iranian navy claims 12 vessels have struck mines and caught fire near strategic waterway over past 2 days Iran’s navy said on Thursday that a tanker had struck a naval mine and caught fire while transiting the Strait of Hormuz, leaving it unable to continue its voyage. In a statement, the navy said that the vessel had disregarded warnings and requirements, without identifying the tanker or specifying the regulations it had allegedly violated.",
-      "fact": "Iran says tanker catches fire after striking mine in Strait of Hormuz Iranian navy claims 12 vessels have struck mines and caught fire near strategic waterway over past 2 days Iran’s navy said on Thursday that a tanker had struck a naval mine and caught fire while transiting the Strait of Hormuz, leaving it unable to continue its voyage. In a statement, the navy said that the vessel had disregarded warnings and requirements, without identifying the tanker or specifying the regulations it had allegedly violated.",
+      "summary": "Iran says another oil tanker catches fire after striking mine near Strait of Hormuz Iranian navy says 3 tankers have struck naval mines near strategic waterway since Friday night Another oil tanker caught fire after striking a naval mine east of the Strait of Hormuz on Saturday, the Iranian navy said. In a statement carried by the official IRNA news agency, the navy said that the tanker had entered what it called a restricted area in the strategic waterway.",
+      "fact": "Iran says another oil tanker catches fire after striking mine near Strait of Hormuz Iranian navy says 3 tankers have struck naval mines near strategic waterway since Friday night Another oil tanker caught fire after striking a naval mine east of the Strait of Hormuz on Saturday, the Iranian navy said. In a statement carried by the official IRNA news agency, the navy said that the tanker had entered what it called a restricted area in the strategic waterway.",
       "cause": "Военные действия и связанные с ними ограничения нарушили коммерческое судоходство на направлении «Ормузский пролив».",
-      "consequence": "Для морских перевозок по направлению «Ормузский пролив» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
-      "effect": "Для морских перевозок по направлению «Ормузский пролив» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
+      "consequence": "Для морских перевозок по направлению «Ормузский пролив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
+      "effect": "Для морских перевозок по направлению «Ормузский пролив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
       "sources": [
         {
           "name": "aa.com.tr",
-          "url": "https://www.aa.com.tr/en/middle-east/iran-says-tanker-catches-fire-after-striking-mine-in-strait-of-hormuz/4170361"
+          "url": "https://www.aa.com.tr/en/middle-east/iran-says-another-oil-tanker-catches-fire-after-striking-mine-near-strait-of-hormuz/4171603"
         }
       ],
       "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
     },
     {
-      "date": "24.12.2026",
+      "date": "25.12.2026",
       "importance": "Высокая",
       "importanceScore": 100,
       "sourceLanguage": "Иностранный",
@@ -77,54 +77,53 @@
       "directions": [
         "Другие"
       ],
-      "title": "Full Story of Beirut Port Disaster as Told by the Indictment",
+      "title": "Unidentified projectile sets tanker ablaze off Saudi Arabia's Jubail coast",
+      "country": "Турция / Великобритания",
+      "eventCountry": "Турция / Великобритания",
+      "route": "Ормузский пролив",
+      "summary": "A tanker caught fire after being struck by an unidentified projectile off the coast of Saudi Arabia, with all crew members reported safe, the United Kingdom Maritime Trade Operations (UKMTO) said Friday. Türkiye time (GMT+3), about 66 nautical miles northeast of Jubail, Saudi Arabia.",
+      "fact": "A tanker caught fire after being struck by an unidentified projectile off the coast of Saudi Arabia, with all crew members reported safe, the United Kingdom Maritime Trade Operations (UKMTO) said Friday. Türkiye time (GMT+3), about 66 nautical miles northeast of Jubail, Saudi Arabia.",
+      "cause": "Забастовка работников сократила работу транспортной инфраструктуры на направлении «Ормузский пролив».",
+      "consequence": "Для морских перевозок по направлению «Ормузский пролив» снизится пропускная способность; возможны простой, перенос обработки и дополнительные расходы.",
+      "effect": "Для морских перевозок по направлению «Ормузский пролив» снизится пропускная способность; возможны простой, перенос обработки и дополнительные расходы.",
+      "sources": [
+        {
+          "name": "turkiyetoday.com",
+          "url": "https://www.turkiyetoday.com/region/unidentified-projectile-sets-tanker-ablaze-off-saudi-arabias-jubail-coast-3235250"
+        }
+      ],
+      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
+    },
+    {
+      "date": "25.12.2026",
+      "importance": "Высокая",
+      "importanceScore": 100,
+      "sourceLanguage": "Иностранный",
+      "transports": [
+        "Море"
+      ],
+      "directions": [
+        "Другие"
+      ],
+      "title": "Tanker struck off Saudi Arabia’s Jubail, maritime agency says",
       "country": "Международная",
       "eventCountry": "Международная",
       "route": "Международные грузовые маршруты",
-      "summary": "In a 1,525-page indictment, Lebanese judicial investigator Judge Tarek Bitar has pieced together the full account of the Beirut port explosion, reconstructing the case from the 2013 arrival of the vessel Rhosus through the unloading and storage of its ammonium nitrate cargo in Hangar 12 to the Aug. The indictment refers an expansive file to the Judicial Council spanning multiple tiers of responsibility - from the top of Lebanon's political, executive, and security establishment down to port management, customs, sta.",
-      "fact": "In a 1,525-page indictment, Lebanese judicial investigator Judge Tarek Bitar has pieced together the full account of the Beirut port explosion, reconstructing the case from the 2013 arrival of the vessel Rhosus through the unloading and storage of its ammonium nitrate cargo in Hangar 12 to the Aug. The indictment refers an expansive file to the Judicial Council spanning multiple tiers of responsibility - from the top of Lebanon's political, executive, and security establishment down to port management, customs, sta.",
-      "cause": "Amid growing fears the dilapidated ship would sink in the port basin and water would seep into its explosive cargo, the Ministry of Public Works petitioned the Urgent Matters Court to unload the vessel.",
+      "summary": "Tanker struck off Saudi Arabiaâs Jubail, maritime agency says UK Maritime Trade Operations reported that the crew was safe and a fire had been extinguished; responsibility for the incident remains unclear. A tanker has been struck off the Saudi Arabian port of Jubail, according to a maritime security warning issued on Friday by UK Maritime Trade Operations (UKMTO).",
+      "fact": "Tanker struck off Saudi Arabiaâs Jubail, maritime agency says UK Maritime Trade Operations reported that the crew was safe and a fire had been extinguished; responsibility for the incident remains unclear. A tanker has been struck off the Saudi Arabian port of Jubail, according to a maritime security warning issued on Friday by UK Maritime Trade Operations (UKMTO).",
+      "cause": "Amid continuing risks for commercial vessels operating in Gulf waters.",
       "consequence": "Для морских перевозок по направлению «Международные грузовые маршруты» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
       "effect": "Для морских перевозок по направлению «Международные грузовые маршруты» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
       "sources": [
         {
-          "name": "english.aawsat.com",
-          "url": "https://english.aawsat.com/features/5356585-full-story-beirut-port-disaster-told-indictment"
+          "name": "antigua.news",
+          "url": "https://antigua.news/2026/12/25/tanker-struck-off-saudi-arabia-jubail-ukmto"
         }
       ],
       "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
     },
     {
-      "date": "24.12.2026",
-      "importance": "Средняя",
-      "importanceScore": 98,
-      "sourceLanguage": "Русскоязычный",
-      "transports": [
-        "Авто",
-        "Море"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "Тысяча фур в очередях: как проблемы в Черном море меняют логистику российского импорта",
-      "country": "Россия",
-      "eventCountry": "Россия",
-      "route": "Россия — международные грузовые направления",
-      "summary": "Ограничения судоходства в Черном море продолжают менять структуру международных грузоперевозок. Проблема, которая первоначально затронула преимущественно поставщиков турецких овощей и фруктов, приобрела более масштабный характер и теперь отражается на работе российских экспортеров, импортеров и транспортных компаний.",
-      "fact": "Ограничения судоходства в Черном море продолжают менять структуру международных грузоперевозок. Проблема, которая первоначально затронула преимущественно поставщиков турецких овощей и фруктов, приобрела более масштабный характер и теперь отражается на работе российских экспортеров, импортеров и транспортных компаний.",
-      "cause": "Скопление грузов или транспорта снизило пропускную способность на направлении «Россия — международные грузовые направления».",
-      "consequence": "Для грузовых перевозок (авто, море) по направлению «Россия — международные грузовые направления» вероятны ожидание свободного слота, простой и дополнительные расходы на хранение.",
-      "effect": "Для грузовых перевозок (авто, море) по направлению «Россия — международные грузовые направления» вероятны ожидание свободного слота, простой и дополнительные расходы на хранение.",
-      "sources": [
-        {
-          "name": "tks.ru",
-          "url": "https://www.tks.ru/reviews/2026/12/24/0002/tyisyacha-fur-v-ocheredyah-kak-problemyi-v-chernom-more-menyayut-logistiku-rossijskogo-importa/"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 98/100"
-    },
-    {
-      "date": "24.12.2026",
+      "date": "25.12.2026",
       "importance": "Средняя",
       "importanceScore": 92,
       "sourceLanguage": "Русскоязычный",
@@ -134,84 +133,56 @@
       "directions": [
         "Другие"
       ],
-      "title": "Более тысячи фур ждут своей очереди на границе России и Латвии в Псковской области",
+      "title": "Более 400 грузовиков с нарушениями задержала Астраханская таможня в 2026 году – Таможня и ВЭД – АТИ, Юг",
       "country": "Россия",
       "eventCountry": "Россия",
       "route": "Россия — международные грузовые направления",
-      "summary": "На 24 декабря перед псковскими пунктами пропуска «Убылинка» и «Бурачки» собралось около 1180 грузовых автомобилей, которые ожидают выезда из России в Латвию. Очереди на границах выросли после того, как Латвия начала проверять рентгеновскими сканерами все въезжающие из России транспортные средства и грузы.",
-      "fact": "На 24 декабря перед псковскими пунктами пропуска «Убылинка» и «Бурачки» собралось около 1180 грузовых автомобилей, которые ожидают выезда из России в Латвию. Очереди на границах выросли после того, как Латвия начала проверять рентгеновскими сканерами все въезжающие из России транспортные средства и грузы.",
-      "cause": "Скопление грузов или транспорта снизило пропускную способность на направлении «Россия — международные грузовые направления».",
+      "summary": "Мобильные группы ведомства подвели предварительные итоги года: за истекший период на трассах региона остановили 404 фуры, перевозившие грузы с нарушением российского законодательства. В федеральный бюджет таможня перечислила порядка 3 млрд рублей.",
+      "fact": "Мобильные группы ведомства подвели предварительные итоги года: за истекший период на трассах региона остановили 404 фуры, перевозившие грузы с нарушением российского законодательства. В федеральный бюджет таможня перечислила порядка 3 млрд рублей.",
+      "cause": "Изменение режима таможенного или пограничного контроля повлияло на оформление на направлении «Россия — международные грузовые направления».",
       "consequence": "Для автоперевозок по направлению «Россия — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
       "effect": "Для автоперевозок по направлению «Россия — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
       "sources": [
         {
           "name": "news.ati.su",
-          "url": "https://news.ati.su/news/2026/12/24/bolee-tysjachi-fur-zhdut-svoej-ocheredi-na-granitse-rossii-i-latvii-v-pskovskoj-oblasti-400182/"
+          "url": "https://news.ati.su/news/2026/12/25/bolee-400-gruzovikov-s-narushenijami-zaderzhala-astrahanskaja-tamozhnja-v-2026-godu-953583/"
         }
       ],
       "assessment": "Алгоритмическая значимость для грузовой логистики: 92/100"
     },
     {
-      "date": "24.12.2026",
+      "date": "26.12.2026",
       "importance": "Средняя",
-      "importanceScore": 86,
+      "importanceScore": 90,
       "sourceLanguage": "Иностранный",
       "transports": [
-        "Море"
+        "Море",
+        "Авиа"
       ],
       "directions": [
         "Другие"
       ],
-      "title": "Maersk reviews Latin American shipping and supply chain challenges ahead of 2027",
-      "country": "Международная",
-      "eventCountry": "Международная",
-      "route": "Международные грузовые маршруты",
-      "summary": "Maersk's Latin America Market Update reviews the factors affecting regional supply chains during 2026, including geopolitical uncertainty, regulatory changes, infrastructure constraints, digitalization, and shifting trade flows. The report also outlines shipping services and port operations heading into 2027.",
-      "fact": "Maersk's Latin America Market Update reviews the factors affecting regional supply chains during 2026, including geopolitical uncertainty, regulatory changes, infrastructure constraints, digitalization, and shifting trade flows. The report also outlines shipping services and port operations heading into 2027.",
-      "cause": "Изменение режима таможенного или пограничного контроля повлияло на оформление.",
-      "consequence": "Для морских перевозок по направлению «Международные грузовые маршруты» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
-      "effect": "Для морских перевозок по направлению «Международные грузовые маршруты» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
+      "title": "Turkish F-16s, tanker and AEW&C jet join NATO training over Romania",
+      "country": "Турция",
+      "eventCountry": "Турция",
+      "route": "Турция — международные грузовые направления",
+      "summary": "Two Turkish F-16 fighter jets, a KC-135R tanker and an airborne early warning and control (AEW&C) aircraft joined a NATO training activity in Romanian airspace, Türkiye's National Defense Ministry announced on Saturday. The flight came as five Turkish F-16s continue NATO's air policing mission over Romania, where drones struck merchant ships near the Ukrainian border this month.",
+      "fact": "Two Turkish F-16 fighter jets, a KC-135R tanker and an airborne early warning and control (AEW&C) aircraft joined a NATO training activity in Romanian airspace, Türkiye's National Defense Ministry announced on Saturday. The flight came as five Turkish F-16s continue NATO's air policing mission over Romania, where drones struck merchant ships near the Ukrainian border this month.",
+      "cause": "Изменение режима таможенного или пограничного контроля повлияло на оформление на направлении «Турция — международные грузовые направления».",
+      "consequence": "Для грузовых перевозок (море, авиа) по направлению «Турция — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
+      "effect": "Для грузовых перевозок (море, авиа) по направлению «Турция — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
       "sources": [
         {
-          "name": "freshplaza.com",
-          "url": "https://www.freshplaza.com/north-america/article/9900458/maersk-reviews-latin-american-shipping-and-supply-chain-challenges-ahead-of-2027/"
+          "name": "turkiyetoday.com",
+          "url": "https://www.turkiyetoday.com/nation/turkish-f-16s-tanker-and-aewc-jet-join-nato-training-over-romania-3235284"
         }
       ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 86/100"
-    },
-    {
-      "date": "24.12.2026",
-      "importance": "Средняя",
-      "importanceScore": 86,
-      "sourceLanguage": "Иностранный",
-      "transports": [
-        "Ж/д",
-        "Море"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "Fly.io vs Railway vs Render: $5 Free, $20 vs $25 Pro",
-      "country": "Международная",
-      "eventCountry": "Международная",
-      "route": "Международные грузовые маршруты",
-      "summary": "Railway lifted its Free plan from $1 to $5 of monthly usage on December 4, according to Railway’s own changelog, and no credit card is needed to claim it. Fly.io vs Railway vs Render is the standard shortlist for developers who want to push a container or a Git repo, get a running service plus a database, and skip the AWS console.",
-      "fact": "Railway lifted its Free plan from $1 to $5 of monthly usage on December 4, according to Railway’s own changelog, and no credit card is needed to claim it. Fly.io vs Railway vs Render is the standard shortlist for developers who want to push a container or a Git repo, get a running service plus a database, and skip the AWS console.",
-      "cause": "Because none of the five compares two of the three platforms head to head.",
-      "consequence": "Для грузовых перевозок (ж/д, море) по направлению «Международные грузовые маршруты» необходимо пересчитать стоимость новых отправок и проверить актуальную ставку у перевозчика.",
-      "effect": "Для грузовых перевозок (ж/д, море) по направлению «Международные грузовые маршруты» необходимо пересчитать стоимость новых отправок и проверить актуальную ставку у перевозчика.",
-      "sources": [
-        {
-          "name": "shattered.io",
-          "url": "https://shattered.io/fly-io-vs-railway-vs-render-5-free-20-vs-25-pro-dec-24/"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 86/100"
+      "assessment": "Алгоритмическая значимость для грузовой логистики: 90/100"
     }
   ],
   "collectorVersion": "2026-09-16-direct-impact-v2",
   "costSignals": {
-    "updatedAt": "2026-12-25T12:19:49.446933+00:00",
+    "updatedAt": "2026-12-26T11:47:16.725782+00:00",
     "fuel": [
       {
         "date": "25.12.2026",
@@ -220,7 +191,7 @@
         "fuelType": "crude",
         "fuelTypeTitle": "Нефть Brent / Urals",
         "importance": "Средняя",
-        "importanceScore": 80,
+        "importanceScore": 85,
         "sourceLanguage": "Русскоязычный",
         "transports": [
           "Авто",
@@ -228,67 +199,67 @@
           "Авиа"
         ],
         "directions": [
-          "Мировые"
+          "РФ"
         ],
-        "title": "Цены на нефть слабо изменились в четверг, Brent закрылась на отметке $90,8 за баррель",
-        "country": "Великобритания / США",
-        "eventCountry": "Великобритания / США",
-        "route": "Европа",
-        "summary": "Февральские фьючерсы на нефть марки Brent на лондонской бирже ICE Futures по итогам торгов подорожали на $0,15 (на 0,17%) - до $90,80 за баррель. Котировки фьючерсов на нефть WTI на февраль на торгах на Нью-йоркской товарной бирже (NYMEX) снизились на $0,36 (на 0,44%) - до $90,93 за баррель.",
-        "fact": "Февральские фьючерсы на нефть марки Brent на лондонской бирже ICE Futures по итогам торгов подорожали на $0,15 (на 0,17%) - до $90,80 за баррель. Котировки фьючерсов на нефть WTI на февраль на торгах на Нью-йоркской товарной бирже (NYMEX) снизились на $0,36 (на 0,44%) - до $90,93 за баррель.",
-        "cause": "Из-за рождественских праздников в США, Европе, а также ряде азиатских стран.",
-        "consequence": "Сигнал по стоимости топлива для видов транспорта: Авто, Море, Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
-        "effect": "Сигнал по стоимости топлива для видов транспорта: Авто, Море, Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
-        "movement": "→",
-        "ratePressure": "Нейтрально / требуется проверка",
+        "title": "Атаки на танкеры у Басры: хронология декабря, что происходит с нефтью Brent и ценами на топливо в Украине",
+        "country": "Россия",
+        "eventCountry": "Россия",
+        "route": "Россия — международные грузовые направления",
+        "summary": "Серия атак дронов на нефтяные танкеры у иракского порта Басра за неделю вернула Brent выше 90 долларов за баррель. 23 декабря, по данным источника в силовых структурах Ирака, страна не смогла отгрузить нефть ни одного танкера.",
+        "fact": "Серия атак дронов на нефтяные танкеры у иракского порта Басра за неделю вернула Brent выше 90 долларов за баррель. 23 декабря, по данным источника в силовых структурах Ирака, страна не смогла отгрузить нефть ни одного танкера.",
+        "cause": "Опубликовано повышение рыночной цены или ценового индикатора топлива.",
+        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Море, Авиа. Новые расчёты перевозки нужно перепроверить.",
+        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Море, Авиа. Новые расчёты перевозки нужно перепроверить.",
+        "movement": "↑",
+        "ratePressure": "Рост затрат",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "interfax.ru",
-            "url": "https://www.interfax.ru/business/1138839"
+            "name": "eizvestia.com",
+            "url": "https://eizvestia.com/ekonomika/2026/12/25/ataki-tankery-basra-neft-ceny-toplivo/"
           }
         ],
-        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 80/100"
+        "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 85/100"
       },
       {
-        "date": "24.12.2026",
+        "date": "26.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "road",
         "fuelTypeTitle": "Автотопливо / дизель",
-        "importance": "Высокая",
-        "importanceScore": 90,
-        "sourceLanguage": "Иностранный",
+        "importance": "Средняя",
+        "importanceScore": 80,
+        "sourceLanguage": "Русскоязычный",
         "transports": [
           "Авто"
         ],
         "directions": [
-          "Китай"
+          "Мировые"
         ],
-        "title": "Watch S&P 500 Set for Second Weekly Gain; US, China Extend Trade Truce; US Diesel Falls Below $5/Gallon",
-        "country": "Китай",
-        "eventCountry": "Китай",
-        "route": "Китай — международные грузовые направления",
-        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для автоперевозок по направлению «Китай — международные грузовые направления».",
-        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для автоперевозок по направлению «Китай — международные грузовые направления».",
-        "cause": "Опубликовано снижение рыночной цены или ценового индикатора топлива.",
-        "consequence": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авто. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
-        "effect": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авто. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
-        "movement": "↓",
-        "ratePressure": "Снижение затрат",
+        "title": "Цены на топливо сегодня, 26 декабря: мировые цены остаются стабильными, дизельное топливо превышает 22 000 донгов за литр.",
+        "country": "Международная",
+        "eventCountry": "Международная",
+        "route": "Международные грузовые маршруты",
+        "summary": "Сегодня (26 декабря) на международном рынке не было зафиксировано новых сделок по ценам на бензин и дизельное топливо. На внутреннем рынке цены на бензин и дизельное топливо были повышены с полудня 24 декабря.",
+        "fact": "Сегодня (26 декабря) на международном рынке не было зафиксировано новых сделок по ценам на бензин и дизельное топливо. На внутреннем рынке цены на бензин и дизельное топливо были повышены с полудня 24 декабря.",
+        "cause": "Опубликовано повышение рыночной цены или ценового индикатора топлива.",
+        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
+        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
+        "movement": "↑",
+        "ratePressure": "Рост затрат",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "bloomberg.com",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-brief-12-24-2026-video"
+            "name": "vietnam.vn",
+            "url": "https://www.vietnam.vn/ru/gia-xang-dau-hom-nay-26-12-the-gioi-dung-yen-dau-diesel-vuot-22-000-dong-lit"
           }
         ],
-        "assessment": "Сигнал влияния на логистические ставки: ↓ снижение затрат; значимость 90/100"
+        "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 80/100"
       },
       {
-        "date": "24.12.2026",
+        "date": "26.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "air",
@@ -302,13 +273,13 @@
         "directions": [
           "Китай"
         ],
-        "title": "UAE Business: Enoc, China Aviation Oil Hong Kong strengthen aviation fuel partnership",
-        "country": "Китай / ОАЭ",
-        "eventCountry": "Китай / ОАЭ",
+        "title": "ENOC and China Aviation Oil Hong Kong sign framework deal to expand jet fuel partnership across Asia-Pacific",
+        "country": "Китай / Казахстан",
+        "eventCountry": "Китай / Казахстан",
         "route": "Китай — международные грузовые направления",
-        "summary": "Enoc Group has signed a framework agreement with China Aviation Oil Hong Kong (CAOHK) to expand their aviation fuel partnership and explore new business opportunities across the Asia-Pacific region. The agreement builds on a commercial relationship established in 2023, under which CAOHK supplies aviation fuel to Enoc’s airline customers at airports across mainland China, while ENOC serves CAOHK’s airline customers through its supply network.",
-        "fact": "Enoc Group has signed a framework agreement with China Aviation Oil Hong Kong (CAOHK) to expand their aviation fuel partnership and explore new business opportunities across the Asia-Pacific region. The agreement builds on a commercial relationship established in 2023, under which CAOHK supplies aviation fuel to Enoc’s airline customers at airports across mainland China, while ENOC serves CAOHK’s airline customers through its supply network.",
-        "cause": "Опубликовано повышение рыночной цены или ценового индикатора топлива.",
+        "summary": "ENOC and China Aviation Oil Hong Kong sign framework deal to expand jet fuel partnership across Asia-Pacific Why It MattersJet fuel supply is increasingly arranged through reciprocal agreements between suppliers that each hold airline customers at the other's airports, and this deal extends that structure alongside early sustainable aviation fuel cooperation. ENOC Group, based in Dubai, and China Aviation Oil Hong Kong (CAOHK) signed a framework agreement on 24 December to expand their aviation fuel supply partners.",
+        "fact": "ENOC and China Aviation Oil Hong Kong sign framework deal to expand jet fuel partnership across Asia-Pacific Why It MattersJet fuel supply is increasingly arranged through reciprocal agreements between suppliers that each hold airline customers at the other's airports, and this deal extends that structure alongside early sustainable aviation fuel cooperation. ENOC Group, based in Dubai, and China Aviation Oil Hong Kong (CAOHK) signed a framework agreement on 24 December to expand their aviation fuel supply partners.",
+        "cause": "Follows a partnership with Kazakhstan's Business Jet Fuel, reported in November.",
         "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авиа. Новые расчёты перевозки нужно перепроверить.",
         "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авиа. Новые расчёты перевозки нужно перепроверить.",
         "movement": "↑",
@@ -317,8 +288,8 @@
         "verification": "",
         "sources": [
           {
-            "name": "gdnonline.com",
-            "url": "https://www.gdnonline.com/Details/1416784"
+            "name": "avi-go.com",
+            "url": "https://avi-go.com/news/articles/cf4b4a2d7ce5d6fa4d390f92dd0d5527"
           }
         ],
         "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 85/100"
@@ -333,7 +304,7 @@
         "fuelType": "crude",
         "fuelTypeTitle": "Нефть Brent / Urals",
         "importance": "Средняя",
-        "importanceScore": 80,
+        "importanceScore": 85,
         "sourceLanguage": "Русскоязычный",
         "transports": [
           "Авто",
@@ -341,67 +312,67 @@
           "Авиа"
         ],
         "directions": [
-          "Мировые"
+          "РФ"
         ],
-        "title": "Цены на нефть слабо изменились в четверг, Brent закрылась на отметке $90,8 за баррель",
-        "country": "Великобритания / США",
-        "eventCountry": "Великобритания / США",
-        "route": "Европа",
-        "summary": "Февральские фьючерсы на нефть марки Brent на лондонской бирже ICE Futures по итогам торгов подорожали на $0,15 (на 0,17%) - до $90,80 за баррель. Котировки фьючерсов на нефть WTI на февраль на торгах на Нью-йоркской товарной бирже (NYMEX) снизились на $0,36 (на 0,44%) - до $90,93 за баррель.",
-        "fact": "Февральские фьючерсы на нефть марки Brent на лондонской бирже ICE Futures по итогам торгов подорожали на $0,15 (на 0,17%) - до $90,80 за баррель. Котировки фьючерсов на нефть WTI на февраль на торгах на Нью-йоркской товарной бирже (NYMEX) снизились на $0,36 (на 0,44%) - до $90,93 за баррель.",
-        "cause": "Из-за рождественских праздников в США, Европе, а также ряде азиатских стран.",
-        "consequence": "Сигнал по стоимости топлива для видов транспорта: Авто, Море, Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
-        "effect": "Сигнал по стоимости топлива для видов транспорта: Авто, Море, Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
-        "movement": "→",
-        "ratePressure": "Нейтрально / требуется проверка",
+        "title": "Атаки на танкеры у Басры: хронология декабря, что происходит с нефтью Brent и ценами на топливо в Украине",
+        "country": "Россия",
+        "eventCountry": "Россия",
+        "route": "Россия — международные грузовые направления",
+        "summary": "Серия атак дронов на нефтяные танкеры у иракского порта Басра за неделю вернула Brent выше 90 долларов за баррель. 23 декабря, по данным источника в силовых структурах Ирака, страна не смогла отгрузить нефть ни одного танкера.",
+        "fact": "Серия атак дронов на нефтяные танкеры у иракского порта Басра за неделю вернула Brent выше 90 долларов за баррель. 23 декабря, по данным источника в силовых структурах Ирака, страна не смогла отгрузить нефть ни одного танкера.",
+        "cause": "Опубликовано повышение рыночной цены или ценового индикатора топлива.",
+        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Море, Авиа. Новые расчёты перевозки нужно перепроверить.",
+        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Море, Авиа. Новые расчёты перевозки нужно перепроверить.",
+        "movement": "↑",
+        "ratePressure": "Рост затрат",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "interfax.ru",
-            "url": "https://www.interfax.ru/business/1138839"
+            "name": "eizvestia.com",
+            "url": "https://eizvestia.com/ekonomika/2026/12/25/ataki-tankery-basra-neft-ceny-toplivo/"
           }
         ],
-        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 80/100"
+        "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 85/100"
       },
       {
-        "date": "24.12.2026",
+        "date": "26.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "road",
         "fuelTypeTitle": "Автотопливо / дизель",
-        "importance": "Высокая",
-        "importanceScore": 90,
-        "sourceLanguage": "Иностранный",
+        "importance": "Средняя",
+        "importanceScore": 80,
+        "sourceLanguage": "Русскоязычный",
         "transports": [
           "Авто"
         ],
         "directions": [
-          "Китай"
+          "Мировые"
         ],
-        "title": "Watch S&P 500 Set for Second Weekly Gain; US, China Extend Trade Truce; US Diesel Falls Below $5/Gallon",
-        "country": "Китай",
-        "eventCountry": "Китай",
-        "route": "Китай — международные грузовые направления",
-        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для автоперевозок по направлению «Китай — международные грузовые направления».",
-        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для автоперевозок по направлению «Китай — международные грузовые направления».",
-        "cause": "Опубликовано снижение рыночной цены или ценового индикатора топлива.",
-        "consequence": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авто. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
-        "effect": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авто. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
-        "movement": "↓",
-        "ratePressure": "Снижение затрат",
+        "title": "Цены на топливо сегодня, 26 декабря: мировые цены остаются стабильными, дизельное топливо превышает 22 000 донгов за литр.",
+        "country": "Международная",
+        "eventCountry": "Международная",
+        "route": "Международные грузовые маршруты",
+        "summary": "Сегодня (26 декабря) на международном рынке не было зафиксировано новых сделок по ценам на бензин и дизельное топливо. На внутреннем рынке цены на бензин и дизельное топливо были повышены с полудня 24 декабря.",
+        "fact": "Сегодня (26 декабря) на международном рынке не было зафиксировано новых сделок по ценам на бензин и дизельное топливо. На внутреннем рынке цены на бензин и дизельное топливо были повышены с полудня 24 декабря.",
+        "cause": "Опубликовано повышение рыночной цены или ценового индикатора топлива.",
+        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
+        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
+        "movement": "↑",
+        "ratePressure": "Рост затрат",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "bloomberg.com",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-brief-12-24-2026-video"
+            "name": "vietnam.vn",
+            "url": "https://www.vietnam.vn/ru/gia-xang-dau-hom-nay-26-12-the-gioi-dung-yen-dau-diesel-vuot-22-000-dong-lit"
           }
         ],
-        "assessment": "Сигнал влияния на логистические ставки: ↓ снижение затрат; значимость 90/100"
+        "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 80/100"
       },
       {
-        "date": "24.12.2026",
+        "date": "26.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "air",
@@ -415,13 +386,13 @@
         "directions": [
           "Китай"
         ],
-        "title": "UAE Business: Enoc, China Aviation Oil Hong Kong strengthen aviation fuel partnership",
-        "country": "Китай / ОАЭ",
-        "eventCountry": "Китай / ОАЭ",
+        "title": "ENOC and China Aviation Oil Hong Kong sign framework deal to expand jet fuel partnership across Asia-Pacific",
+        "country": "Китай / Казахстан",
+        "eventCountry": "Китай / Казахстан",
         "route": "Китай — международные грузовые направления",
-        "summary": "Enoc Group has signed a framework agreement with China Aviation Oil Hong Kong (CAOHK) to expand their aviation fuel partnership and explore new business opportunities across the Asia-Pacific region. The agreement builds on a commercial relationship established in 2023, under which CAOHK supplies aviation fuel to Enoc’s airline customers at airports across mainland China, while ENOC serves CAOHK’s airline customers through its supply network.",
-        "fact": "Enoc Group has signed a framework agreement with China Aviation Oil Hong Kong (CAOHK) to expand their aviation fuel partnership and explore new business opportunities across the Asia-Pacific region. The agreement builds on a commercial relationship established in 2023, under which CAOHK supplies aviation fuel to Enoc’s airline customers at airports across mainland China, while ENOC serves CAOHK’s airline customers through its supply network.",
-        "cause": "Опубликовано повышение рыночной цены или ценового индикатора топлива.",
+        "summary": "ENOC and China Aviation Oil Hong Kong sign framework deal to expand jet fuel partnership across Asia-Pacific Why It MattersJet fuel supply is increasingly arranged through reciprocal agreements between suppliers that each hold airline customers at the other's airports, and this deal extends that structure alongside early sustainable aviation fuel cooperation. ENOC Group, based in Dubai, and China Aviation Oil Hong Kong (CAOHK) signed a framework agreement on 24 December to expand their aviation fuel supply partners.",
+        "fact": "ENOC and China Aviation Oil Hong Kong sign framework deal to expand jet fuel partnership across Asia-Pacific Why It MattersJet fuel supply is increasingly arranged through reciprocal agreements between suppliers that each hold airline customers at the other's airports, and this deal extends that structure alongside early sustainable aviation fuel cooperation. ENOC Group, based in Dubai, and China Aviation Oil Hong Kong (CAOHK) signed a framework agreement on 24 December to expand their aviation fuel supply partners.",
+        "cause": "Follows a partnership with Kazakhstan's Business Jet Fuel, reported in November.",
         "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авиа. Новые расчёты перевозки нужно перепроверить.",
         "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авиа. Новые расчёты перевозки нужно перепроверить.",
         "movement": "↑",
@@ -430,8 +401,8 @@
         "verification": "",
         "sources": [
           {
-            "name": "gdnonline.com",
-            "url": "https://www.gdnonline.com/Details/1416784"
+            "name": "avi-go.com",
+            "url": "https://avi-go.com/news/articles/cf4b4a2d7ce5d6fa4d390f92dd0d5527"
           }
         ],
         "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 85/100"
@@ -439,7 +410,7 @@
     ]
   },
   "regulationSignals": {
-    "updatedAt": "2026-12-25T12:19:49.446947+00:00",
+    "updatedAt": "2026-12-26T11:47:16.725794+00:00",
     "documents": [],
     "restrictions": [],
     "borders": [],
