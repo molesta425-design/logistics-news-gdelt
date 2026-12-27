@@ -1,39 +1,39 @@
 {
-  "updatedAt": "2026-12-26T11:45:51.855677+00:00",
+  "updatedAt": "2026-12-27T11:52:57.221488+00:00",
   "periodHours": 24,
   "language": "ru",
   "analysisMethod": "rule-based",
   "sourceMix": {
     "target": "50/50 when available",
-    "russian": 2,
-    "foreign": 4
+    "russian": 1,
+    "foreign": 2
   },
   "notice": "Целевой баланс ленты — 50/50 русскоязычных и иностранных источников. Если в одной группе недостаточно значимых свежих публикаций, свободные места заполняются лучшими новостями из другой группы. Новости получены из общего RSS-поиска Google News и дополнительных поисков по официальным и отраслевым логистическим сайтам. Перевод выполнен локальной открытой моделью. География события, суть и конкретная причина извлекаются из публикации; материалы без установленной причины исключаются. Последствие и важность — алгоритмическая оценка; ключевые решения проверяйте по ссылке на источник.",
   "news": [
     {
-      "date": "25.12.2026",
+      "date": "27.12.2026",
       "importance": "Высокая",
       "importanceScore": 100,
-      "sourceLanguage": "Русскоязычный",
+      "sourceLanguage": "Иностранный",
       "transports": [
-        "Авто"
+        "Море"
       ],
       "directions": [
         "Другие"
       ],
-      "title": "В Подмосковье ограничат проезд фур через жилые зоны – Дороги, инфраструктура – АТИ, Центр",
-      "country": "Россия",
-      "eventCountry": "Россия",
-      "route": "Россия — международные грузовые направления",
-      "summary": "В Московской области продолжается введение ограничений на транзит грузового транспорта через жилые зоны. Ограничение движения большегрузов в часы наибольшей загруженности на Володарском шоссе принесло заметный эффект: количество фур в пиковые периоды уменьшилось на 60%.",
-      "fact": "В Московской области продолжается введение ограничений на транзит грузового транспорта через жилые зоны. Ограничение движения большегрузов в часы наибольшей загруженности на Володарском шоссе принесло заметный эффект: количество фур в пиковые периоды уменьшилось на 60%.",
-      "cause": "Операционное ограничение нарушило грузовое сообщение на направлении «Россия — международные грузовые направления».",
-      "consequence": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
-      "effect": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
+      "title": "Tanker catches fire after projectile strike near Saudi Arabia",
+      "country": "Великобритания",
+      "eventCountry": "Великобритания",
+      "route": "Персидский залив",
+      "summary": "Tanker catches fire after projectile strike near Saudi Arabia A tanker has been hit by an unidentified projectile in the Persian Gulf, northeast of Saudi Arabia, causing a fire on board, the United Kingdom Maritime Trade Operations (UKMTO) reported. According to the agency, the incident occurred approximately 69 nautical miles (128 kilometres) northeast of the Saudi port city of Al Jubail.",
+      "fact": "Tanker catches fire after projectile strike near Saudi Arabia A tanker has been hit by an unidentified projectile in the Persian Gulf, northeast of Saudi Arabia, causing a fire on board, the United Kingdom Maritime Trade Operations (UKMTO) reported. According to the agency, the incident occurred approximately 69 nautical miles (128 kilometres) northeast of the Saudi port city of Al Jubail.",
+      "cause": "Атака затронула коммерческий транспортный объект на направлении «Персидский залив».",
+      "consequence": "Для морских перевозок по направлению «Персидский залив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
+      "effect": "Для морских перевозок по направлению «Персидский залив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
       "sources": [
         {
-          "name": "news.ati.su",
-          "url": "https://news.ati.su/news/2026/12/25/v-podmoskove-ogranichat-proezd-fur-cherez-zhilye-zony-779601/"
+          "name": "azernews.az",
+          "url": "https://www.azernews.az/region/269982.html"
         }
       ],
       "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
@@ -47,216 +47,131 @@
         "Море"
       ],
       "directions": [
-        "Другие"
+        "Китай"
       ],
-      "title": "Iran says another oil tanker catches fire after striking mine near Strait of Hormuz",
-      "country": "Иран",
-      "eventCountry": "Иран",
-      "route": "Ормузский пролив",
-      "summary": "Iran says another oil tanker catches fire after striking mine near Strait of Hormuz Iranian navy says 3 tankers have struck naval mines near strategic waterway since Friday night Another oil tanker caught fire after striking a naval mine east of the Strait of Hormuz on Saturday, the Iranian navy said. In a statement carried by the official IRNA news agency, the navy said that the tanker had entered what it called a restricted area in the strategic waterway.",
-      "fact": "Iran says another oil tanker catches fire after striking mine near Strait of Hormuz Iranian navy says 3 tankers have struck naval mines near strategic waterway since Friday night Another oil tanker caught fire after striking a naval mine east of the Strait of Hormuz on Saturday, the Iranian navy said. In a statement carried by the official IRNA news agency, the navy said that the tanker had entered what it called a restricted area in the strategic waterway.",
-      "cause": "Военные действия и связанные с ними ограничения нарушили коммерческое судоходство на направлении «Ормузский пролив».",
-      "consequence": "Для морских перевозок по направлению «Ормузский пролив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
-      "effect": "Для морских перевозок по направлению «Ормузский пролив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
+      "title": "Cheaper Freight, Costlier Surprises: Seven Dates That Will Decide Shipping and Ports in 2027",
+      "country": "Китай / Панама",
+      "eventCountry": "Китай / Панама",
+      "route": "Китай — международные грузовые направления",
+      "summary": "The first sets the mood, which is cheaper freight and costlier surprises. The second supplies the calendar, seven dates and deadlines that will decide how the year goes.",
+      "fact": "The first sets the mood, which is cheaper freight and costlier surprises. The second supplies the calendar, seven dates and deadlines that will decide how the year goes.",
+      "cause": "Изменение тарифа, ставки или надбавки увеличило стоимость новых отправок на направлении «Китай — международные грузовые направления».",
+      "consequence": "Для морских перевозок по направлению «Китай — международные грузовые направления» возможны перенаправление груза, очередь и увеличение срока и стоимости доставки.",
+      "effect": "Для морских перевозок по направлению «Китай — международные грузовые направления» возможны перенаправление груза, очередь и увеличение срока и стоимости доставки.",
       "sources": [
         {
-          "name": "aa.com.tr",
-          "url": "https://www.aa.com.tr/en/middle-east/iran-says-another-oil-tanker-catches-fire-after-striking-mine-near-strait-of-hormuz/4171603"
+          "name": "portogente.com.br",
+          "url": "https://portogente.com.br/noticias/transporte-logistica/118338-cheaper-freight-costlier-surprises-seven-dates-that-will-decide-shipping-and-ports-in-2027"
         }
       ],
       "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
     },
     {
-      "date": "25.12.2026",
-      "importance": "Высокая",
-      "importanceScore": 100,
-      "sourceLanguage": "Иностранный",
-      "transports": [
-        "Море"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "Unidentified projectile sets tanker ablaze off Saudi Arabia's Jubail coast",
-      "country": "Турция / Великобритания",
-      "eventCountry": "Турция / Великобритания",
-      "route": "Ормузский пролив",
-      "summary": "A tanker caught fire after being struck by an unidentified projectile off the coast of Saudi Arabia, with all crew members reported safe, the United Kingdom Maritime Trade Operations (UKMTO) said Friday. Türkiye time (GMT+3), about 66 nautical miles northeast of Jubail, Saudi Arabia.",
-      "fact": "A tanker caught fire after being struck by an unidentified projectile off the coast of Saudi Arabia, with all crew members reported safe, the United Kingdom Maritime Trade Operations (UKMTO) said Friday. Türkiye time (GMT+3), about 66 nautical miles northeast of Jubail, Saudi Arabia.",
-      "cause": "Забастовка работников сократила работу транспортной инфраструктуры на направлении «Ормузский пролив».",
-      "consequence": "Для морских перевозок по направлению «Ормузский пролив» снизится пропускная способность; возможны простой, перенос обработки и дополнительные расходы.",
-      "effect": "Для морских перевозок по направлению «Ормузский пролив» снизится пропускная способность; возможны простой, перенос обработки и дополнительные расходы.",
-      "sources": [
-        {
-          "name": "turkiyetoday.com",
-          "url": "https://www.turkiyetoday.com/region/unidentified-projectile-sets-tanker-ablaze-off-saudi-arabias-jubail-coast-3235250"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
-    },
-    {
-      "date": "25.12.2026",
-      "importance": "Высокая",
-      "importanceScore": 100,
-      "sourceLanguage": "Иностранный",
-      "transports": [
-        "Море"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "Tanker struck off Saudi Arabia’s Jubail, maritime agency says",
-      "country": "Международная",
-      "eventCountry": "Международная",
-      "route": "Международные грузовые маршруты",
-      "summary": "Tanker struck off Saudi Arabiaâs Jubail, maritime agency says UK Maritime Trade Operations reported that the crew was safe and a fire had been extinguished; responsibility for the incident remains unclear. A tanker has been struck off the Saudi Arabian port of Jubail, according to a maritime security warning issued on Friday by UK Maritime Trade Operations (UKMTO).",
-      "fact": "Tanker struck off Saudi Arabiaâs Jubail, maritime agency says UK Maritime Trade Operations reported that the crew was safe and a fire had been extinguished; responsibility for the incident remains unclear. A tanker has been struck off the Saudi Arabian port of Jubail, according to a maritime security warning issued on Friday by UK Maritime Trade Operations (UKMTO).",
-      "cause": "Amid continuing risks for commercial vessels operating in Gulf waters.",
-      "consequence": "Для морских перевозок по направлению «Международные грузовые маршруты» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
-      "effect": "Для морских перевозок по направлению «Международные грузовые маршруты» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
-      "sources": [
-        {
-          "name": "antigua.news",
-          "url": "https://antigua.news/2026/12/25/tanker-struck-off-saudi-arabia-jubail-ukmto"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
-    },
-    {
-      "date": "25.12.2026",
+      "date": "27.12.2026",
       "importance": "Средняя",
-      "importanceScore": 92,
+      "importanceScore": 96,
       "sourceLanguage": "Русскоязычный",
       "transports": [
-        "Авто"
+        "Авто",
+        "Ж/д",
+        "Море"
       ],
       "directions": [
-        "Другие"
+        "Китай"
       ],
-      "title": "Более 400 грузовиков с нарушениями задержала Астраханская таможня в 2026 году – Таможня и ВЭД – АТИ, Юг",
-      "country": "Россия",
-      "eventCountry": "Россия",
-      "route": "Россия — международные грузовые направления",
-      "summary": "Мобильные группы ведомства подвели предварительные итоги года: за истекший период на трассах региона остановили 404 фуры, перевозившие грузы с нарушением российского законодательства. В федеральный бюджет таможня перечислила порядка 3 млрд рублей.",
-      "fact": "Мобильные группы ведомства подвели предварительные итоги года: за истекший период на трассах региона остановили 404 фуры, перевозившие грузы с нарушением российского законодательства. В федеральный бюджет таможня перечислила порядка 3 млрд рублей.",
-      "cause": "Изменение режима таможенного или пограничного контроля повлияло на оформление на направлении «Россия — международные грузовые направления».",
-      "consequence": "Для автоперевозок по направлению «Россия — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
-      "effect": "Для автоперевозок по направлению «Россия — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
+      "title": "Казахстан и Китай нацелились на увеличение грузоперевозок",
+      "country": "Китай / Казахстан",
+      "eventCountry": "Китай / Казахстан",
+      "route": "Китай — международные грузовые направления",
+      "summary": "Казахстан и Китай намерены расширять сотрудничество в транспортной сфере, соответствующие вопросы обсудили вице-премьер, министр транспорта Казахстана Асел Жанасова и министр транспорта Китая Лю Вэй, сообщили в правительстве Казахстана. Увеличение двустороннего товарооборота до $100 млрд к 2030 году остается в числе приоритетных целей двустороннего сотрудничества.",
+      "fact": "Казахстан и Китай намерены расширять сотрудничество в транспортной сфере, соответствующие вопросы обсудили вице-премьер, министр транспорта Казахстана Асел Жанасова и министр транспорта Китая Лю Вэй, сообщили в правительстве Казахстана. Увеличение двустороннего товарооборота до $100 млрд к 2030 году остается в числе приоритетных целей двустороннего сотрудничества.",
+      "cause": "Операционное ограничение нарушило грузовое сообщение на направлении «Китай — международные грузовые направления».",
+      "consequence": "Для грузовых перевозок (авто, ж/д, море) по направлению «Китай — международные грузовые направления» нужно проверить новое расписание и доступную ёмкость; возможны перенос отправки и изменение срока доставки.",
+      "effect": "Для грузовых перевозок (авто, ж/д, море) по направлению «Китай — международные грузовые направления» нужно проверить новое расписание и доступную ёмкость; возможны перенос отправки и изменение срока доставки.",
       "sources": [
         {
           "name": "news.ati.su",
-          "url": "https://news.ati.su/news/2026/12/25/bolee-400-gruzovikov-s-narushenijami-zaderzhala-astrahanskaja-tamozhnja-v-2026-godu-953583/"
+          "url": "https://news.ati.su/news/2026/12/27/kazahstan-i-kitaj-natselilis-na-uvelichenie-gruzoperevozok-639539/"
         }
       ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 92/100"
-    },
-    {
-      "date": "26.12.2026",
-      "importance": "Средняя",
-      "importanceScore": 90,
-      "sourceLanguage": "Иностранный",
-      "transports": [
-        "Море",
-        "Авиа"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "Turkish F-16s, tanker and AEW&C jet join NATO training over Romania",
-      "country": "Турция",
-      "eventCountry": "Турция",
-      "route": "Турция — международные грузовые направления",
-      "summary": "Two Turkish F-16 fighter jets, a KC-135R tanker and an airborne early warning and control (AEW&C) aircraft joined a NATO training activity in Romanian airspace, Türkiye's National Defense Ministry announced on Saturday. The flight came as five Turkish F-16s continue NATO's air policing mission over Romania, where drones struck merchant ships near the Ukrainian border this month.",
-      "fact": "Two Turkish F-16 fighter jets, a KC-135R tanker and an airborne early warning and control (AEW&C) aircraft joined a NATO training activity in Romanian airspace, Türkiye's National Defense Ministry announced on Saturday. The flight came as five Turkish F-16s continue NATO's air policing mission over Romania, where drones struck merchant ships near the Ukrainian border this month.",
-      "cause": "Изменение режима таможенного или пограничного контроля повлияло на оформление на направлении «Турция — международные грузовые направления».",
-      "consequence": "Для грузовых перевозок (море, авиа) по направлению «Турция — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
-      "effect": "Для грузовых перевозок (море, авиа) по направлению «Турция — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
-      "sources": [
-        {
-          "name": "turkiyetoday.com",
-          "url": "https://www.turkiyetoday.com/nation/turkish-f-16s-tanker-and-aewc-jet-join-nato-training-over-romania-3235284"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 90/100"
+      "assessment": "Алгоритмическая значимость для грузовой логистики: 96/100"
     }
   ],
   "collectorVersion": "2026-09-16-direct-impact-v2",
   "costSignals": {
-    "updatedAt": "2026-12-26T11:47:16.725782+00:00",
+    "updatedAt": "2026-12-27T11:53:41.395601+00:00",
     "fuel": [
       {
-        "date": "25.12.2026",
-        "category": "fuel",
-        "categoryTitle": "Топливо и ставки",
-        "fuelType": "crude",
-        "fuelTypeTitle": "Нефть Brent / Urals",
-        "importance": "Средняя",
-        "importanceScore": 85,
-        "sourceLanguage": "Русскоязычный",
-        "transports": [
-          "Авто",
-          "Море",
-          "Авиа"
-        ],
-        "directions": [
-          "РФ"
-        ],
-        "title": "Атаки на танкеры у Басры: хронология декабря, что происходит с нефтью Brent и ценами на топливо в Украине",
-        "country": "Россия",
-        "eventCountry": "Россия",
-        "route": "Россия — международные грузовые направления",
-        "summary": "Серия атак дронов на нефтяные танкеры у иракского порта Басра за неделю вернула Brent выше 90 долларов за баррель. 23 декабря, по данным источника в силовых структурах Ирака, страна не смогла отгрузить нефть ни одного танкера.",
-        "fact": "Серия атак дронов на нефтяные танкеры у иракского порта Басра за неделю вернула Brent выше 90 долларов за баррель. 23 декабря, по данным источника в силовых структурах Ирака, страна не смогла отгрузить нефть ни одного танкера.",
-        "cause": "Опубликовано повышение рыночной цены или ценового индикатора топлива.",
-        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Море, Авиа. Новые расчёты перевозки нужно перепроверить.",
-        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Море, Авиа. Новые расчёты перевозки нужно перепроверить.",
-        "movement": "↑",
-        "ratePressure": "Рост затрат",
-        "officialConfirmed": null,
-        "verification": "",
-        "sources": [
-          {
-            "name": "eizvestia.com",
-            "url": "https://eizvestia.com/ekonomika/2026/12/25/ataki-tankery-basra-neft-ceny-toplivo/"
-          }
-        ],
-        "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 85/100"
-      },
-      {
-        "date": "26.12.2026",
+        "date": "27.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "road",
         "fuelTypeTitle": "Автотопливо / дизель",
         "importance": "Средняя",
-        "importanceScore": 80,
-        "sourceLanguage": "Русскоязычный",
+        "importanceScore": 85,
+        "sourceLanguage": "Иностранный",
         "transports": [
           "Авто"
         ],
         "directions": [
-          "Мировые"
+          "Китай"
         ],
-        "title": "Цены на топливо сегодня, 26 декабря: мировые цены остаются стабильными, дизельное топливо превышает 22 000 донгов за литр.",
-        "country": "Международная",
-        "eventCountry": "Международная",
-        "route": "Международные грузовые маршруты",
-        "summary": "Сегодня (26 декабря) на международном рынке не было зафиксировано новых сделок по ценам на бензин и дизельное топливо. На внутреннем рынке цены на бензин и дизельное топливо были повышены с полудня 24 декабря.",
-        "fact": "Сегодня (26 декабря) на международном рынке не было зафиксировано новых сделок по ценам на бензин и дизельное топливо. На внутреннем рынке цены на бензин и дизельное топливо были повышены с полудня 24 декабря.",
-        "cause": "Опубликовано повышение рыночной цены или ценового индикатора топлива.",
-        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
-        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
-        "movement": "↑",
-        "ratePressure": "Рост затрат",
+        "title": "Chery Stockman spotted in China as executive admits diesel PHEV costs more than petrol hybrids",
+        "country": "Китай",
+        "eventCountry": "Китай",
+        "route": "Китай — международные грузовые направления",
+        "summary": "Chery Stockman spotted in China as executive admits diesel PHEV costs more than petrol hybrids Chery’s Rely Hi800, the Chinese-market twin of the Australia-bound Chery Stockman, has appeared in road photos ahead of its planned Q1 2027 launch. The sighting comes as a Chery executive acknowledges that the diesel plug-in hybrid (PHEV) costs more to build than a petrol hybrid.",
+        "fact": "Chery Stockman spotted in China as executive admits diesel PHEV costs more than petrol hybrids Chery’s Rely Hi800, the Chinese-market twin of the Australia-bound Chery Stockman, has appeared in road photos ahead of its planned Q1 2027 launch. The sighting comes as a Chery executive acknowledges that the diesel plug-in hybrid (PHEV) costs more to build than a petrol hybrid.",
+        "cause": "Follows A 2.0-litre petrol PHEV is also planned, with coil-spring rear suspension rather than the diesel model’s leaf springs.",
+        "consequence": "Сигнал по стоимости топлива для видов транспорта: Авто. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "effect": "Сигнал по стоимости топлива для видов транспорта: Авто. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "movement": "→",
+        "ratePressure": "Нейтрально / требуется проверка",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "vietnam.vn",
-            "url": "https://www.vietnam.vn/ru/gia-xang-dau-hom-nay-26-12-the-gioi-dung-yen-dau-diesel-vuot-22-000-dong-lit"
+            "name": "carnewschina.com",
+            "url": "https://carnewschina.com/2026/12/27/chery-stockman-rely-hi800-spotted-diesel-phev-cost/"
           }
         ],
-        "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 80/100"
+        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 85/100"
+      },
+      {
+        "date": "26.12.2026",
+        "category": "fuel",
+        "categoryTitle": "Топливо и ставки",
+        "fuelType": "marine",
+        "fuelTypeTitle": "Судовое топливо",
+        "importance": "Средняя",
+        "importanceScore": 80,
+        "sourceLanguage": "Иностранный",
+        "transports": [
+          "Море"
+        ],
+        "directions": [
+          "Мировые"
+        ],
+        "title": "South Korea seeks U.S. approval for nuclear submarine fuel",
+        "country": "США / Южная Корея",
+        "eventCountry": "США / Южная Корея",
+        "route": "США / Южная Корея — международные грузовые направления",
+        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для морских перевозок по направлению «США / Южная Корея — международные грузовые направления».",
+        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для морских перевозок по направлению «США / Южная Корея — международные грузовые направления».",
+        "cause": "Опубликовано изменение ценового ориентира топлива.",
+        "consequence": "Сигнал по стоимости топлива для видов транспорта: Море. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "effect": "Сигнал по стоимости топлива для видов транспорта: Море. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "movement": "→",
+        "ratePressure": "Нейтрально / требуется проверка",
+        "officialConfirmed": null,
+        "verification": "",
+        "sources": [
+          {
+            "name": "bolnews.com",
+            "url": "https://www.bolnews.com/world/south-korea-seeks-us-approval-for-nuclear-submarine-fuel"
+          }
+        ],
+        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 80/100"
       },
       {
         "date": "26.12.2026",
@@ -268,28 +183,29 @@
         "importanceScore": 85,
         "sourceLanguage": "Иностранный",
         "transports": [
+          "Авто",
           "Авиа"
         ],
         "directions": [
           "Китай"
         ],
-        "title": "ENOC and China Aviation Oil Hong Kong sign framework deal to expand jet fuel partnership across Asia-Pacific",
-        "country": "Китай / Казахстан",
-        "eventCountry": "Китай / Казахстан",
+        "title": "EU Registers Sustainable Aviation Fuel Imports from China and Singapore",
+        "country": "Китай",
+        "eventCountry": "Китай",
         "route": "Китай — международные грузовые направления",
-        "summary": "ENOC and China Aviation Oil Hong Kong sign framework deal to expand jet fuel partnership across Asia-Pacific Why It MattersJet fuel supply is increasingly arranged through reciprocal agreements between suppliers that each hold airline customers at the other's airports, and this deal extends that structure alongside early sustainable aviation fuel cooperation. ENOC Group, based in Dubai, and China Aviation Oil Hong Kong (CAOHK) signed a framework agreement on 24 December to expand their aviation fuel supply partners.",
-        "fact": "ENOC and China Aviation Oil Hong Kong sign framework deal to expand jet fuel partnership across Asia-Pacific Why It MattersJet fuel supply is increasingly arranged through reciprocal agreements between suppliers that each hold airline customers at the other's airports, and this deal extends that structure alongside early sustainable aviation fuel cooperation. ENOC Group, based in Dubai, and China Aviation Oil Hong Kong (CAOHK) signed a framework agreement on 24 December to expand their aviation fuel supply partners.",
-        "cause": "Follows a partnership with Kazakhstan's Business Jet Fuel, reported in November.",
-        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авиа. Новые расчёты перевозки нужно перепроверить.",
-        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авиа. Новые расчёты перевозки нужно перепроверить.",
+        "summary": "The registration of imported consignments will enable the EU to levy retroactive duties should dumping be established, reports Oleoscope. The EU had previously imposed anti-dumping measures on imports of Chinese biodiesel and hydrotreated vegetable oil (HVO), but sustainable aviation fuel (SAF) was not covered by these restrictions.",
+        "fact": "The registration of imported consignments will enable the EU to levy retroactive duties should dumping be established, reports Oleoscope. The EU had previously imposed anti-dumping measures on imports of Chinese biodiesel and hydrotreated vegetable oil (HVO), but sustainable aviation fuel (SAF) was not covered by these restrictions.",
+        "cause": "Following a complaint by the European Biodiesel Board (EBB).",
+        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Авиа. Новые расчёты перевозки нужно перепроверить.",
+        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Авиа. Новые расчёты перевозки нужно перепроверить.",
         "movement": "↑",
         "ratePressure": "Рост затрат",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "avi-go.com",
-            "url": "https://avi-go.com/news/articles/cf4b4a2d7ce5d6fa4d390f92dd0d5527"
+            "name": "logos-pres.md",
+            "url": "https://logos-pres.md/en/news/the-european-commission-is-protecting-the-european-aviation-biofuel-market-from-asian-dumping/"
           }
         ],
         "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 85/100"
@@ -298,78 +214,76 @@
     "tolls": [],
     "all": [
       {
-        "date": "25.12.2026",
-        "category": "fuel",
-        "categoryTitle": "Топливо и ставки",
-        "fuelType": "crude",
-        "fuelTypeTitle": "Нефть Brent / Urals",
-        "importance": "Средняя",
-        "importanceScore": 85,
-        "sourceLanguage": "Русскоязычный",
-        "transports": [
-          "Авто",
-          "Море",
-          "Авиа"
-        ],
-        "directions": [
-          "РФ"
-        ],
-        "title": "Атаки на танкеры у Басры: хронология декабря, что происходит с нефтью Brent и ценами на топливо в Украине",
-        "country": "Россия",
-        "eventCountry": "Россия",
-        "route": "Россия — международные грузовые направления",
-        "summary": "Серия атак дронов на нефтяные танкеры у иракского порта Басра за неделю вернула Brent выше 90 долларов за баррель. 23 декабря, по данным источника в силовых структурах Ирака, страна не смогла отгрузить нефть ни одного танкера.",
-        "fact": "Серия атак дронов на нефтяные танкеры у иракского порта Басра за неделю вернула Brent выше 90 долларов за баррель. 23 декабря, по данным источника в силовых структурах Ирака, страна не смогла отгрузить нефть ни одного танкера.",
-        "cause": "Опубликовано повышение рыночной цены или ценового индикатора топлива.",
-        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Море, Авиа. Новые расчёты перевозки нужно перепроверить.",
-        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Море, Авиа. Новые расчёты перевозки нужно перепроверить.",
-        "movement": "↑",
-        "ratePressure": "Рост затрат",
-        "officialConfirmed": null,
-        "verification": "",
-        "sources": [
-          {
-            "name": "eizvestia.com",
-            "url": "https://eizvestia.com/ekonomika/2026/12/25/ataki-tankery-basra-neft-ceny-toplivo/"
-          }
-        ],
-        "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 85/100"
-      },
-      {
-        "date": "26.12.2026",
+        "date": "27.12.2026",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "road",
         "fuelTypeTitle": "Автотопливо / дизель",
         "importance": "Средняя",
-        "importanceScore": 80,
-        "sourceLanguage": "Русскоязычный",
+        "importanceScore": 85,
+        "sourceLanguage": "Иностранный",
         "transports": [
           "Авто"
         ],
         "directions": [
-          "Мировые"
+          "Китай"
         ],
-        "title": "Цены на топливо сегодня, 26 декабря: мировые цены остаются стабильными, дизельное топливо превышает 22 000 донгов за литр.",
-        "country": "Международная",
-        "eventCountry": "Международная",
-        "route": "Международные грузовые маршруты",
-        "summary": "Сегодня (26 декабря) на международном рынке не было зафиксировано новых сделок по ценам на бензин и дизельное топливо. На внутреннем рынке цены на бензин и дизельное топливо были повышены с полудня 24 декабря.",
-        "fact": "Сегодня (26 декабря) на международном рынке не было зафиксировано новых сделок по ценам на бензин и дизельное топливо. На внутреннем рынке цены на бензин и дизельное топливо были повышены с полудня 24 декабря.",
-        "cause": "Опубликовано повышение рыночной цены или ценового индикатора топлива.",
-        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
-        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
-        "movement": "↑",
-        "ratePressure": "Рост затрат",
+        "title": "Chery Stockman spotted in China as executive admits diesel PHEV costs more than petrol hybrids",
+        "country": "Китай",
+        "eventCountry": "Китай",
+        "route": "Китай — международные грузовые направления",
+        "summary": "Chery Stockman spotted in China as executive admits diesel PHEV costs more than petrol hybrids Chery’s Rely Hi800, the Chinese-market twin of the Australia-bound Chery Stockman, has appeared in road photos ahead of its planned Q1 2027 launch. The sighting comes as a Chery executive acknowledges that the diesel plug-in hybrid (PHEV) costs more to build than a petrol hybrid.",
+        "fact": "Chery Stockman spotted in China as executive admits diesel PHEV costs more than petrol hybrids Chery’s Rely Hi800, the Chinese-market twin of the Australia-bound Chery Stockman, has appeared in road photos ahead of its planned Q1 2027 launch. The sighting comes as a Chery executive acknowledges that the diesel plug-in hybrid (PHEV) costs more to build than a petrol hybrid.",
+        "cause": "Follows A 2.0-litre petrol PHEV is also planned, with coil-spring rear suspension rather than the diesel model’s leaf springs.",
+        "consequence": "Сигнал по стоимости топлива для видов транспорта: Авто. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "effect": "Сигнал по стоимости топлива для видов транспорта: Авто. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "movement": "→",
+        "ratePressure": "Нейтрально / требуется проверка",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "vietnam.vn",
-            "url": "https://www.vietnam.vn/ru/gia-xang-dau-hom-nay-26-12-the-gioi-dung-yen-dau-diesel-vuot-22-000-dong-lit"
+            "name": "carnewschina.com",
+            "url": "https://carnewschina.com/2026/12/27/chery-stockman-rely-hi800-spotted-diesel-phev-cost/"
           }
         ],
-        "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 80/100"
+        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 85/100"
+      },
+      {
+        "date": "26.12.2026",
+        "category": "fuel",
+        "categoryTitle": "Топливо и ставки",
+        "fuelType": "marine",
+        "fuelTypeTitle": "Судовое топливо",
+        "importance": "Средняя",
+        "importanceScore": 80,
+        "sourceLanguage": "Иностранный",
+        "transports": [
+          "Море"
+        ],
+        "directions": [
+          "Мировые"
+        ],
+        "title": "South Korea seeks U.S. approval for nuclear submarine fuel",
+        "country": "США / Южная Корея",
+        "eventCountry": "США / Южная Корея",
+        "route": "США / Южная Корея — международные грузовые направления",
+        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для морских перевозок по направлению «США / Южная Корея — международные грузовые направления».",
+        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для морских перевозок по направлению «США / Южная Корея — международные грузовые направления».",
+        "cause": "Опубликовано изменение ценового ориентира топлива.",
+        "consequence": "Сигнал по стоимости топлива для видов транспорта: Море. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "effect": "Сигнал по стоимости топлива для видов транспорта: Море. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
+        "movement": "→",
+        "ratePressure": "Нейтрально / требуется проверка",
+        "officialConfirmed": null,
+        "verification": "",
+        "sources": [
+          {
+            "name": "bolnews.com",
+            "url": "https://www.bolnews.com/world/south-korea-seeks-us-approval-for-nuclear-submarine-fuel"
+          }
+        ],
+        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 80/100"
       },
       {
         "date": "26.12.2026",
@@ -381,28 +295,29 @@
         "importanceScore": 85,
         "sourceLanguage": "Иностранный",
         "transports": [
+          "Авто",
           "Авиа"
         ],
         "directions": [
           "Китай"
         ],
-        "title": "ENOC and China Aviation Oil Hong Kong sign framework deal to expand jet fuel partnership across Asia-Pacific",
-        "country": "Китай / Казахстан",
-        "eventCountry": "Китай / Казахстан",
+        "title": "EU Registers Sustainable Aviation Fuel Imports from China and Singapore",
+        "country": "Китай",
+        "eventCountry": "Китай",
         "route": "Китай — международные грузовые направления",
-        "summary": "ENOC and China Aviation Oil Hong Kong sign framework deal to expand jet fuel partnership across Asia-Pacific Why It MattersJet fuel supply is increasingly arranged through reciprocal agreements between suppliers that each hold airline customers at the other's airports, and this deal extends that structure alongside early sustainable aviation fuel cooperation. ENOC Group, based in Dubai, and China Aviation Oil Hong Kong (CAOHK) signed a framework agreement on 24 December to expand their aviation fuel supply partners.",
-        "fact": "ENOC and China Aviation Oil Hong Kong sign framework deal to expand jet fuel partnership across Asia-Pacific Why It MattersJet fuel supply is increasingly arranged through reciprocal agreements between suppliers that each hold airline customers at the other's airports, and this deal extends that structure alongside early sustainable aviation fuel cooperation. ENOC Group, based in Dubai, and China Aviation Oil Hong Kong (CAOHK) signed a framework agreement on 24 December to expand their aviation fuel supply partners.",
-        "cause": "Follows a partnership with Kazakhstan's Business Jet Fuel, reported in November.",
-        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авиа. Новые расчёты перевозки нужно перепроверить.",
-        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авиа. Новые расчёты перевозки нужно перепроверить.",
+        "summary": "The registration of imported consignments will enable the EU to levy retroactive duties should dumping be established, reports Oleoscope. The EU had previously imposed anti-dumping measures on imports of Chinese biodiesel and hydrotreated vegetable oil (HVO), but sustainable aviation fuel (SAF) was not covered by these restrictions.",
+        "fact": "The registration of imported consignments will enable the EU to levy retroactive duties should dumping be established, reports Oleoscope. The EU had previously imposed anti-dumping measures on imports of Chinese biodiesel and hydrotreated vegetable oil (HVO), but sustainable aviation fuel (SAF) was not covered by these restrictions.",
+        "cause": "Following a complaint by the European Biodiesel Board (EBB).",
+        "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Авиа. Новые расчёты перевозки нужно перепроверить.",
+        "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто, Авиа. Новые расчёты перевозки нужно перепроверить.",
         "movement": "↑",
         "ratePressure": "Рост затрат",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "avi-go.com",
-            "url": "https://avi-go.com/news/articles/cf4b4a2d7ce5d6fa4d390f92dd0d5527"
+            "name": "logos-pres.md",
+            "url": "https://logos-pres.md/en/news/the-european-commission-is-protecting-the-european-aviation-biofuel-market-from-asian-dumping/"
           }
         ],
         "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 85/100"
@@ -410,7 +325,7 @@
     ]
   },
   "regulationSignals": {
-    "updatedAt": "2026-12-26T11:47:16.725794+00:00",
+    "updatedAt": "2026-12-27T11:53:41.395614+00:00",
     "documents": [],
     "restrictions": [],
     "borders": [],
