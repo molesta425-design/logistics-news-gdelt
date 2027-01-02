@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T13:45:17.898965+00:00",
+  "updatedAt": "2027-01-02T12:19:59.141258+00:00",
   "periodHours": 24,
   "language": "ru",
   "analysisMethod": "rule-based",
   "sourceMix": {
     "target": "50/50 when available",
-    "russian": 1,
-    "foreign": 6
+    "russian": 2,
+    "foreign": 2
   },
   "notice": "Целевой баланс ленты — 50/50 русскоязычных и иностранных источников. Если в одной группе недостаточно значимых свежих публикаций, свободные места заполняются лучшими новостями из другой группы. Новости получены из общего RSS-поиска Google News и дополнительных поисков по официальным и отраслевым логистическим сайтам. Перевод выполнен локальной открытой моделью. География события, суть и конкретная причина извлекаются из публикации; материалы без установленной причины исключаются. Последствие и важность — алгоритмическая оценка; ключевые решения проверяйте по ссылке на источник.",
   "news": [
@@ -16,59 +16,30 @@
       "importanceScore": 100,
       "sourceLanguage": "Русскоязычный",
       "transports": [
-        "Авто",
-        "Ж/д"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "На Мандрике в Бурятии образовался затор из фур из-за сильного снегопада",
-      "country": "Международная",
-      "eventCountry": "Международная",
-      "route": "Международные грузовые маршруты",
-      "summary": "По данным Бурятского ЦГМС, в регионе ожидаются снег, местами сильные снегопады, метели и заносы.",
-      "fact": "По данным Бурятского ЦГМС, в регионе ожидаются снег, местами сильные снегопады, метели и заносы.",
-      "cause": "Из-за сильного снегопада.",
-      "consequence": "Для грузовых перевозок (авто, ж/д) по направлению «Международные грузовые маршруты» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
-      "effect": "Для грузовых перевозок (авто, ж/д) по направлению «Международные грузовые маршруты» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
-      "sources": [
-        {
-          "name": "news.ati.su",
-          "url": "https://news.ati.su/news/2027/01/01/na-mandrike-v-burjatii-obrazovalsja-zator-iz-fur-iz-za-silnogo-snegopada-469163/"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
-    },
-    {
-      "date": "31.12.2026",
-      "importance": "Высокая",
-      "importanceScore": 100,
-      "sourceLanguage": "Иностранный",
-      "transports": [
         "Авто"
       ],
       "directions": [
         "Другие"
       ],
-      "title": "FMCSA loses key figure in fight against trucking fraud",
-      "country": "Международная",
-      "eventCountry": "Международная",
-      "route": "Международные грузовые маршруты",
-      "summary": "Ken Riddle, the Federal Motor Carrier Safety Administration official who spearheaded one of the most significant overhauls of the federal trucking registration system in decades, is reportedly retiring Thursday. It was not immediately clear who would succeed Riddle or whether FMCSA had designated an acting director of its Office of Registration, as the agency continues to grapple with registration data challenges and freight fraud.",
-      "fact": "Ken Riddle, the Federal Motor Carrier Safety Administration official who spearheaded one of the most significant overhauls of the federal trucking registration system in decades, is reportedly retiring Thursday. It was not immediately clear who would succeed Riddle or whether FMCSA had designated an acting director of its Office of Registration, as the agency continues to grapple with registration data challenges and freight fraud.",
-      "cause": "Following the transition to Motus, complicating efforts to assess active trucking capacity and verify motor carrier information.",
-      "consequence": "Для автоперевозок по направлению «Международные грузовые маршруты» возможны задержка, изменение маршрута и дополнительные расходы.",
-      "effect": "Для автоперевозок по направлению «Международные грузовые маршруты» возможны задержка, изменение маршрута и дополнительные расходы.",
+      "title": "Утильсбор на легковые автомобили и грузовики в России вновь вырос",
+      "country": "Россия",
+      "eventCountry": "Россия",
+      "route": "Россия — международные грузовые направления",
+      "summary": "Впоследствии коэффициенты для легковых автомобилей были пересмотрены с учетом мощности двигателя в соответствии с постановлением Правительства РФ от 01.11.2025 N 1713, вступившим в силу 1 декабря 2025 года. Насколько вырос утильсбор на легковые автомобили Базовая ставка утилизационного сбора для легковых автомобилей осталась прежней – 20 тыс.",
+      "fact": "Впоследствии коэффициенты для легковых автомобилей были пересмотрены с учетом мощности двигателя в соответствии с постановлением Правительства РФ от 01.11.2025 N 1713, вступившим в силу 1 декабря 2025 года. Насколько вырос утильсбор на легковые автомобили Базовая ставка утилизационного сбора для легковых автомобилей осталась прежней – 20 тыс.",
+      "cause": "Из-за утильсбора Одновременно с повышением утилизационного сбора с 1 января 2027 года увеличились ставки акцизов на легковые автомобили и мотоциклы.",
+      "consequence": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
+      "effect": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
       "sources": [
         {
-          "name": "freightwaves.com",
-          "url": "https://www.freightwaves.com/news/fmcsa-loses-key-figure-in-fight-against-trucking-fraud"
+          "name": "tks.ru",
+          "url": "https://www.tks.ru/autonews/2027/01/01/0001/utilsbor-na-legkovyie-avtomobili-i-gruzoviki-v-rossii-vnov-vyiros/"
         }
       ],
       "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
     },
     {
-      "date": "01.01.2027",
+      "date": "02.01.2027",
       "importance": "Высокая",
       "importanceScore": 100,
       "sourceLanguage": "Иностранный",
@@ -78,27 +49,27 @@
       "directions": [
         "Другие"
       ],
-      "title": "Projectile Causes Explosion on Tanker off Oman’s Sohar, UKMTO Says",
-      "country": "ОАЭ / Иран",
-      "eventCountry": "ОАЭ / Иран",
+      "title": "Iran war puts shipping and regional alliances under pressure",
+      "country": "Германия / США",
+      "eventCountry": "Германия / США",
       "route": "Ормузский пролив",
-      "summary": "The center, known as UKMTO, said the blast was reported late Thursday, with no casualties reported. It said the damage to the vessel and any environmental impact were not yet known, and it did not name the tanker or say who fired the projectile.",
-      "fact": "The center, known as UKMTO, said the blast was reported late Thursday, with no casualties reported. It said the damage to the vessel and any environmental impact were not yet known, and it did not name the tanker or say who fired the projectile.",
-      "cause": "Авария или повреждение транспортной инфраструктуры нарушили движение на направлении «Ормузский пролив».",
-      "consequence": "Для морских перевозок по направлению «Ормузский пролив» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
-      "effect": "Для морских перевозок по направлению «Ормузский пролив» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
+      "summary": "14 traced a conflict spreading across shipping routes and regional fronts. Iran’s armed forces said another U.S.",
+      "fact": "14 traced a conflict spreading across shipping routes and regional fronts. Iran’s armed forces said another U.S.",
+      "cause": "Атака затронула коммерческий транспортный объект на направлении «Ормузский пролив».",
+      "consequence": "Для морских перевозок по направлению «Ормузский пролив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
+      "effect": "Для морских перевозок по направлению «Ормузский пролив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
       "sources": [
         {
-          "name": "thedefensepost.com",
-          "url": "https://thedefensepost.com/2027/01/01/projectile-causes-explosion-on-tanker-off-omans-sohar-ukmto-says/"
+          "name": "dukagjini.com",
+          "url": "https://www.dukagjini.com/en/2027/1/iran-war-shipping-regional-alliances-pressure/"
         }
       ],
       "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
     },
     {
-      "date": "01.01.2027",
+      "date": "02.01.2027",
       "importance": "Высокая",
-      "importanceScore": 100,
+      "importanceScore": 96,
       "sourceLanguage": "Иностранный",
       "transports": [
         "Море"
@@ -106,115 +77,58 @@
       "directions": [
         "Другие"
       ],
-      "title": "Tanker reports explosion caused by unknown projectile off Oman’s Sohar",
+      "title": "Yang Ming launches electronic bills of lading through WaveBL and CargoX",
       "country": "Международная",
       "eventCountry": "Международная",
       "route": "Международные грузовые маршруты",
-      "summary": "Нарушена работа транспортного участка или инфраструктуры для морских перевозок по направлению «Международные грузовые маршруты».",
-      "fact": "Нарушена работа транспортного участка или инфраструктуры для морских перевозок по направлению «Международные грузовые маршруты».",
-      "cause": "Tanker reports explosion.",
-      "consequence": "Для морских перевозок по направлению «Международные грузовые маршруты» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
-      "effect": "Для морских перевозок по направлению «Международные грузовые маршруты» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
+      "summary": "Yang Ming Marine Transport Corporation has introduced electronic bills of lading through WaveBL and CargoX, allowing shippers and consignees to exchange transport documents digitally instead of sending paper originals between trading partners. Yang Ming said electronic transfers could reduce the time required to move a document between parties from days to minutes.",
+      "fact": "Yang Ming Marine Transport Corporation has introduced electronic bills of lading through WaveBL and CargoX, allowing shippers and consignees to exchange transport documents digitally instead of sending paper originals between trading partners. Yang Ming said electronic transfers could reduce the time required to move a document between parties from days to minutes.",
+      "cause": "Новые требования к транспортным или таможенным документам изменили оформление.",
+      "consequence": "Для морских перевозок по направлению «Международные грузовые маршруты» возможны задержка, изменение маршрута и дополнительные расходы.",
+      "effect": "Для морских перевозок по направлению «Международные грузовые маршруты» возможны задержка, изменение маршрута и дополнительные расходы.",
       "sources": [
         {
-          "name": "timesofisrael.com",
-          "url": "https://www.timesofisrael.com/liveblog_entry/tanker-reports-explosion-casued-by-unknown-projectile-off-omans-sohar/"
+          "name": "maritimegateway.com",
+          "url": "https://www.maritimegateway.com/yang-ming-launches-electronic-bills-of-lading-through-wavebl-and-cargox/"
         }
       ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
+      "assessment": "Алгоритмическая значимость для грузовой логистики: 96/100"
     },
     {
-      "date": "01.01.2027",
-      "importance": "Высокая",
-      "importanceScore": 100,
-      "sourceLanguage": "Иностранный",
+      "date": "02.01.2027",
+      "importance": "Средняя",
+      "importanceScore": 92,
+      "sourceLanguage": "Русскоязычный",
       "transports": [
-        "Море",
         "Авиа"
       ],
       "directions": [
         "Другие"
       ],
-      "title": "Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz",
-      "country": "Иран / Индия",
-      "eventCountry": "Иран / Индия",
-      "route": "Ормузский пролив",
-      "summary": "Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz 2 Indian seafarers missing after Liberia-flagged tanker attacked near Strait of Hormuz The Iranian army said on Friday that two oil tankers caught fire after striking a naval mine in the eastern Strait of Hormuz, according to the Tasnim News Agency. It asserted that the Strait of Hormuz remains under the full control of the Iranian armed forces, warning that vessels failing to comply with established regulations would face danger.",
-      "fact": "Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz 2 Indian seafarers missing after Liberia-flagged tanker attacked near Strait of Hormuz The Iranian army said on Friday that two oil tankers caught fire after striking a naval mine in the eastern Strait of Hormuz, according to the Tasnim News Agency. It asserted that the Strait of Hormuz remains under the full control of the Iranian armed forces, warning that vessels failing to comply with established regulations would face danger.",
-      "cause": "Атака затронула коммерческий транспортный объект на направлении «Ормузский пролив».",
-      "consequence": "Для грузовых перевозок (море, авиа) по направлению «Ормузский пролив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
-      "effect": "Для грузовых перевозок (море, авиа) по направлению «Ормузский пролив» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
+      "title": "Стоимость авиаперевозок грузов в Азербайджане выросла в 4,6 раза – Логистика, грузы – АТИ, Центр",
+      "country": "Россия",
+      "eventCountry": "Россия",
+      "route": "Россия — международные грузовые направления",
+      "summary": "В январе – ноябре 2026 года стоимость импортно-экспортных операций по перевозке грузов воздушным транспортом в Азербайджане составила более $6,4 млрд. По сравнению с аналогичным периодом 2025 года показатель увеличился в 4,6 раза, тогда как физический объем перевозок сократился на 8,6% — до 184,8 тыс.",
+      "fact": "В январе – ноябре 2026 года стоимость импортно-экспортных операций по перевозке грузов воздушным транспортом в Азербайджане составила более $6,4 млрд. По сравнению с аналогичным периодом 2025 года показатель увеличился в 4,6 раза, тогда как физический объем перевозок сократился на 8,6% — до 184,8 тыс.",
+      "cause": "Изменение режима таможенного или пограничного контроля повлияло на оформление на направлении «Россия — международные грузовые направления».",
+      "consequence": "Для авиаперевозок по направлению «Россия — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
+      "effect": "Для авиаперевозок по направлению «Россия — международные грузовые направления» может увеличиться время оформления; нужно проверить документы, ограничения по грузу и доступность перехода.",
       "sources": [
         {
-          "name": "tribune.com.pk",
-          "url": "https://tribune.com.pk/story/2648403/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz"
+          "name": "news.ati.su",
+          "url": "https://news.ati.su/news/2027/01/02/stoimost-aviaperevozok-gruzov-v-azerbajdzhane-vyrosla-v-46-raza-489927/"
         }
       ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
-    },
-    {
-      "date": "01.01.2027",
-      "importance": "Высокая",
-      "importanceScore": 100,
-      "sourceLanguage": "Иностранный",
-      "transports": [
-        "Море"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-      "country": "США / Иран",
-      "eventCountry": "США / Иран",
-      "route": "Панамский канал",
-      "summary": "The strongest El Niño on record is set to continue until March and might last as long as May, with analysts forecasting wide-ranging effects on sectors including retail, shipping, automotive and food. The Panama Canal — a major shipping route between the U.S.",
-      "fact": "The strongest El Niño on record is set to continue until March and might last as long as May, with analysts forecasting wide-ranging effects on sectors including retail, shipping, automotive and food. The Panama Canal — a major shipping route between the U.S.",
-      "cause": "Военные действия и связанные с ними ограничения нарушили коммерческое судоходство на направлении «Панамский канал».",
-      "consequence": "Для морских перевозок по направлению «Панамский канал» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
-      "effect": "Для морских перевозок по направлению «Панамский канал» возможны приостановка операций, обход участка, рост страховых надбавок и срока доставки.",
-      "sources": [
-        {
-          "name": "cnbc.com",
-          "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
-    },
-    {
-      "date": "01.01.2027",
-      "importance": "Высокая",
-      "importanceScore": 100,
-      "sourceLanguage": "Иностранный",
-      "transports": [
-        "Море"
-      ],
-      "directions": [
-        "Другие"
-      ],
-      "title": "Tanker hit by unidentified projectile off Oman: UKMTO",
-      "country": "Международная",
-      "eventCountry": "Международная",
-      "route": "Международные грузовые маршруты",
-      "summary": "In a statement, UKMTO said it received a report of an incident nine nautical miles (16.6 kilometers) north of Sohar, Oman. “A tanker has reported an explosion from an unknown projectile on the port side of the vessel,” it said.",
-      "fact": "In a statement, UKMTO said it received a report of an incident nine nautical miles (16.6 kilometers) north of Sohar, Oman. “A tanker has reported an explosion from an unknown projectile on the port side of the vessel,” it said.",
-      "cause": "Following explosion on vessel’s port side, while extent of damage, environmental impact remain unknown A tanker was struck by an unidentified projectile off the coast of Oman late Thursday, causing an explosion, the UK Maritime Trade Operations (UKMTO) center said early Friday.",
-      "consequence": "Для морских перевозок по направлению «Международные грузовые маршруты» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
-      "effect": "Для морских перевозок по направлению «Международные грузовые маршруты» возможны временное ограничение участка, задержка и перенос груза на альтернативный маршрут.",
-      "sources": [
-        {
-          "name": "aa.com.tr",
-          "url": "https://www.aa.com.tr/en/middle-east/tanker-hit-by-unidentified-projectile-off-oman-ukmto/4177618"
-        }
-      ],
-      "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100"
+      "assessment": "Алгоритмическая значимость для грузовой логистики: 92/100"
     }
   ],
   "collectorVersion": "2026-09-16-direct-impact-v2",
   "costSignals": {
-    "updatedAt": "2027-01-01T13:45:59.243895+00:00",
+    "updatedAt": "2027-01-02T12:26:55.195438+00:00",
     "fuel": [
       {
-        "date": "01.01.2027",
+        "date": "02.01.2027",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "crude",
@@ -230,51 +144,49 @@
         "directions": [
           "Мировые"
         ],
-        "title": "Crude oil (Brent) price on Jan 29, 2027 at 5:00 PM EST",
+        "title": "Brent price prediction: Robin Brooks believes Brent will reach $100 at worst, then fall back quickly",
         "country": "Международная",
         "eventCountry": "Международная",
         "route": "Международные грузовые маршруты",
-        "summary": "Crude oil (Brent) price on Jan 29, 2027 at 5:00 PM EST What will be the close price of the 1-minute candlestick for N/A brent crude oil on Jan 29, 2027 at 5:00 PM EST? When confirming the settlement value, note the close price for the 1-minute candlestick at a given time is the price at the end of the immediately preceding one-minute interval.",
-        "fact": "Crude oil (Brent) price on Jan 29, 2027 at 5:00 PM EST What will be the close price of the 1-minute candlestick for N/A brent crude oil on Jan 29, 2027 at 5:00 PM EST? When confirming the settlement value, note the close price for the 1-minute candlestick at a given time is the price at the end of the immediately preceding one-minute interval.",
-        "cause": "Опубликовано изменение ценового ориентира топлива.",
-        "consequence": "Сигнал по стоимости топлива для видов транспорта: Авто, Море, Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
-        "effect": "Сигнал по стоимости топлива для видов транспорта: Авто, Море, Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
-        "movement": "→",
-        "ratePressure": "Нейтрально / требуется проверка",
+        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для грузовых перевозок (авто, море, авиа) по направлению «Международные грузовые маршруты».",
+        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для грузовых перевозок (авто, море, авиа) по направлению «Международные грузовые маршруты».",
+        "cause": "Опубликовано снижение рыночной цены или ценового индикатора топлива.",
+        "consequence": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авто, Море, Авиа. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
+        "effect": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авто, Море, Авиа. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
+        "movement": "↓",
+        "ratePressure": "Снижение затрат",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "robinhood.com",
-            "url": "https://robinhood.com/us/en/prediction-markets/commodities/events/crude-oil-brent-price-on-jan-29-2027-at-5-00-pm-est-jan-29-2027/"
+            "name": "tradersunion.com",
+            "url": "https://tradersunion.com/news/market-voices/show/4936345-brent-price-forecast/"
           }
         ],
-        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 80/100"
+        "assessment": "Сигнал влияния на логистические ставки: ↓ снижение затрат; значимость 80/100"
       },
       {
-        "date": "01.01.2027",
+        "date": "02.01.2027",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "road",
         "fuelTypeTitle": "Автотопливо / дизель",
         "importance": "Средняя",
         "importanceScore": 85,
-        "sourceLanguage": "Русскоязычный",
+        "sourceLanguage": "Иностранный",
         "transports": [
           "Авто"
         ],
         "directions": [
-          "РБ–РФ",
-          "РФ–РБ",
-          "РБ–Турция"
+          "Китай"
         ],
-        "title": "В Азербайджане изменились цены на дизельное топливо",
-        "country": "Беларусь / Россия",
-        "eventCountry": "Беларусь / Россия",
-        "route": "Беларусь — Россия",
-        "summary": "В Азербайджане изменились цены на дизельное топливо Со 2 января 2027 года цена одного литра дизельного топлива в Азербайджане увеличилась на 20 гяпиков (18,2%) - с 1,10 до 1,30 маната. Как передает Day.Az, соответствующее решение принято Тарифным (ценовым) советом Азербайджана.",
-        "fact": "В Азербайджане изменились цены на дизельное топливо Со 2 января 2027 года цена одного литра дизельного топлива в Азербайджане увеличилась на 20 гяпиков (18,2%) - с 1,10 до 1,30 маната. Как передает Day.Az, соответствующее решение принято Тарифным (ценовым) советом Азербайджана.",
-        "cause": "На фоне быстрого роста автомобильного парка значительно увеличился и внутренний спрос на бензин и дизельное топливо.",
+        "title": "China's 469-HP Diesel Hybrid Pickup Still Can't Beat The Ford Ranger And Toyota Hilux In One Key Department",
+        "country": "Китай",
+        "eventCountry": "Китай",
+        "route": "Китай — международные грузовые направления",
+        "summary": "For example, the Ford Ranger was the bestselling vehicle there in 2025, tallying 56,555 deliveries, and the Toyota Hilux took third place by moving 51,297 units. However, building a PHEV diesel for a truck comes with challenges, including drawbacks to the pickup's payload.",
+        "fact": "For example, the Ford Ranger was the bestselling vehicle there in 2025, tallying 56,555 deliveries, and the Toyota Hilux took third place by moving 51,297 units. However, building a PHEV diesel for a truck comes with challenges, including drawbacks to the pickup's payload.",
+        "cause": "Because the market has a long history of pickups being an important vehicle segment there.",
         "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
         "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
         "movement": "↑",
@@ -283,54 +195,17 @@
         "verification": "",
         "sources": [
           {
-            "name": "news.day.az",
-            "url": "https://news.day.az/society/1885319.html"
+            "name": "carbuzz.com",
+            "url": "https://carbuzz.com/chery-stockman-phev-diesel-pickup-comparison-ford-ranger-toyota-hilux/"
           }
         ],
         "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 85/100"
-      },
-      {
-        "date": "01.01.2027",
-        "category": "fuel",
-        "categoryTitle": "Топливо и ставки",
-        "fuelType": "air",
-        "fuelTypeTitle": "Авиационное топливо",
-        "importance": "Средняя",
-        "importanceScore": 80,
-        "sourceLanguage": "Иностранный",
-        "transports": [
-          "Авто",
-          "Авиа"
-        ],
-        "directions": [
-          "Мировые"
-        ],
-        "title": "Jet fuel prices cut by ₹19.68/litre for 2nd month | Tap to know more | Inshorts",
-        "country": "Международная",
-        "eventCountry": "Международная",
-        "route": "Международные грузовые маршруты",
-        "summary": "Aviation turbine fuel (ATF) prices were reduced by ₹19.68 per litre from January 1, bringing rates to ₹95,327 per kilolitre, down from ₹1,38,588.06/kl last month. LPG, petrol, and diesel prices remained unchanged.",
-        "fact": "Aviation turbine fuel (ATF) prices were reduced by ₹19.68 per litre from January 1, bringing rates to ₹95,327 per kilolitre, down from ₹1,38,588.06/kl last month. LPG, petrol, and diesel prices remained unchanged.",
-        "cause": "Following softening international benchmarks.",
-        "consequence": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авто, Авиа. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
-        "effect": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авто, Авиа. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
-        "movement": "↓",
-        "ratePressure": "Снижение затрат",
-        "officialConfirmed": null,
-        "verification": "",
-        "sources": [
-          {
-            "name": "inshorts.com",
-            "url": "https://inshorts.com/en/news/jet-fuel-prices-cut-by--19-68-litre-for-2nd-month-1798782524703"
-          }
-        ],
-        "assessment": "Сигнал влияния на логистические ставки: ↓ снижение затрат; значимость 80/100"
       }
     ],
     "tolls": [],
     "all": [
       {
-        "date": "01.01.2027",
+        "date": "02.01.2027",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "crude",
@@ -346,51 +221,49 @@
         "directions": [
           "Мировые"
         ],
-        "title": "Crude oil (Brent) price on Jan 29, 2027 at 5:00 PM EST",
+        "title": "Brent price prediction: Robin Brooks believes Brent will reach $100 at worst, then fall back quickly",
         "country": "Международная",
         "eventCountry": "Международная",
         "route": "Международные грузовые маршруты",
-        "summary": "Crude oil (Brent) price on Jan 29, 2027 at 5:00 PM EST What will be the close price of the 1-minute candlestick for N/A brent crude oil on Jan 29, 2027 at 5:00 PM EST? When confirming the settlement value, note the close price for the 1-minute candlestick at a given time is the price at the end of the immediately preceding one-minute interval.",
-        "fact": "Crude oil (Brent) price on Jan 29, 2027 at 5:00 PM EST What will be the close price of the 1-minute candlestick for N/A brent crude oil on Jan 29, 2027 at 5:00 PM EST? When confirming the settlement value, note the close price for the 1-minute candlestick at a given time is the price at the end of the immediately preceding one-minute interval.",
-        "cause": "Опубликовано изменение ценового ориентира топлива.",
-        "consequence": "Сигнал по стоимости топлива для видов транспорта: Авто, Море, Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
-        "effect": "Сигнал по стоимости топлива для видов транспорта: Авто, Море, Авиа. Для изменения ставки требуется подтвердить фактическое движение цены и механизм топливной надбавки перевозчика.",
-        "movement": "→",
-        "ratePressure": "Нейтрально / требуется проверка",
+        "summary": "Нарушена работа коммерческой грузовой инфраструктуры для грузовых перевозок (авто, море, авиа) по направлению «Международные грузовые маршруты».",
+        "fact": "Нарушена работа коммерческой грузовой инфраструктуры для грузовых перевозок (авто, море, авиа) по направлению «Международные грузовые маршруты».",
+        "cause": "Опубликовано снижение рыночной цены или ценового индикатора топлива.",
+        "consequence": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авто, Море, Авиа. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
+        "effect": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авто, Море, Авиа. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
+        "movement": "↓",
+        "ratePressure": "Снижение затрат",
         "officialConfirmed": null,
         "verification": "",
         "sources": [
           {
-            "name": "robinhood.com",
-            "url": "https://robinhood.com/us/en/prediction-markets/commodities/events/crude-oil-brent-price-on-jan-29-2027-at-5-00-pm-est-jan-29-2027/"
+            "name": "tradersunion.com",
+            "url": "https://tradersunion.com/news/market-voices/show/4936345-brent-price-forecast/"
           }
         ],
-        "assessment": "Сигнал влияния на логистические ставки: → нейтрально / требуется проверка; значимость 80/100"
+        "assessment": "Сигнал влияния на логистические ставки: ↓ снижение затрат; значимость 80/100"
       },
       {
-        "date": "01.01.2027",
+        "date": "02.01.2027",
         "category": "fuel",
         "categoryTitle": "Топливо и ставки",
         "fuelType": "road",
         "fuelTypeTitle": "Автотопливо / дизель",
         "importance": "Средняя",
         "importanceScore": 85,
-        "sourceLanguage": "Русскоязычный",
+        "sourceLanguage": "Иностранный",
         "transports": [
           "Авто"
         ],
         "directions": [
-          "РБ–РФ",
-          "РФ–РБ",
-          "РБ–Турция"
+          "Китай"
         ],
-        "title": "В Азербайджане изменились цены на дизельное топливо",
-        "country": "Беларусь / Россия",
-        "eventCountry": "Беларусь / Россия",
-        "route": "Беларусь — Россия",
-        "summary": "В Азербайджане изменились цены на дизельное топливо Со 2 января 2027 года цена одного литра дизельного топлива в Азербайджане увеличилась на 20 гяпиков (18,2%) - с 1,10 до 1,30 маната. Как передает Day.Az, соответствующее решение принято Тарифным (ценовым) советом Азербайджана.",
-        "fact": "В Азербайджане изменились цены на дизельное топливо Со 2 января 2027 года цена одного литра дизельного топлива в Азербайджане увеличилась на 20 гяпиков (18,2%) - с 1,10 до 1,30 маната. Как передает Day.Az, соответствующее решение принято Тарифным (ценовым) советом Азербайджана.",
-        "cause": "На фоне быстрого роста автомобильного парка значительно увеличился и внутренний спрос на бензин и дизельное топливо.",
+        "title": "China's 469-HP Diesel Hybrid Pickup Still Can't Beat The Ford Ranger And Toyota Hilux In One Key Department",
+        "country": "Китай",
+        "eventCountry": "Китай",
+        "route": "Китай — международные грузовые направления",
+        "summary": "For example, the Ford Ranger was the bestselling vehicle there in 2025, tallying 56,555 deliveries, and the Toyota Hilux took third place by moving 51,297 units. However, building a PHEV diesel for a truck comes with challenges, including drawbacks to the pickup's payload.",
+        "fact": "For example, the Ford Ranger was the bestselling vehicle there in 2025, tallying 56,555 deliveries, and the Toyota Hilux took third place by moving 51,297 units. However, building a PHEV diesel for a truck comes with challenges, including drawbacks to the pickup's payload.",
+        "cause": "Because the market has a long history of pickups being an important vehicle segment there.",
         "consequence": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
         "effect": "Рост стоимости топлива создаёт повышательное давление на ставки по видам транспорта: Авто. Новые расчёты перевозки нужно перепроверить.",
         "movement": "↑",
@@ -399,58 +272,148 @@
         "verification": "",
         "sources": [
           {
-            "name": "news.day.az",
-            "url": "https://news.day.az/society/1885319.html"
+            "name": "carbuzz.com",
+            "url": "https://carbuzz.com/chery-stockman-phev-diesel-pickup-comparison-ford-ranger-toyota-hilux/"
           }
         ],
         "assessment": "Сигнал влияния на логистические ставки: ↑ рост затрат; значимость 85/100"
-      },
-      {
-        "date": "01.01.2027",
-        "category": "fuel",
-        "categoryTitle": "Топливо и ставки",
-        "fuelType": "air",
-        "fuelTypeTitle": "Авиационное топливо",
-        "importance": "Средняя",
-        "importanceScore": 80,
-        "sourceLanguage": "Иностранный",
-        "transports": [
-          "Авто",
-          "Авиа"
-        ],
-        "directions": [
-          "Мировые"
-        ],
-        "title": "Jet fuel prices cut by ₹19.68/litre for 2nd month | Tap to know more | Inshorts",
-        "country": "Международная",
-        "eventCountry": "Международная",
-        "route": "Международные грузовые маршруты",
-        "summary": "Aviation turbine fuel (ATF) prices were reduced by ₹19.68 per litre from January 1, bringing rates to ₹95,327 per kilolitre, down from ₹1,38,588.06/kl last month. LPG, petrol, and diesel prices remained unchanged.",
-        "fact": "Aviation turbine fuel (ATF) prices were reduced by ₹19.68 per litre from January 1, bringing rates to ₹95,327 per kilolitre, down from ₹1,38,588.06/kl last month. LPG, petrol, and diesel prices remained unchanged.",
-        "cause": "Following softening international benchmarks.",
-        "consequence": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авто, Авиа. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
-        "effect": "Снижение стоимости топлива ослабляет давление на себестоимость перевозок по видам транспорта: Авто, Авиа. Реальное снижение ставки зависит от топливной надбавки перевозчика и условий договора.",
-        "movement": "↓",
-        "ratePressure": "Снижение затрат",
-        "officialConfirmed": null,
-        "verification": "",
-        "sources": [
-          {
-            "name": "inshorts.com",
-            "url": "https://inshorts.com/en/news/jet-fuel-prices-cut-by--19-68-litre-for-2nd-month-1798782524703"
-          }
-        ],
-        "assessment": "Сигнал влияния на логистические ставки: ↓ снижение затрат; значимость 80/100"
       }
     ]
   },
   "regulationSignals": {
-    "updatedAt": "2027-01-01T13:45:59.243914+00:00",
-    "documents": [],
+    "updatedAt": "2027-01-02T12:26:55.195451+00:00",
+    "documents": [
+      {
+        "date": "02.01.2027",
+        "importance": "Высокая",
+        "importanceScore": 96,
+        "sourceLanguage": "Иностранный",
+        "transports": [
+          "Море"
+        ],
+        "directions": [
+          "Другие"
+        ],
+        "title": "Yang Ming launches electronic bills of lading through WaveBL and CargoX",
+        "country": "Международная",
+        "eventCountry": "Международная",
+        "route": "Международные грузовые маршруты",
+        "summary": "Yang Ming Marine Transport Corporation has introduced electronic bills of lading through WaveBL and CargoX, allowing shippers and consignees to exchange transport documents digitally instead of sending paper originals between trading partners. Yang Ming said electronic transfers could reduce the time required to move a document between parties from days to minutes.",
+        "fact": "Yang Ming Marine Transport Corporation has introduced electronic bills of lading through WaveBL and CargoX, allowing shippers and consignees to exchange transport documents digitally instead of sending paper originals between trading partners. Yang Ming said electronic transfers could reduce the time required to move a document between parties from days to minutes.",
+        "cause": "Новые требования к транспортным или таможенным документам изменили оформление.",
+        "consequence": "Для морских перевозок по направлению «Международные грузовые маршруты» возможны задержка, изменение маршрута и дополнительные расходы.",
+        "effect": "Для морских перевозок по направлению «Международные грузовые маршруты» возможны задержка, изменение маршрута и дополнительные расходы.",
+        "sources": [
+          {
+            "name": "maritimegateway.com",
+            "url": "https://www.maritimegateway.com/yang-ming-launches-electronic-bills-of-lading-through-wavebl-and-cargox/"
+          }
+        ],
+        "assessment": "Алгоритмическая значимость для грузовой логистики: 96/100",
+        "regulationType": "documents",
+        "regulationTypeTitle": "Документы",
+        "verification": "Проверенный отраслевой источник"
+      }
+    ],
     "restrictions": [],
     "borders": [],
-    "tariffs": [],
+    "tariffs": [
+      {
+        "date": "01.01.2027",
+        "importance": "Высокая",
+        "importanceScore": 100,
+        "sourceLanguage": "Русскоязычный",
+        "transports": [
+          "Авто"
+        ],
+        "directions": [
+          "Другие"
+        ],
+        "title": "Утильсбор на легковые автомобили и грузовики в России вновь вырос",
+        "country": "Россия",
+        "eventCountry": "Россия",
+        "route": "Россия — международные грузовые направления",
+        "summary": "Впоследствии коэффициенты для легковых автомобилей были пересмотрены с учетом мощности двигателя в соответствии с постановлением Правительства РФ от 01.11.2025 N 1713, вступившим в силу 1 декабря 2025 года. Насколько вырос утильсбор на легковые автомобили Базовая ставка утилизационного сбора для легковых автомобилей осталась прежней – 20 тыс.",
+        "fact": "Впоследствии коэффициенты для легковых автомобилей были пересмотрены с учетом мощности двигателя в соответствии с постановлением Правительства РФ от 01.11.2025 N 1713, вступившим в силу 1 декабря 2025 года. Насколько вырос утильсбор на легковые автомобили Базовая ставка утилизационного сбора для легковых автомобилей осталась прежней – 20 тыс.",
+        "cause": "Из-за утильсбора Одновременно с повышением утилизационного сбора с 1 января 2027 года увеличились ставки акцизов на легковые автомобили и мотоциклы.",
+        "consequence": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
+        "effect": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
+        "sources": [
+          {
+            "name": "tks.ru",
+            "url": "https://www.tks.ru/autonews/2027/01/01/0001/utilsbor-na-legkovyie-avtomobili-i-gruzoviki-v-rossii-vnov-vyiros/"
+          }
+        ],
+        "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100",
+        "regulationType": "tariffs",
+        "regulationTypeTitle": "Тарифы и сборы",
+        "verification": "Проверенный отраслевой источник"
+      }
+    ],
     "tolls": [],
-    "all": []
+    "all": [
+      {
+        "date": "02.01.2027",
+        "importance": "Высокая",
+        "importanceScore": 96,
+        "sourceLanguage": "Иностранный",
+        "transports": [
+          "Море"
+        ],
+        "directions": [
+          "Другие"
+        ],
+        "title": "Yang Ming launches electronic bills of lading through WaveBL and CargoX",
+        "country": "Международная",
+        "eventCountry": "Международная",
+        "route": "Международные грузовые маршруты",
+        "summary": "Yang Ming Marine Transport Corporation has introduced electronic bills of lading through WaveBL and CargoX, allowing shippers and consignees to exchange transport documents digitally instead of sending paper originals between trading partners. Yang Ming said electronic transfers could reduce the time required to move a document between parties from days to minutes.",
+        "fact": "Yang Ming Marine Transport Corporation has introduced electronic bills of lading through WaveBL and CargoX, allowing shippers and consignees to exchange transport documents digitally instead of sending paper originals between trading partners. Yang Ming said electronic transfers could reduce the time required to move a document between parties from days to minutes.",
+        "cause": "Новые требования к транспортным или таможенным документам изменили оформление.",
+        "consequence": "Для морских перевозок по направлению «Международные грузовые маршруты» возможны задержка, изменение маршрута и дополнительные расходы.",
+        "effect": "Для морских перевозок по направлению «Международные грузовые маршруты» возможны задержка, изменение маршрута и дополнительные расходы.",
+        "sources": [
+          {
+            "name": "maritimegateway.com",
+            "url": "https://www.maritimegateway.com/yang-ming-launches-electronic-bills-of-lading-through-wavebl-and-cargox/"
+          }
+        ],
+        "assessment": "Алгоритмическая значимость для грузовой логистики: 96/100",
+        "regulationType": "documents",
+        "regulationTypeTitle": "Документы",
+        "verification": "Проверенный отраслевой источник"
+      },
+      {
+        "date": "01.01.2027",
+        "importance": "Высокая",
+        "importanceScore": 100,
+        "sourceLanguage": "Русскоязычный",
+        "transports": [
+          "Авто"
+        ],
+        "directions": [
+          "Другие"
+        ],
+        "title": "Утильсбор на легковые автомобили и грузовики в России вновь вырос",
+        "country": "Россия",
+        "eventCountry": "Россия",
+        "route": "Россия — международные грузовые направления",
+        "summary": "Впоследствии коэффициенты для легковых автомобилей были пересмотрены с учетом мощности двигателя в соответствии с постановлением Правительства РФ от 01.11.2025 N 1713, вступившим в силу 1 декабря 2025 года. Насколько вырос утильсбор на легковые автомобили Базовая ставка утилизационного сбора для легковых автомобилей осталась прежней – 20 тыс.",
+        "fact": "Впоследствии коэффициенты для легковых автомобилей были пересмотрены с учетом мощности двигателя в соответствии с постановлением Правительства РФ от 01.11.2025 N 1713, вступившим в силу 1 декабря 2025 года. Насколько вырос утильсбор на легковые автомобили Базовая ставка утилизационного сбора для легковых автомобилей осталась прежней – 20 тыс.",
+        "cause": "Из-за утильсбора Одновременно с повышением утилизационного сбора с 1 января 2027 года увеличились ставки акцизов на легковые автомобили и мотоциклы.",
+        "consequence": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
+        "effect": "Для автоперевозок по направлению «Россия — международные грузовые направления» возможны ограничения движения или обработки, пропуск рейсов и увеличение транзитного времени.",
+        "sources": [
+          {
+            "name": "tks.ru",
+            "url": "https://www.tks.ru/autonews/2027/01/01/0001/utilsbor-na-legkovyie-avtomobili-i-gruzoviki-v-rossii-vnov-vyiros/"
+          }
+        ],
+        "assessment": "Алгоритмическая значимость для грузовой логистики: 100/100",
+        "regulationType": "tariffs",
+        "regulationTypeTitle": "Тарифы и сборы",
+        "verification": "Проверенный отраслевой источник"
+      }
+    ]
   }
 }
